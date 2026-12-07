@@ -4,27 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page_title }}</title>
-  <meta name="description" content="En enkel, nøytral ukesoversikt over forslag og vedtak fra regjeringen.no — skrevet i vanlig norsk.">
+  <meta name="description" content="Statsblikk gir en enkel, nøytral oversikt over forslag og vedtak fra regjeringen.no — skrevet i vanlig norsk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ root }}assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <a href="{{ root }}" class="brand-name">Statsblikk</a>
-        <span class="brand-tagline">Regjeringens forslag og vedtak, i klartekst</span>
-      </div>
-      <nav class="site-nav" aria-label="Hovedmeny">
-        <a href="{{ root }}" class="{% if active_nav == 'home' %}active{% endif %}">Denne uken</a>
-        <a href="{{ root }}apne-horinger/" class="{% if active_nav == 'open' %}active{% endif %}">
-          Åpne høringer{% if open_count %} <span class="nav-count">{{ open_count }}</span>{% endif %}
-        </a>
+  <header class="masthead">
+    <div class="container masthead-top">
+      <span class="masthead-date">{{ today_label }}</span>
+      <span class="masthead-note">Uavhengig oversikt over regjeringen.no</span>
+      <div class="masthead-util">
+        <a href="{{ root }}sok/" class="{% if active_nav == 'search' %}active{% endif %}">Søk ({{ total_count }})</a>
         <a href="{{ root }}om/" class="{% if active_nav == 'about' %}active{% endif %}">Om siden</a>
-      </nav>
+      </div>
     </div>
+
+    <div class="container masthead-brand">
+      <a href="{{ root }}" class="wordmark">Statsblikk</a>
+      <p class="wordmark-sub">Regjeringens forslag og vedtak, i klartekst</p>
+    </div>
+
+    <nav class="primary-nav" aria-label="Hovedseksjoner">
+      <div class="container primary-nav-inner">
+        <a href="{{ root }}" class="{% if active_nav == 'home' %}active{% endif %}">Forsiden</a>
+        <a href="{{ root }}horinger/" class="{% if active_nav == 'horinger' %}active{% endif %}">
+          Høringer{% if open_count %} <span class="count">{{ open_count }}</span>{% endif %}
+        </a>
+        <a href="{{ root }}lovforslag/" class="{% if active_nav == 'lovforslag' %}active{% endif %}">Lovforslag</a>
+        <a href="{{ root }}statsrad/" class="{% if active_nav == 'statsrad' %}active{% endif %}">Statsråd</a>
+        <a href="{{ root }}sok/" class="{% if active_nav == 'search' %}active{% endif %}">Søk og arkiv</a>
+      </div>
+    </nav>
+
+    {% if active_topics %}
+    <nav class="topic-nav" aria-label="Temaer">
+      <div class="container topic-nav-inner">
+        {% for topic, count in active_topics %}
+        <a href="{{ root }}tema/{{ topic.slug }}/" class="{% if active_nav == 'topic:' ~ topic.slug %}active{% endif %}">
+          {{ topic.label }}
+        </a>
+        {% endfor %}
+      </div>
+    </nav>
+    {% endif %}
   </header>
 
-  <main class="container">
+  <main class="container page-main">
     {% if failed_sources %}
     <div class="notice-banner" role="status">
       <strong>Merk:</strong> Ved siste innhenting kunne vi ikke hente fra: {{ failed_sources | join(", ") }}.
@@ -46,13 +73,15 @@
         </ul>
       </div>
       <div class="footer-meta">
+        <h2>Åpenhet og kildebruk</h2>
         <p>
-          <strong>Uavhengig og åpen kildekode.</strong> Statsblikk er ikke tilknyttet regjeringen eller staten.
-          Alle oppsummeringer er generert med KI basert på offentlige sider på regjeringen.no (med mindre de er merket
-          <em>Redigert manuelt</em>). Kontroller alltid mot originalkilden.
+          Statsblikk er et uavhengig, åpent kildekode-prosjekt og er ikke tilknyttet regjeringen eller staten.
+          Oppsummeringene lages med KI basert på offentlige dokumenter fra regjeringen.no.
+          Kontroller alltid detaljer mot originalkilden.
         </p>
-        <p>
-          {% if updated_label %}Sist oppdatert {{ updated_label }} · {% endif %}
+        <p class="footer-links">
+          {% if updated_label %}<span>Sist oppdatert {{ updated_label }}</span> · {% endif %}
+          <a href="{{ root }}om/">Om metoden</a> ·
           <a href="{{ repo_url }}" rel="noopener noreferrer">Kildekode og KI-instruks på GitHub ↗</a>
         </p>
       </div>

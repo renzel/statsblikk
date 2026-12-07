@@ -4,7 +4,7 @@ from pathlib import Path
 from statsblikk.config import Override, load_config
 from statsblikk.domain import ItemId, Significance, Stage, Status, Summary
 from statsblikk.site import build_site
-from statsblikk.store import RunRecord, SourceStatus, StoredItem
+from statsblikk.store import RunRecord, SourceStatus, StoredItem, WeeklyBrief
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -35,11 +35,11 @@ def _stored(
         updated_at=datetime(2026, 12, 7, 14, 0),
         summary=Summary(
             plain_title=f"Klarspråk {item_id}",
-            what="En konkret oppsummering av saken.",
+            what="En konkret oppsummering av saken for vanlige borgere.",
             who="Vanlige innbyggere",
             topics=(topic,),
             significance=significance,
-            significance_reason="Viktig",
+            significance_reason="Berører mange husholdninger i hele landet.",
             uncertain=False,
             model="claude-sonnet-5-5",
             prompt_version="p1",
@@ -47,7 +47,7 @@ def _stored(
     )
 
 
-def test_build_site_renders_front_page_archives_open_horinger_and_overrides(tmp_path: Path):
+def test_build_site_renders_rolling_front_page_story_pages_sections_and_overrides(tmp_path: Path):
     cfg = load_config(REPO / "config" / "topics.toml")
     items = {
         ItemId("prop:1"): _stored("prop:1", stage=Stage.PROPOSISJON, published=date(2026, 12, 4)),
@@ -83,6 +83,13 @@ def test_build_site_renders_front_page_archives_open_horinger_and_overrides(tmp_
         output_tokens=200,
         estimated_usd=0.004,
     )
+    brief = WeeklyBrief(
+        headline="Tre viktige grep denne uken",
+        bullets=(("Regjeringen foreslår nye regler.", "prop:1"),),
+        fingerprint="fp1",
+        generated_at=datetime(2026, 12, 7, 14, 5),
+        model="claude-sonnet-5-5",
+    )
 
     counts = build_site(
         items,
@@ -91,23 +98,42 @@ def test_build_site_renders_front_page_archives_open_horinger_and_overrides(tmp_
         output_dir=tmp_path,
         today=date(2026, 12, 7),
         latest_run=run,
+        brief=brief,
     )
 
-    assert counts == {"items": 3, "weeks": 2, "open_horinger": 1}
+    assert counts["items"] == 3
+    assert counts["weeks"] == 2
+    assert counts["open_horinger"] == 1
+
+    # Rolling front page shows brief, lead story, statsrad band, closing soon, and failed-source notice.
     index = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert "Uken på 30 sekunder" in index
+    assert "Tre viktige grep denne uken" in index
     assert "Manuelt rettet tittel" in index
-    assert "Redigert manuelt" in index
-    assert "Offisiell tittel prop:1" in index
-    assert "Mindre saker" in index
+    assert "sak/prop-1/" in index
     assert "prop:4" not in index
-    assert "statsrad" in index  # failed source notice banner
+    assert "statsrad" in index
     assert "Hva Statsblikk ikke dekker" in index
-    assert "Rapporter feil" in index
 
-    open_page = (tmp_path / "apne-horinger" / "index.html").read_text(encoding="utf-8")
-    assert "Klarspråk horing:3" in open_page
-    assert "15.01.2027" in open_page
+    # Dedicated story page has process tracker, official title, why it matters, manual badge, and error link.
+    story_page = (tmp_path / "sak" / "prop-1" / "index.html").read_text(encoding="utf-8")
+    assert "Manuelt rettet tittel" in story_page
+    assert "Redigert manuelt" in story_page
+    assert "Offisiell tittel prop:1" in story_page
+    assert "Hvor i prosessen er denne saken?" in story_page
+    assert "Berører mange husholdninger i hele landet." in story_page
+    assert "Rapporter feil" in story_page
 
+    # Section, topic, search, archive, and about pages exist.
+    horinger_page = (tmp_path / "horinger" / "index.html").read_text(encoding="utf-8")
+    assert "Klarspråk horing:3" in horinger_page
+    assert "15.01.2027" in horinger_page
+
+    assert (tmp_path / "apne-horinger" / "index.html").exists()
+    assert (tmp_path / "lovforslag" / "index.html").exists()
+    assert (tmp_path / "statsrad" / "index.html").exists()
+    assert (tmp_path / "tema" / "skatt-okonomi" / "index.html").exists()
+    assert (tmp_path / "sok" / "index.html").exists()
     assert (tmp_path / "uke" / "2026-W49" / "index.html").exists()
     assert (tmp_path / "uke" / "2026-W48" / "index.html").exists()
     assert (tmp_path / "om" / "index.html").exists()

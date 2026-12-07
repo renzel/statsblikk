@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section-head">
+  <p class="kicker kicker--statsrad">Kongen i statsråd</p>
+  <h1>Offisielt fra statsråd</h1>
+  <p class="section-subtitle">
+    Formelle vedtak fra fredagens statsråd — forskrifter, lover og større beslutninger først,
+    utnevnelser og rutinesaker samlet nederst per møtedag. Individuelle klagesaker er utelatt.
+  </p>
+</section>
+
+{% if days %}
+  {% for day in days %}
+  <section class="band {% if loop.first %}band--tinted{% endif %}">
+    <div class="section-rule">
+      <h2 class="band-heading">Statsråd {{ day.label }}</h2>
+      <a href="{{ day.url }}" rel="noopener noreferrer" class="section-more">Original oversikt ↗</a>
+    </div>
+
+    {% if day.main %}
+    <div class="statsrad-grid">
+      {% for story in day.main %}
+      <article class="statsrad-card">
+        <p class="story-meta"><span>{{ story.section or "Vedtak" }}</span> · <span>{{ story.ministry }}</span></p>
+        <h3 class="compact-title">
+          <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+        </h3>
+        <p class="compact-lead">{{ story.lead }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if day.minor %}
+    <details class="minor-drawer">
+      <summary>Mindre saker og utnevnelser ({{ day.minor | length }})</summary>
+      <ul class="minor-list">
+        {% for story in day.minor %}
+        <li>
+          <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+          <span class="minor-meta">· {{ story.ministry }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </section>
+  {% endfor %}
+{% else %}
+  <p class="empty-state">Ingen statsrådsvedtak registrert ennå.</p>
+{% endif %}
+{% endblock %}

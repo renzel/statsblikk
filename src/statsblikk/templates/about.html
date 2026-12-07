@@ -1,13 +1,14 @@
 {% extends "base.html" %}
 {% block content %}
-<article class="prose">
-  <p class="eyebrow">Åpenhet og metode</p>
-  <h1>Om Statsblikk</h1>
+<article class="article-shell prose">
+  <p class="kicker">Åpenhet og metode</p>
+  <h1 class="article-title">Om Statsblikk</h1>
 
-  <p>
+  <p class="article-lead">
     <strong>Statsblikk</strong> er et uavhengig, åpent kildekode-prosjekt som gjør det enklere for vanlige folk å
     følge med på hva regjeringen faktisk foreslår og vedtar på
-    <a href="https://www.regjeringen.no/" rel="noopener noreferrer">regjeringen.no</a>.
+    <a href="https://www.regjeringen.no/" rel="noopener noreferrer">regjeringen.no</a> — uten pressemeldingsstøy
+    og departementssiloer.
   </p>
 
   <h2>Hva vi henter inn</h2>
@@ -21,12 +22,12 @@
   <h2>Hvordan KI brukes</h2>
   <p>
     Hver ny sak oppsummeres automatisk til nøytralt hverdagsspråk (bokmål) av en språkmodell (Anthropic Claude),
-    basert på den offisielle teksten på regjeringen.no. Alle oppsummeringer er merket <strong>AI-oppsummert</strong>,
-    viser alltid den offisielle tittelen rett under, og lenker direkte til kilden.
+    basert på den offisielle teksten på regjeringen.no. På hver saksside viser vi alltid den offisielle tittelen,
+    hvor saken er i den demokratiske prosessen, hvem den berører, og en direkte lenke til originalkilden.
   </p>
   <p>
-    Rutinemessige forvaltningssaker — som enkeltutnevnelser og tekniske EØS-justeringer — samles nederst under
-    <em>Mindre saker</em> slik at saker som berører mange borgere kommer først, uten at noe skjules.
+    Rutinemessige forvaltningssaker — som enkeltutnevnelser og tekniske EØS-justeringer — samles i egne
+    uttrekkslister under <em>Mindre saker</em> slik at saker med stor hverdagseffekt kommer først, uten at noe skjules.
   </p>
 
   <h2>Personvern og opphavsrett</h2>

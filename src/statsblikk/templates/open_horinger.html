@@ -1,41 +1,53 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="page-head">
-  <div>
-    <p class="eyebrow">Offentlige høringer</p>
-    <h1>Åpne høringer akkurat nå</h1>
-    <p class="subtitle">
-      {{ cards | length }} åpne høringer fra regjeringen.no, sortert med nærmeste frist først.
-      Kun informasjon og lenke til original høringsside.
-    </p>
-  </div>
+<section class="section-head">
+  <p class="kicker kicker--horing">Offentlige høringer</p>
+  <h1>Åpne høringer akkurat nå</h1>
+  <p class="section-subtitle">
+    {{ stories | length }} åpne høringer fra regjeringen.no, sortert med nærmeste frist først.
+    Kun informasjon og lenke til original høringsside.
+  </p>
 </section>
 
-<section class="filter-bar" aria-label="Filtrer høringer" data-filter-bar>
-  <div class="filter-row">
-    <label class="search-wrap">
-      <span class="sr-only">Søk i åpne høringer</span>
-      <input type="search" placeholder="Søk i åpne høringer ..." data-filter-search>
-    </label>
-  </div>
-  <div class="filter-row">
-    <div class="filter-group" role="group" aria-label="Tema">
-      <button type="button" class="chip active" data-filter-topic="">Alle temaer</button>
-      {% for topic in topics %}
-        <button type="button" class="chip" data-filter-topic="{{ topic.slug }}">{{ topic.label }}</button>
-      {% endfor %}
+{% if stories %}
+<div class="digest-list">
+  {% for story in stories %}
+  <article class="digest-row">
+    <div class="digest-date">
+      {% if story.deadline_label %}
+        <span class="deadline-col-label">Frist</span>
+        <strong>{{ story.deadline_label }}</strong>
+        {% if story.days_left is not none and story.days_left >= 0 %}
+          <span class="deadline-sub {% if story.days_left <= 14 %}is-urgent{% endif %}">
+            {% if story.days_left == 0 %}I dag{% elif story.days_left == 1 %}1 dag{% else %}{{ story.days_left }} dager{% endif %}
+          </span>
+        {% endif %}
+      {% else %}
+        {{ story.published_short }}
+      {% endif %}
     </div>
-  </div>
-  <p class="filter-status" data-filter-status></p>
-</section>
-
-{% if cards %}
-  <section class="cards-list" aria-label="Åpne høringer">
-    {% for card in cards %}
-      {% include "_card.html" %}
-    {% endfor %}
-  </section>
+    <div class="digest-body">
+      <div class="kicker-row">
+        {% for slug, label in story.topics %}
+          <a class="kicker-topic" href="{{ root }}tema/{{ slug }}/">{{ label }}</a>{% if not loop.last %}<span class="kicker-sep">·</span>{% endif %}
+        {% endfor %}
+      </div>
+      <h2 class="digest-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h2>
+      <p class="digest-lead">{{ story.lead }}</p>
+      <p class="story-meta">
+        <span>{{ story.ministry }}</span>
+        <span>·</span>
+        <span>Publisert {{ story.published_short }}</span>
+        <span>·</span>
+        <a href="{{ root }}{{ story.story_path }}" class="read-more">Les hele saken →</a>
+      </p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
 {% else %}
-  <p class="empty-state">Ingen åpne høringer registrert akkurat nå.</p>
+<p class="empty-state">Ingen åpne høringer registrert akkurat nå.</p>
 {% endif %}
 {% endblock %}

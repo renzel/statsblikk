@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section-head">
+  <p class="kicker">Søk og arkiv</p>
+  <h1>Alle saker fra regjeringen</h1>
+  <p class="section-subtitle">
+    Søk på tvers av alle {{ stories | length }} innsamlede saker, eller filtrer etter stadium og livstema.
+  </p>
+</section>
+
+<section class="search-panel" aria-label="Søk og filtrer" data-filter-bar>
+  <div class="search-input-row">
+    <label class="search-wrap">
+      <span class="sr-only">Søk i alle saker</span>
+      <input type="search" placeholder="Søk etter ord, lov, tema eller departement (f.eks. cruiseavgift, skatt, helse) …" data-filter-search>
+    </label>
+  </div>
+  <div class="filter-controls">
+    <div class="filter-group" role="group" aria-label="Stadium">
+      <button type="button" class="filter-tab active" data-filter-stage="">Alle stadier</button>
+      {% for key, label in stages %}
+        <button type="button" class="filter-tab" data-filter-stage="{{ key }}">{{ label }}</button>
+      {% endfor %}
+    </div>
+    <label class="topic-select-wrap">
+      <span class="sr-only">Velg tema</span>
+      <select data-filter-topic-select>
+        <option value="">Alle temaer</option>
+        {% for topic in topics %}
+          <option value="{{ topic.slug }}">{{ topic.label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+  </div>
+  <p class="filter-status" data-filter-status></p>
+</section>
+
+<div class="digest-list">
+  {% for story in stories %}
+  <article class="digest-row"
+           data-card
+           data-stage="{{ story.stage.value }}"
+           data-topics="{{ story.topic_slugs }}"
+           data-search="{{ story.search_blob }}">
+    <div class="digest-date">{{ story.published_short }}</div>
+    <div class="digest-body">
+      <div class="kicker-row">
+        <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+        {% if story.deadline_label and story.is_open %}
+          <span class="kicker-sep">·</span>
+          <span class="kicker-deadline">Frist {{ story.deadline_label }}</span>
+        {% endif %}
+        {% for slug, label in story.topics %}
+          <span class="kicker-sep">·</span>
+          <a class="kicker-topic" href="{{ root }}tema/{{ slug }}/">{{ label }}</a>
+        {% endfor %}
+      </div>
+      <h2 class="digest-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h2>
+      <p class="digest-lead">{{ story.lead }}</p>
+      <p class="story-meta">
+        <span>{{ story.ministry }}</span>
+        {% if story.significance.value == 'minor' %}
+          <span>·</span><span>Mindre sak</span>
+        {% endif %}
+      </p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

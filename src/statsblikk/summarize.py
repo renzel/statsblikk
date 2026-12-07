@@ -20,7 +20,7 @@ from anthropic.types.beta import BetaOutputConfigParam, BetaTextBlockParam
 from .config import AppConfig, ClaudeConfig, usd
 from .domain import ItemId, Significance, SourceItem, Summary, short_date
 from .fetch import Blocked, FetchError, Http, extract_text
-from .store import StoredItem, merge_source_item, needs_summary
+from .store import StoredItem, WeeklyBrief, merge_source_item, needs_summary
 
 log = logging.getLogger(__name__)
 
@@ -289,3 +289,113 @@ def update_items(
         output_tokens=output_tokens,
         estimated_usd=usd(claude_cfg, input_tokens, output_tokens),
     )
+
+
+_BRIEF_INSTRUCTIONS = """\
+Du skriver «Uken på 30 sekunder» for forsiden av Statsblikk — en nøytral, lettfattelig oppsummering på bokmål \
+av de 3–4 viktigste sakene fra regjeringen den siste tiden.
+
+Regler:
+- Skriv én kort, samlende overskrift (maks 75 tegn) og 3 til 4 korte kulepunkter (1 stram setning per punkt).
+- Hvert kulepunkt må peke til én eksakt `item_id` fra listen du får.
+- Hold deg strengt til fakta. Skille tydelig mellom vedtak og forslag.
+"""
+
+_BRIEF_SCHEMA: dict[str, object] = {
+    "type": "object",
+    "properties": {
+        "headline": {"type": "string"},
+        "bullets": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "text": {"type": "string"},
+                    "item_id": {"type": "string"},
+                },
+                "required": ["text", "item_id"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["headline", "bullets"],
+    "additionalProperties": False,
+}
+
+
+def brief_fingerprint(items: Sequence[StoredItem]) -> str:
+    payload = [(i.id, i.source_hash, i.summary.plain_title if i.summary else i.title) for i in items]
+    return hashlib.sha256(json.dumps(payload, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def generate_weekly_brief(
+    recent_items: Sequence[StoredItem],
+    *,
+    existing: WeeklyBrief | None,
+    config: AppConfig,
+    summarizer: Summarizer | None,
+    now: datetime,
+) -> tuple[WeeklyBrief | None, int, int]:
+    """Generate or reuse the front-page 30-second brief from the top recent items."""
+    candidates = [i for i in recent_items if i.summary is not None and i.summary.significance is not Significance.MINOR]
+    candidates.sort(
+        key=lambda i: (
+            0 if i.summary and i.summary.significance is Significance.MAJOR else 1,
+            -i.effective_date().toordinal(),
+            i.id,
+        )
+    )
+    top = candidates[:8]
+    if not top:
+        return existing, 0, 0
+    fp = brief_fingerprint(top)
+    if existing is not None and existing.fingerprint == fp:
+        return existing, 0, 0
+    if not isinstance(summarizer, ClaudeSummarizer):
+        return existing, 0, 0
+
+    lines = []
+    valid_ids = {i.id for i in top}
+    for item in top:
+        assert item.summary is not None
+        lines.append(
+            f"- {item.id} [{item.stage.label}, {short_date(item.effective_date())}]: "
+            f"{item.summary.plain_title} — {item.summary.what}"
+        )
+    user_text = "Her er de viktigste sakene fra regjeringen den siste tiden:\n" + "\n".join(lines)
+    output_config: BetaOutputConfigParam = {
+        "effort": config.claude.effort,
+        "format": {"type": "json_schema", "schema": _BRIEF_SCHEMA},
+    }
+    try:
+        response = summarizer._client.beta.messages.create(
+            model=summarizer.model,
+            max_tokens=800,
+            system=[{"type": "text", "text": _BRIEF_INSTRUCTIONS}],
+            messages=[{"role": "user", "content": user_text}],
+            output_config=output_config,
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",
+        )
+        if response.stop_reason == "refusal":
+            return existing, response.usage.input_tokens, response.usage.output_tokens
+        raw = json.loads(next(block.text for block in response.content if block.type == "text"))
+    except Exception as error:
+        log.warning("Weekly brief generation skipped: %s", error)
+        return existing, 0, 0
+
+    bullets = tuple(
+        (" ".join(str(b["text"]).split()), str(b["item_id"]) if str(b["item_id"]) in valid_ids else "")
+        for b in raw.get("bullets", [])[:4]
+        if str(b.get("text", "")).strip()
+    )
+    if not bullets:
+        return existing, response.usage.input_tokens, response.usage.output_tokens
+    brief = WeeklyBrief(
+        headline=" ".join(str(raw["headline"]).split()),
+        bullets=bullets,
+        fingerprint=fp,
+        generated_at=now,
+        model=response.model,
+    )
+    return brief, response.usage.input_tokens, response.usage.output_tokens

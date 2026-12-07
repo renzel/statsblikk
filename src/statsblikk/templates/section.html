@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section-head">
+  <p class="kicker">{{ eyebrow }}</p>
+  <h1>{{ heading }}</h1>
+  <p class="section-subtitle">{{ subtitle }}</p>
+</section>
+
+{% if stories %}
+<div class="digest-list">
+  {% for story in stories %}
+  <article class="digest-row">
+    <div class="digest-date">{{ story.published_short }}</div>
+    <div class="digest-body">
+      <div class="kicker-row">
+        <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+        {% if story.deadline_label and story.is_open %}
+          <span class="kicker-sep">·</span>
+          <span class="kicker-deadline">Frist {{ story.deadline_label }}</span>
+        {% endif %}
+        {% for slug, label in story.topics %}
+          <span class="kicker-sep">·</span>
+          <a class="kicker-topic" href="{{ root }}tema/{{ slug }}/">{{ label }}</a>
+        {% endfor %}
+      </div>
+      <h2 class="digest-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h2>
+      <p class="digest-lead">{{ story.what }}</p>
+      <p class="story-meta">
+        <span>{{ story.ministry }}</span>
+        <span>·</span>
+        <a href="{{ root }}{{ story.story_path }}" class="read-more">Les hele saken →</a>
+      </p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">Ingen saker registrert i denne seksjonen ennå.</p>
+{% endif %}
+{% endblock %}

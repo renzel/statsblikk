@@ -16,7 +16,7 @@ from .fetch import Http
 from .site import DEFAULT_REPO_URL, build_site
 from .sources import Collected, collected
 from .store import DataStore, RunRecord, SourceStatus
-from .summarize import Summarizer, claude_summarizer, update_items
+from .summarize import Summarizer, claude_summarizer, generate_weekly_brief, update_items
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG_DIR = REPO_ROOT / "config"
@@ -83,6 +83,18 @@ def run_update(
     )
     store.save_all(batch.items)
 
+    recent_cutoff = today - timedelta(days=14)
+    recent_items = [i for i in batch.items.values() if i.effective_date() >= recent_cutoff]
+    brief, brief_in, brief_out = generate_weekly_brief(
+        recent_items or list(batch.items.values()),
+        existing=store.load_brief(),
+        config=cfg,
+        summarizer=active_summarizer if not batch.budget_stopped and not batch.auth_failed else None,
+        now=now,
+    )
+    if brief is not None:
+        store.save_brief(brief)
+
     run = RunRecord(
         ran_at=now,
         sources=statuses,
@@ -90,8 +102,8 @@ def run_update(
         cached=batch.cached,
         failed=batch.failed,
         budget_stopped=batch.budget_stopped,
-        input_tokens=batch.input_tokens,
-        output_tokens=batch.output_tokens,
+        input_tokens=batch.input_tokens + brief_in,
+        output_tokens=batch.output_tokens + brief_out,
         estimated_usd=batch.estimated_usd,
     )
     store.record_run(run)
@@ -103,6 +115,7 @@ def run_update(
         output_dir=output_dir,
         today=today,
         latest_run=run,
+        brief=brief,
         repo_url=repo_url,
     )
 
@@ -141,6 +154,7 @@ def run_build(
         output_dir=output_dir,
         today=today,
         latest_run=store.latest_run(),
+        brief=store.load_brief(),
         repo_url=repo_url,
     )
     print(

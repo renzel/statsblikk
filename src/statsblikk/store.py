@@ -248,8 +248,44 @@ def needs_summary(existing: StoredItem | None, source: SourceItem) -> bool:
     return existing.source_hash != source.source_hash()
 
 
+@dataclass(frozen=True, slots=True)
+class WeeklyBrief:
+    """Short 3-4 bullet front-page briefing ("Uken på 30 sekunder"), cached by source fingerprint."""
+
+    headline: str
+    bullets: tuple[tuple[str, str], ...]  # (text, item_id)
+    fingerprint: str
+    generated_at: datetime
+    model: str
+
+    def to_dict(self) -> dict[str, object]:
+        return {
+            "headline": self.headline,
+            "bullets": [{"text": text, "item_id": item_id} for text, item_id in self.bullets],
+            "fingerprint": self.fingerprint,
+            "generated_at": self.generated_at.isoformat(timespec="seconds"),
+            "model": self.model,
+        }
+
+    @classmethod
+    def from_dict(cls, raw: Mapping[str, Any]) -> WeeklyBrief:
+        bullets_raw = raw.get("bullets")
+        bullets = (
+            tuple((str(b["text"]), str(b.get("item_id", ""))) for b in bullets_raw)
+            if isinstance(bullets_raw, list)
+            else ()
+        )
+        return cls(
+            headline=str(raw.get("headline", "")),
+            bullets=bullets,
+            fingerprint=str(raw.get("fingerprint", "")),
+            generated_at=datetime.fromisoformat(str(raw["generated_at"])),
+            model=str(raw.get("model", "")),
+        )
+
+
 class DataStore:
-    """Partitioned JSON store under `<root>/items/YYYY-MM.json` and `<root>/runs.json`."""
+    """Partitioned JSON store under `<root>/items/YYYY-MM.json`, `<root>/runs.json`, and `<root>/brief.json`."""
 
     MAX_RUNS = 30
 
@@ -257,6 +293,7 @@ class DataStore:
         self.root = root
         self.items_dir = root / "items"
         self.runs_path = root / "runs.json"
+        self.brief_path = root / "brief.json"
 
     def load_all(self) -> dict[ItemId, StoredItem]:
         if not self.items_dir.exists():
@@ -304,6 +341,16 @@ class DataStore:
         self.root.mkdir(parents=True, exist_ok=True)
         payload = json.dumps([r.to_dict() for r in runs], ensure_ascii=False, indent=2) + "\n"
         _atomic_write(self.runs_path, payload)
+
+    def load_brief(self) -> WeeklyBrief | None:
+        if not self.brief_path.exists():
+            return None
+        return WeeklyBrief.from_dict(json.loads(self.brief_path.read_text(encoding="utf-8")))
+
+    def save_brief(self, brief: WeeklyBrief) -> None:
+        self.root.mkdir(parents=True, exist_ok=True)
+        payload = json.dumps(brief.to_dict(), ensure_ascii=False, indent=2) + "\n"
+        _atomic_write(self.brief_path, payload)
 
 
 def _atomic_write(path: Path, text: str) -> None:

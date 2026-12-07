@@ -1,74 +1,65 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="page-head">
+<section class="section-head section-head--row">
   <div>
-    <p class="eyebrow">{% if is_front %}Denne uken i regjeringen{% else %}Ukearkiv{% endif %}</p>
+    <p class="kicker">Ukearkiv</p>
     <h1>{{ week.label }}</h1>
-    <p class="subtitle">{{ week.range_label }} · {{ week.total }} {% if week.total == 1 %}sak{% else %}saker{% endif %}</p>
+    <p class="section-subtitle">{{ week.range_label }} · {{ week.total }} {% if week.total == 1 %}sak{% else %}saker{% endif %}</p>
   </div>
   <div class="week-nav">
     {% if prev_week %}
-      <a class="btn" href="{{ root }}uke/{{ prev_week }}/">← Forrige uke</a>
+      <a class="btn-ghost" href="{{ root }}uke/{{ prev_week }}/">← Forrige uke</a>
     {% endif %}
     {% if next_week %}
-      <a class="btn" href="{{ root }}uke/{{ next_week }}/">Neste uke →</a>
+      <a class="btn-ghost" href="{{ root }}uke/{{ next_week }}/">Neste uke →</a>
     {% endif %}
   </div>
 </section>
 
-<section class="filter-bar" aria-label="Filtrer saker" data-filter-bar>
-  <div class="filter-row">
-    <label class="search-wrap">
-      <span class="sr-only">Søk i saker</span>
-      <input type="search" placeholder="Søk i saker, tema eller departement ..." data-filter-search>
-    </label>
-    <div class="filter-group" role="group" aria-label="Stadium">
-      <button type="button" class="chip active" data-filter-stage="">Alle stadier</button>
-      {% for key, label in stages %}
-        <button type="button" class="chip" data-filter-stage="{{ key }}">{{ label }}</button>
-      {% endfor %}
+{% if week.major_and_normal %}
+<div class="digest-list">
+  {% for story in week.major_and_normal %}
+  <article class="digest-row">
+    <div class="digest-date">{{ story.published_short }}</div>
+    <div class="digest-body">
+      <div class="kicker-row">
+        <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+        {% for slug, label in story.topics %}
+          <span class="kicker-sep">·</span>
+          <a class="kicker-topic" href="{{ root }}tema/{{ slug }}/">{{ label }}</a>
+        {% endfor %}
+      </div>
+      <h2 class="digest-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h2>
+      <p class="digest-lead">{{ story.what }}</p>
+      <p class="story-meta">{{ story.ministry }}</p>
     </div>
-  </div>
-  <div class="filter-row">
-    <div class="filter-group" role="group" aria-label="Tema">
-      <button type="button" class="chip active" data-filter-topic="">Alle temaer</button>
-      {% for topic in topics %}
-        <button type="button" class="chip" data-filter-topic="{{ topic.slug }}">{{ topic.label }}</button>
-      {% endfor %}
-    </div>
-  </div>
-  <p class="filter-status" data-filter-status></p>
-</section>
-
-{% if week.total == 0 %}
-  <p class="empty-state">Ingen saker registrert for denne uken ennå.</p>
-{% else %}
-  <section class="cards-list" aria-label="Hovedsaker">
-    {% for card in week.major_and_normal %}
-      {% include "_card.html" %}
-    {% endfor %}
-  </section>
-
-  {% if week.minor %}
-  <details class="minor-group" data-minor-group>
-    <summary>
-      Mindre saker (<span data-minor-count>{{ week.minor | length }}</span>) — utnevnelser, tekniske EØS-saker og rutinevedtak
-    </summary>
-    <div class="cards-list minor-cards">
-      {% for card in week.minor %}
-        {% include "_card.html" %}
-      {% endfor %}
-    </div>
-  </details>
-  {% endif %}
+  </article>
+  {% endfor %}
+</div>
 {% endif %}
 
-{% if all_weeks | length > 1 %}
-<section class="archive-strip" aria-label="Tidligere uker">
-  <h2>Tidligere uker</h2>
+{% if week.minor %}
+<details class="minor-drawer minor-drawer--standalone">
+  <summary>Mindre saker i {{ week.label }} ({{ week.minor | length }}) — utnevnelser og rutinevedtak</summary>
+  <ul class="minor-list">
+    {% for story in week.minor %}
+    <li>
+      <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      <span class="minor-meta">· {{ story.ministry }} · {{ story.published_short }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}
+
+{% if all_weeks %}
+<section class="archive-band" aria-label="Alle uker">
+  <h2 class="archive-heading">Alle uker</h2>
   <div class="archive-links">
     {% for key, label, range_label, count in all_weeks %}
-      <a href="{{ root }}uke/{{ key }}/" class="archive-pill {% if key == week.key %}active{% endif %}">
+      <a href="{{ root }}uke/{{ key }}/" class="archive-link {% if key == week.key %}active{% endif %}">
         {{ label }} <span>({{ count }})</span>
       </a>
     {% endfor %}

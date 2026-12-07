@@ -5,18 +5,21 @@
   const cards = Array.from(document.querySelectorAll("[data-card]"));
   const searchInput = bar.querySelector("[data-filter-search]");
   const stageButtons = Array.from(bar.querySelectorAll("[data-filter-stage]"));
-  const topicButtons = Array.from(bar.querySelectorAll("[data-filter-topic]"));
+  const topicSelect = bar.querySelector("[data-filter-topic-select]");
   const statusEl = bar.querySelector("[data-filter-status]");
-  const minorGroup = document.querySelector("[data-minor-group]");
-  const minorCountEl = document.querySelector("[data-minor-count]");
 
   let activeStage = "";
   let activeTopic = "";
   let query = "";
 
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("q") && searchInput) {
+    searchInput.value = params.get("q");
+    query = searchInput.value.trim().toLowerCase();
+  }
+
   function apply() {
     let visible = 0;
-    let minorVisible = 0;
     const filtering = Boolean(activeStage || activeTopic || query);
 
     for (const card of cards) {
@@ -27,16 +30,7 @@
       const show = stageOk && topicOk && searchOk;
 
       card.classList.toggle("is-hidden", !show);
-      if (show) {
-        visible += 1;
-        if (minorGroup && minorGroup.contains(card)) minorVisible += 1;
-      }
-    }
-
-    if (minorGroup) {
-      minorGroup.classList.toggle("is-hidden", minorVisible === 0);
-      if (minorCountEl) minorCountEl.textContent = String(minorVisible);
-      if (filtering && minorVisible > 0) minorGroup.open = true;
+      if (show) visible += 1;
     }
 
     if (statusEl) {
@@ -54,10 +48,9 @@
     });
   }
 
-  for (const btn of topicButtons) {
-    btn.addEventListener("click", () => {
-      activeTopic = btn.dataset.filterTopic || "";
-      topicButtons.forEach((b) => b.classList.toggle("active", b === btn));
+  if (topicSelect) {
+    topicSelect.addEventListener("change", () => {
+      activeTopic = topicSelect.value;
       apply();
     });
   }
@@ -68,4 +61,6 @@
       apply();
     });
   }
+
+  if (query) apply();
 })();

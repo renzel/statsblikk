@@ -1,0 +1,220 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% if brief %}
+<section class="brief-box" aria-label="Uken på 30 sekunder">
+  <div class="brief-head">
+    <span class="brief-kicker">Uken på 30 sekunder</span>
+    <span class="brief-tag">{% if brief.ai_generated %}AI-oppsummert{% else %}Utvalgte toppsaker{% endif %}</span>
+  </div>
+  <h2 class="brief-title">{{ brief.headline }}</h2>
+  <ul class="brief-list">
+    {% for item in brief.bullets %}
+    <li>
+      {% if item.stage_short %}
+        <span class="kicker kicker--inline kicker--{{ item.stage_css }}">{{ item.stage_short }}</span>
+      {% endif %}
+      {% if item.story_path %}
+        <a href="{{ root }}{{ item.story_path }}">{{ item.text }}</a>
+      {% else %}
+        {{ item.text }}
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if lead_story %}
+<section class="front-grid" aria-label="Hovedsaker og siste nytt">
+  <div class="front-primary">
+    <article class="lead-story">
+      <div class="kicker-row">
+        <span class="kicker kicker--{{ lead_story.stage_css }}">{{ lead_story.stage_short }}</span>
+        {% if lead_story.primary_topic %}
+          <span class="kicker-sep">·</span>
+          <a class="kicker-topic" href="{{ root }}tema/{{ lead_story.primary_topic[0] }}/">{{ lead_story.primary_topic[1] }}</a>
+        {% endif %}
+        {% if lead_story.deadline_label and lead_story.is_open %}
+          <span class="kicker-sep">·</span>
+          <span class="kicker-deadline">Frist {{ lead_story.deadline_label }}</span>
+        {% endif %}
+      </div>
+      <h1 class="lead-title">
+        <a href="{{ root }}{{ lead_story.story_path }}">{{ lead_story.plain_title }}</a>
+      </h1>
+      <p class="lead-deck">{{ lead_story.what }}</p>
+      {% if lead_story.who %}
+      <p class="lead-who"><strong>Berører:</strong> {{ lead_story.who }}</p>
+      {% endif %}
+      <p class="story-meta">
+        <span>{{ lead_story.ministry }}</span>
+        <span>·</span>
+        <time datetime="{{ lead_story.published.isoformat() }}">{{ lead_story.published_label }}</time>
+        <span>·</span>
+        <a href="{{ root }}{{ lead_story.story_path }}" class="read-more">Les hele saken →</a>
+      </p>
+    </article>
+
+    {% if featured_stories %}
+    <div class="secondary-grid">
+      {% for story in featured_stories %}
+      <article class="story-teaser">
+        <div class="kicker-row">
+          <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+          {% if story.primary_topic %}
+            <span class="kicker-sep">·</span>
+            <a class="kicker-topic" href="{{ root }}tema/{{ story.primary_topic[0] }}/">{{ story.primary_topic[1] }}</a>
+          {% endif %}
+        </div>
+        <h2 class="teaser-title">
+          <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+        </h2>
+        <p class="teaser-lead">{{ story.lead }}</p>
+        <p class="story-meta">
+          <span>{{ story.ministry }}</span>
+          <span>·</span>
+          <time datetime="{{ story.published.isoformat() }}">{{ story.published_short }}</time>
+          {% if story.deadline_label and story.is_open %}
+            <span>·</span>
+            <span class="meta-deadline">Frist {{ story.deadline_label }}</span>
+          {% endif %}
+        </p>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <aside class="wire-rail" aria-label="Siste nytt">
+    <div class="section-rule">
+      <h2 class="rail-heading">Siste fra regjeringen</h2>
+      <a href="{{ root }}sok/" class="section-more">Alle →</a>
+    </div>
+    <ol class="wire-list">
+      {% for story in latest_wire %}
+      <li class="wire-item">
+        <div class="wire-meta">
+          <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+          <time datetime="{{ story.published.isoformat() }}">{{ story.published_short }}</time>
+        </div>
+        <a href="{{ root }}{{ story.story_path }}" class="wire-link">{{ story.plain_title }}</a>
+      </li>
+      {% endfor %}
+    </ol>
+  </aside>
+</section>
+{% else %}
+<p class="empty-state">Ingen saker registrert ennå.</p>
+{% endif %}
+
+{% if latest_statsrad %}
+<section class="band band--tinted" aria-label="Siste fra statsråd">
+  <div class="section-rule">
+    <div>
+      <span class="kicker kicker--statsrad">Fredagens statsråd</span>
+      <h2 class="band-heading">Vedtatt i statsråd {{ latest_statsrad.label }}</h2>
+    </div>
+    <a href="{{ root }}statsrad/" class="section-more">Alle statsråd →</a>
+  </div>
+
+  <div class="statsrad-grid">
+    {% for story in latest_statsrad.main %}
+    <article class="statsrad-card">
+      <p class="story-meta">
+        <span>{{ story.section or "Vedtak" }}</span> · <span>{{ story.ministry }}</span>
+      </p>
+      <h3 class="compact-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h3>
+      <p class="compact-lead">{{ story.lead }}</p>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% if latest_statsrad.minor %}
+  <details class="minor-drawer">
+    <summary>Mindre saker og utnevnelser fra {{ latest_statsrad.label }} ({{ latest_statsrad.minor | length }})</summary>
+    <ul class="minor-list">
+      {% for story in latest_statsrad.minor %}
+      <li>
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+        <span class="minor-meta">· {{ story.ministry }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if closing_soon %}
+<section class="band" aria-label="Høringer med frist snart">
+  <div class="section-rule">
+    <div>
+      <span class="kicker kicker--horing">Åpne høringer</span>
+      <h2 class="band-heading">Nærmeste høringsfrister</h2>
+    </div>
+    <a href="{{ root }}horinger/" class="section-more">Se alle {{ open_count }} åpne høringer →</a>
+  </div>
+  <div class="deadline-grid">
+    {% for story in closing_soon %}
+    <article class="deadline-card">
+      <div class="deadline-top">
+        <span class="deadline-date">Frist {{ story.deadline_label }}</span>
+        {% if story.days_left is not none and story.days_left >= 0 %}
+          <span class="deadline-days {% if story.days_left <= 14 %}is-urgent{% endif %}">
+            {% if story.days_left == 0 %}I dag{% elif story.days_left == 1 %}1 dag igjen{% else %}{{ story.days_left }} dager{% endif %}
+          </span>
+        {% endif %}
+      </div>
+      <h3 class="compact-title">
+        <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+      </h3>
+      <p class="story-meta">{{ story.ministry }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if more_stories %}
+<section class="band" aria-label="Flere saker">
+  <div class="section-rule">
+    <h2 class="band-heading">Flere saker fra den siste tiden</h2>
+    <a href="{{ root }}sok/" class="section-more">Søk i alle {{ total_count }} saker →</a>
+  </div>
+  <div class="digest-list">
+    {% for story in more_stories %}
+    <article class="digest-row">
+      <div class="digest-date">{{ story.published_short }}</div>
+      <div class="digest-body">
+        <div class="kicker-row">
+          <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_short }}</span>
+          {% if story.primary_topic %}
+            <span class="kicker-sep">·</span>
+            <a class="kicker-topic" href="{{ root }}tema/{{ story.primary_topic[0] }}/">{{ story.primary_topic[1] }}</a>
+          {% endif %}
+        </div>
+        <h3 class="digest-title">
+          <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
+        </h3>
+        <p class="digest-lead">{{ story.lead }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if all_weeks %}
+<section class="archive-band" aria-label="Ukearkiv">
+  <h2 class="archive-heading">Ukearkiv</h2>
+  <div class="archive-links">
+    {% for key, label, range_label, count in all_weeks %}
+      <a href="{{ root }}uke/{{ key }}/" class="archive-link">{{ label }} <span>({{ count }})</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

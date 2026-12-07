@@ -1,5 +1,6 @@
-"""Static site generator (Python + Jinja2 + semantic CSS + vanilla JS) for Statsblikk."""
+"""Static newspaper site generator (Python + Jinja2 + editorial CSS + vanilla JS) for Statsblikk."""
 
+import re
 import shutil
 import urllib.parse
 from collections.abc import Mapping, Sequence
@@ -9,37 +10,90 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from .config import AppConfig, Override
+from .config import AppConfig, Override, Topic
 from .domain import ItemId, Significance, Stage, iso_week_key, long_date, short_date
 from .sources import not_covered
-from .store import RunRecord, StoredItem
+from .store import RunRecord, StoredItem, WeeklyBrief
 
 TEMPLATES_DIR = Path(__file__).parent / "templates"
 STATIC_DIR = Path(__file__).parent / "static"
 DEFAULT_REPO_URL = "https://github.com/renzel/statsblikk"
 
+_WEEKDAYS_NB = ("Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag", "Søndag")
+
+_STAGE_SHORT = {
+    Stage.HORING: "Høring",
+    Stage.PROPOSISJON: "Lovforslag",
+    Stage.MELDING: "Stortingsmelding",
+    Stage.STATSRAD: "Vedtatt i statsråd",
+}
+
+_STAGE_EXPLAINER = {
+    Stage.HORING: (
+        "Høring betyr at departementet har sendt ut et forslag for å få innspill før regjeringen bestemmer seg. "
+        "Ingenting er vedtatt ennå."
+    ),
+    Stage.PROPOSISJON: (
+        "Proposisjon betyr at regjeringen nå ber Stortinget om å vedta et konkret lov- eller budsjettforslag. "
+        "Det er Stortinget som avgjør om forslaget blir vedtatt."
+    ),
+    Stage.MELDING: (
+        "Stortingsmelding betyr at regjeringen legger fram en større drøfting eller strategi for Stortinget, "
+        "uten et direkte lovvedtak i denne omgang."
+    ),
+    Stage.STATSRAD: (
+        "Vedtatt i statsråd betyr at Kongen i statsråd har fattet et formelt vedtak — for eksempel fastsatt en "
+        "forskrift, sanksjonert en lov eller gjort en utnevnelse."
+    ),
+}
+
+_STAGE_STEP = {
+    Stage.HORING: 1,
+    Stage.PROPOSISJON: 2,
+    Stage.MELDING: 2,
+    Stage.STATSRAD: 3,
+}
+
+
+def item_slug(item_id: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", item_id.casefold()).strip("-") or "sak"
+
 
 @dataclass(frozen=True, slots=True)
-class CardView:
+class StoryView:
     id: str
+    slug: str
+    story_path: str
     stage: Stage
     stage_label: str
+    stage_short: str
     stage_css: str
+    stage_step: int
+    stage_explainer: str
     plain_title: str
     official_title: str
     ministry: str
+    section: str
     what_label: str
     what: str
+    lead: str
     who: str
+    why_important: str
     topics: tuple[tuple[str, str], ...]
+    primary_topic: tuple[str, str] | None
     topic_slugs: str
     significance: Significance
     uncertain: bool
     manual: bool
     has_summary: bool
+    model: str
+    published: date
     published_label: str
+    published_short: str
+    deadline: date | None
     deadline_label: str | None
     days_left: int | None
+    is_open: bool
     url: str
     related: tuple[tuple[str, str], ...]
     report_url: str
@@ -47,13 +101,37 @@ class CardView:
 
 
 @dataclass(frozen=True, slots=True)
+class BriefBullet:
+    text: str
+    story_path: str | None
+    stage_short: str
+    stage_css: str
+
+
+@dataclass(frozen=True, slots=True)
+class BriefView:
+    headline: str
+    bullets: tuple[BriefBullet, ...]
+    ai_generated: bool
+
+
+@dataclass(frozen=True, slots=True)
 class WeekPage:
     key: str
     label: str
     range_label: str
-    major_and_normal: tuple[CardView, ...]
-    minor: tuple[CardView, ...]
+    major_and_normal: tuple[StoryView, ...]
+    minor: tuple[StoryView, ...]
     total: int
+
+
+@dataclass(frozen=True, slots=True)
+class StatsradDay:
+    day: date
+    label: str
+    url: str
+    main: tuple[StoryView, ...]
+    minor: tuple[StoryView, ...]
 
 
 def build_site(
@@ -64,30 +142,65 @@ def build_site(
     output_dir: Path,
     today: date,
     latest_run: RunRecord | None = None,
+    brief: WeeklyBrief | None = None,
     repo_url: str = DEFAULT_REPO_URL,
 ) -> dict[str, int]:
-    """Render the full static site into `output_dir`. Returns page/item counts."""
+    """Render the full newspaper static site into `output_dir`. Returns page/item counts."""
     effective: list[StoredItem] = []
     for item in items.values():
         resolved = item.with_override(overrides.get(item.id))
         if resolved is not None:
             effective.append(resolved)
 
-    weeks_map: dict[str, list[StoredItem]] = {}
-    for item in effective:
-        weeks_map.setdefault(iso_week_key(item.effective_date()), []).append(item)
-
-    sorted_week_keys = sorted(weeks_map.keys(), reverse=True)
-    week_pages = [
-        _build_week_page(key, weeks_map[key], config=config, today=today, repo_url=repo_url)
-        for key in sorted_week_keys
-    ]
+    stories = [_story_view(item, config=config, today=today, repo_url=repo_url) for item in effective]
+    stories.sort(key=lambda s: (s.published, s.id), reverse=True)
+    by_id = {s.id: s for s in stories}
 
     open_horinger = sorted(
-        (item for item in effective if item.is_open_horing(today)),
-        key=lambda i: (i.deadline or date.max, i.id),
+        (s for s in stories if s.is_open),
+        key=lambda s: (s.deadline or date.max, s.id),
     )
-    open_cards = tuple(_card_view(item, config=config, today=today, repo_url=repo_url) for item in open_horinger)
+    closing_soon = tuple(s for s in open_horinger if s.deadline is not None)[:6]
+
+    proposisjoner = [s for s in stories if s.stage in (Stage.PROPOSISJON, Stage.MELDING)]
+    statsrad_stories = [s for s in stories if s.stage is Stage.STATSRAD]
+    statsrad_days = _group_statsrad_days(statsrad_stories)
+
+    # Rolling front page: prioritize recent major/normal stories so Monday morning is never empty.
+    non_minor = [s for s in stories if s.significance is not Significance.MINOR]
+    recent_cutoff = today - timedelta(days=14)
+    recent_pool = [s for s in non_minor if s.published >= recent_cutoff]
+    if len(recent_pool) < 7:
+        recent_pool = non_minor[:14]
+
+    sig_rank = {Significance.MAJOR: 0, Significance.NORMAL: 1, Significance.MINOR: 2}
+    ranked_front = sorted(
+        recent_pool,
+        key=lambda s: (sig_rank[s.significance], -s.published.toordinal(), s.id),
+    )
+    lead_story = ranked_front[0] if ranked_front else (stories[0] if stories else None)
+    featured_stories = tuple(s for s in ranked_front[1:7])
+    featured_ids = {s.id for s in (lead_story, *featured_stories) if s is not None}
+
+    latest_wire = tuple(s for s in non_minor if s.id != (lead_story.id if lead_story else ""))[:12]
+    more_stories = tuple(s for s in non_minor if s.id not in featured_ids)[:12]
+    latest_statsrad = statsrad_days[0] if statsrad_days else None
+
+    brief_view = _build_brief_view(brief, ranked_front, by_id)
+
+    # Week archive pages.
+    weeks_map: dict[str, list[StoryView]] = {}
+    for story in stories:
+        weeks_map.setdefault(iso_week_key(story.published), []).append(story)
+    week_pages = [_build_week_page(key, weeks_map[key]) for key in sorted(weeks_map.keys(), reverse=True)]
+
+    # Topic pages (only topics with items appear in the active strip, though all topic pages are generated).
+    topic_map: dict[str, list[StoryView]] = {t.slug: [] for t in config.topics}
+    for story in stories:
+        for slug, _ in story.topics:
+            if slug in topic_map:
+                topic_map[slug].append(story)
+    active_topics = tuple((t, len(topic_map[t.slug])) for t in config.topics if topic_map[t.slug])
 
     if output_dir.exists():
         shutil.rmtree(output_dir)
@@ -102,38 +215,143 @@ def build_site(
     )
 
     shared = {
+        "today_label": f"{_WEEKDAYS_NB[today.weekday()]} {long_date(today)}",
         "topics": config.topics,
-        "stages": tuple((s.value, s.label) for s in Stage),
+        "active_topics": active_topics,
+        "stages": tuple((s.value, _STAGE_SHORT[s]) for s in Stage),
         "not_covered": not_covered(),
         "repo_url": repo_url.rstrip("/"),
         "latest_run": latest_run,
         "updated_label": _format_updated(latest_run),
         "failed_sources": latest_run.failed_sources() if latest_run else (),
-        "open_count": len(open_cards),
+        "open_count": len(open_horinger),
+        "total_count": len(stories),
         "all_weeks": tuple((w.key, w.label, w.range_label, w.total) for w in week_pages),
     }
 
-    week_tmpl = env.get_template("week.html")
-    open_tmpl = env.get_template("open_horinger.html")
-    about_tmpl = env.get_template("about.html")
-
-    # Front page: newest week with items (or an empty current-week placeholder).
-    front_week = week_pages[0] if week_pages else _empty_week(today)
+    # 1. Front page (/)
+    front_tmpl = env.get_template("front.html")
     (output_dir / "index.html").write_text(
-        week_tmpl.render(
+        front_tmpl.render(
             **shared,
             root="./",
             active_nav="home",
-            page_title="Statsblikk — Denne uken i regjeringen",
-            week=front_week,
-            is_front=True,
-            prev_week=week_pages[1].key if len(week_pages) > 1 else None,
-            next_week=None,
+            page_title="Statsblikk — Regjeringen i klartekst",
+            brief=brief_view,
+            lead_story=lead_story,
+            featured_stories=featured_stories,
+            latest_wire=latest_wire,
+            latest_statsrad=latest_statsrad,
+            closing_soon=closing_soon,
+            more_stories=more_stories,
         ),
         encoding="utf-8",
     )
 
-    # Individual week archive pages.
+    # 2. Dedicated story pages (/sak/<slug>/)
+    story_tmpl = env.get_template("story.html")
+    for story in stories:
+        related_stories = _related_stories(story, non_minor, limit=3)
+        story_dir = output_dir / "sak" / story.slug
+        story_dir.mkdir(parents=True, exist_ok=True)
+        (story_dir / "index.html").write_text(
+            story_tmpl.render(
+                **shared,
+                root="../../",
+                active_nav=_nav_for_stage(story.stage),
+                page_title=f"{story.plain_title} — Statsblikk",
+                story=story,
+                related_stories=related_stories,
+            ),
+            encoding="utf-8",
+        )
+
+    # 3. Stage section pages (/horinger/, /apne-horinger/, /lovforslag/, /statsrad/)
+    horinger_tmpl = env.get_template("open_horinger.html")
+    for folder in ("horinger", "apne-horinger"):
+        target_dir = output_dir / folder
+        target_dir.mkdir(parents=True, exist_ok=True)
+        (target_dir / "index.html").write_text(
+            horinger_tmpl.render(
+                **shared,
+                root="../",
+                active_nav="horinger",
+                page_title="Åpne høringer — Statsblikk",
+                stories=open_horinger,
+            ),
+            encoding="utf-8",
+        )
+
+    section_tmpl = env.get_template("section.html")
+    lov_dir = output_dir / "lovforslag"
+    lov_dir.mkdir(parents=True, exist_ok=True)
+    (lov_dir / "index.html").write_text(
+        section_tmpl.render(
+            **shared,
+            root="../",
+            active_nav="lovforslag",
+            page_title="Lovforslag og meldinger — Statsblikk",
+            eyebrow="Til Stortinget",
+            heading="Lovforslag og stortingsmeldinger",
+            subtitle=(
+                f"{len(proposisjoner)} proposisjoner og meldinger fra regjeringen til Stortinget, "
+                "sortert med nyeste først."
+            ),
+            stories=proposisjoner,
+        ),
+        encoding="utf-8",
+    )
+
+    statsrad_tmpl = env.get_template("statsrad.html")
+    sr_dir = output_dir / "statsrad"
+    sr_dir.mkdir(parents=True, exist_ok=True)
+    (sr_dir / "index.html").write_text(
+        statsrad_tmpl.render(
+            **shared,
+            root="../",
+            active_nav="statsrad",
+            page_title="Offisielt fra statsråd — Statsblikk",
+            days=statsrad_days,
+        ),
+        encoding="utf-8",
+    )
+
+    # 4. Topic pages (/tema/<slug>/)
+    for topic in config.topics:
+        t_stories = topic_map[topic.slug]
+        t_dir = output_dir / "tema" / topic.slug
+        t_dir.mkdir(parents=True, exist_ok=True)
+        (t_dir / "index.html").write_text(
+            section_tmpl.render(
+                **shared,
+                root="../../",
+                active_nav=f"topic:{topic.slug}",
+                page_title=f"{topic.label} — Statsblikk",
+                eyebrow="Tema",
+                heading=topic.label,
+                subtitle=f"{len(t_stories)} {'sak' if len(t_stories) == 1 else 'saker'} innen {topic.label.lower()}.",
+                stories=t_stories,
+            ),
+            encoding="utf-8",
+        )
+
+    # 5. Archive-wide search & filter page (/sok/)
+    search_tmpl = env.get_template("search.html")
+    sok_dir = output_dir / "sok"
+    sok_dir.mkdir(parents=True, exist_ok=True)
+    (sok_dir / "index.html").write_text(
+        search_tmpl.render(
+            **shared,
+            root="../",
+            active_nav="search",
+            page_title="Søk i alle saker — Statsblikk",
+            stories=stories,
+        ),
+        encoding="utf-8",
+    )
+
+    # 6. Week archive pages (/uke/<YYYY>-W<WW>/)
+    week_tmpl = env.get_template("week.html")
     for idx, week in enumerate(week_pages):
         week_dir = output_dir / "uke" / week.key
         week_dir.mkdir(parents=True, exist_ok=True)
@@ -143,31 +361,17 @@ def build_site(
             week_tmpl.render(
                 **shared,
                 root="../../",
-                active_nav="home" if idx == 0 else "archive",
-                page_title=f"Statsblikk — {week.label}",
+                active_nav="archive",
+                page_title=f"{week.label} — Statsblikk",
                 week=week,
-                is_front=False,
                 prev_week=prev_key,
                 next_week=next_key,
             ),
             encoding="utf-8",
         )
 
-    # Open consultations page.
-    open_dir = output_dir / "apne-horinger"
-    open_dir.mkdir(parents=True, exist_ok=True)
-    (open_dir / "index.html").write_text(
-        open_tmpl.render(
-            **shared,
-            root="../",
-            active_nav="open",
-            page_title="Åpne høringer — Statsblikk",
-            cards=open_cards,
-        ),
-        encoding="utf-8",
-    )
-
-    # About / transparency page.
+    # 7. About page (/om/)
+    about_tmpl = env.get_template("about.html")
     about_dir = output_dir / "om"
     about_dir.mkdir(parents=True, exist_ok=True)
     (about_dir / "index.html").write_text(
@@ -181,28 +385,71 @@ def build_site(
     )
 
     return {
-        "items": len(effective),
+        "items": len(stories),
         "weeks": len(week_pages),
-        "open_horinger": len(open_cards),
+        "open_horinger": len(open_horinger),
+        "topics": len(config.topics),
     }
 
 
-def _build_week_page(
-    key: str,
-    week_items: Sequence[StoredItem],
-    *,
-    config: AppConfig,
-    today: date,
-    repo_url: str,
-) -> WeekPage:
-    sig_rank = {Significance.MAJOR: 0, Significance.NORMAL: 1, Significance.MINOR: 2}
-    cards = [_card_view(item, config=config, today=today, repo_url=repo_url) for item in week_items]
-    ordered = sorted(
-        zip(week_items, cards, strict=True),
-        key=lambda pair: (sig_rank[pair[1].significance], -pair[0].effective_date().toordinal(), pair[0].id),
+def _build_brief_view(
+    brief: WeeklyBrief | None,
+    ranked_front: Sequence[StoryView],
+    by_id: Mapping[str, StoryView],
+) -> BriefView | None:
+    if brief is not None and brief.bullets:
+        bullets = []
+        for text, ref_id in brief.bullets:
+            linked = by_id.get(ref_id)
+            bullets.append(
+                BriefBullet(
+                    text=text,
+                    story_path=linked.story_path if linked else None,
+                    stage_short=linked.stage_short if linked else "",
+                    stage_css=linked.stage_css if linked else "",
+                )
+            )
+        return BriefView(headline=brief.headline, bullets=tuple(bullets), ai_generated=True)
+
+    # Deterministic editorial fallback from top recent major/normal items until an AI brief is generated.
+    picks = ranked_front[:3]
+    if not picks:
+        return None
+    fallback_bullets = tuple(
+        BriefBullet(
+            text=s.plain_title,
+            story_path=s.story_path,
+            stage_short=s.stage_short,
+            stage_css=s.stage_css,
+        )
+        for s in picks
     )
-    main = tuple(card for _, card in ordered if card.significance is not Significance.MINOR)
-    minor = tuple(card for _, card in ordered if card.significance is Significance.MINOR)
+    return BriefView(
+        headline="De viktigste sakene fra regjeringen den siste tiden",
+        bullets=fallback_bullets,
+        ai_generated=False,
+    )
+
+
+def _group_statsrad_days(stories: Sequence[StoryView]) -> list[StatsradDay]:
+    by_day: dict[date, list[StoryView]] = {}
+    for story in stories:
+        by_day.setdefault(story.published, []).append(story)
+    sig_rank = {Significance.MAJOR: 0, Significance.NORMAL: 1, Significance.MINOR: 2}
+    days: list[StatsradDay] = []
+    for day in sorted(by_day.keys(), reverse=True):
+        group = sorted(by_day[day], key=lambda s: (sig_rank[s.significance], s.id))
+        main = tuple(s for s in group if s.significance is not Significance.MINOR)
+        minor = tuple(s for s in group if s.significance is Significance.MINOR)
+        days.append(StatsradDay(day=day, label=long_date(day), url=group[0].url, main=main, minor=minor))
+    return days
+
+
+def _build_week_page(key: str, week_stories: Sequence[StoryView]) -> WeekPage:
+    sig_rank = {Significance.MAJOR: 0, Significance.NORMAL: 1, Significance.MINOR: 2}
+    ordered = sorted(week_stories, key=lambda s: (sig_rank[s.significance], -s.published.toordinal(), s.id))
+    main = tuple(s for s in ordered if s.significance is not Significance.MINOR)
+    minor = tuple(s for s in ordered if s.significance is Significance.MINOR)
     label, range_label = _week_labels(key)
     return WeekPage(
         key=key,
@@ -210,22 +457,27 @@ def _build_week_page(
         range_label=range_label,
         major_and_normal=main,
         minor=minor,
-        total=len(cards),
+        total=len(ordered),
     )
 
 
-def _empty_week(today: date) -> WeekPage:
-    key = iso_week_key(today)
-    label, range_label = _week_labels(key)
-    return WeekPage(key=key, label=label, range_label=range_label, major_and_normal=(), minor=(), total=0)
+def _related_stories(target: StoryView, pool: Sequence[StoryView], *, limit: int) -> tuple[StoryView, ...]:
+    target_topics = {slug for slug, _ in target.topics}
+    matches = [
+        s
+        for s in pool
+        if s.id != target.id and target_topics.intersection(slug for slug, _ in s.topics)
+    ]
+    return tuple(matches[:limit])
 
 
-def _card_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: str) -> CardView:
+def _story_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: str) -> StoryView:
     summary = item.summary
     if summary is not None:
         plain_title = summary.plain_title
         what = summary.what
         who = summary.who
+        why_important = summary.significance_reason
         topic_pairs = tuple(
             (slug, config.topic_by_slug[slug].label) for slug in summary.topics if slug in config.topic_by_slug
         )
@@ -233,21 +485,24 @@ def _card_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: st
         uncertain = summary.uncertain
         manual = summary.manual
         has_summary = True
+        model = summary.model
     else:
         plain_title = item.title
         what = "Oppsummering venter på neste KI-kjøring. Les saken direkte på regjeringen.no."
         who = ""
-        fallback_topic = config.topic_by_slug.get("forvaltning")
+        why_important = ""
+        fallback_topic: Topic | None = config.topic_by_slug.get("forvaltning")
         topic_pairs = ((fallback_topic.slug, fallback_topic.label),) if fallback_topic else ()
         significance = Significance.NORMAL
         uncertain = True
         manual = False
         has_summary = False
+        model = ""
 
-    what_label = "Hva er vedtatt" if item.stage is Stage.STATSRAD else "Hva foreslås"
+    slug = item_slug(item.id)
+    published = item.effective_date()
     days = (item.deadline - today).days if item.deadline is not None else None
     deadline_label = short_date(item.deadline) if item.deadline is not None else None
-    published_label = long_date(item.effective_date())
     report_url = _report_issue_url(repo_url, item)
     search_blob = " ".join(
         part
@@ -263,31 +518,59 @@ def _card_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: st
         if part
     ).casefold()
 
-    return CardView(
+    return StoryView(
         id=item.id,
+        slug=slug,
+        story_path=f"sak/{slug}/",
         stage=item.stage,
         stage_label=item.stage.label,
+        stage_short=_STAGE_SHORT[item.stage],
         stage_css=item.stage.value,
+        stage_step=_STAGE_STEP[item.stage],
+        stage_explainer=_STAGE_EXPLAINER[item.stage],
         plain_title=plain_title,
         official_title=item.title,
         ministry=item.ministry,
-        what_label=what_label,
+        section=item.section,
+        what_label="Hva er vedtatt" if item.stage is Stage.STATSRAD else "Hva foreslås",
         what=what,
+        lead=_truncate(what, 190),
         who=who,
+        why_important=why_important,
         topics=topic_pairs,
-        topic_slugs=" ".join(slug for slug, _ in topic_pairs),
+        primary_topic=topic_pairs[0] if topic_pairs else None,
+        topic_slugs=" ".join(s for s, _ in topic_pairs),
         significance=significance,
         uncertain=uncertain,
         manual=manual,
         has_summary=has_summary,
-        published_label=published_label,
+        model=model,
+        published=published,
+        published_label=long_date(published),
+        published_short=short_date(published),
+        deadline=item.deadline,
         deadline_label=deadline_label,
         days_left=days,
+        is_open=item.is_open_horing(today),
         url=item.url,
         related=item.related,
         report_url=report_url,
         search_blob=search_blob,
     )
+
+
+def _nav_for_stage(stage: Stage) -> str:
+    if stage is Stage.HORING:
+        return "horinger"
+    if stage in (Stage.PROPOSISJON, Stage.MELDING):
+        return "lovforslag"
+    return "statsrad"
+
+
+def _truncate(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
 
 
 def _report_issue_url(repo_url: str, item: StoredItem) -> str:

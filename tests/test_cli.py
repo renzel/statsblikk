@@ -71,8 +71,11 @@ def test_end_to_end_update_and_offline_build(tmp_path: Path):
 
     html = (out_dir / "index.html").read_text(encoding="utf-8")
     assert "Enkel tittel: Prop. 33 L (2026–2027)" in html
-    assert "AI-oppsummert" in html
-    assert "https://github.com/example/statsblikk/issues/new" in html
+    assert "sak/prop-3195440/" in html
+
+    story_html = (out_dir / "sak" / "prop-3195440" / "index.html").read_text(encoding="utf-8")
+    assert "AI-oppsummert" in story_html
+    assert "https://github.com/example/statsblikk/issues/new" in story_html
 
     # Offline rebuild should produce the exact same site without touching the network.
     out_dir_2 = tmp_path / "dist2"

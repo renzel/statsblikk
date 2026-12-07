@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="article-shell">
+  <nav class="breadcrumbs" aria-label="Brødsmulesti">
+    <a href="{{ root }}">Forsiden</a>
+    <span>/</span>
+    {% if story.stage.value == 'horing' %}
+      <a href="{{ root }}horinger/">Høringer</a>
+    {% elif story.stage.value == 'statsrad' %}
+      <a href="{{ root }}statsrad/">Statsråd</a>
+    {% else %}
+      <a href="{{ root }}lovforslag/">Lovforslag og meldinger</a>
+    {% endif %}
+    {% if story.primary_topic %}
+      <span>/</span>
+      <a href="{{ root }}tema/{{ story.primary_topic[0] }}/">{{ story.primary_topic[1] }}</a>
+    {% endif %}
+  </nav>
+
+  <header class="article-header">
+    <div class="kicker-row">
+      <span class="kicker kicker--{{ story.stage_css }}">{{ story.stage_label }}</span>
+      {% for slug, label in story.topics %}
+        <span class="kicker-sep">·</span>
+        <a class="kicker-topic" href="{{ root }}tema/{{ slug }}/">{{ label }}</a>
+      {% endfor %}
+    </div>
+
+    <h1 class="article-title">{{ story.plain_title }}</h1>
+
+    <p class="article-official">
+      <strong>Offisiell tittel:</strong> {{ story.official_title }}
+    </p>
+
+    <div class="article-byline">
+      <span>{{ story.ministry }}</span>
+      <span>·</span>
+      <time datetime="{{ story.published.isoformat() }}">Publisert {{ story.published_label }}</time>
+      {% if story.manual %}
+        <span>·</span>
+        <span class="badge badge--manual">Redigert manuelt</span>
+      {% elif story.has_summary %}
+        <span>·</span>
+        <span class="badge badge--ai">AI-oppsummert</span>
+      {% endif %}
+    </div>
+
+    {% if story.deadline_label %}
+    <div class="deadline-banner {% if story.days_left is not none and story.days_left <= 14 and story.days_left >= 0 %}is-urgent{% endif %}">
+      <strong>Høringsfrist: {{ story.deadline_label }}</strong>
+      {% if story.days_left is not none and story.days_left >= 0 %}
+        <span>— {% if story.days_left == 0 %}fristen er i dag{% elif story.days_left == 1 %}1 dag igjen{% else %}{{ story.days_left }} dager igjen{% endif %}.</span>
+      {% elif story.days_left is not none %}
+        <span>— høringsfristen er passert.</span>
+      {% endif %}
+    </div>
+    {% endif %}
+  </header>
+
+  <section class="process-box" aria-label="Hvor i prosessen er denne saken">
+    <p class="process-label">Hvor i prosessen er denne saken?</p>
+    <ol class="process-steps">
+      <li class="process-step {% if story.stage_step == 1 %}is-current{% elif story.stage_step > 1 %}is-passed{% endif %}">
+        <span class="step-num">1</span>
+        <span class="step-name">Høring</span>
+        <span class="step-desc">Forslag ute til innspill</span>
+      </li>
+      <li class="process-step {% if story.stage_step == 2 %}is-current{% elif story.stage_step > 2 %}is-passed{% endif %}">
+        <span class="step-num">2</span>
+        <span class="step-name">Til Stortinget</span>
+        <span class="step-desc">Lovforslag eller melding</span>
+      </li>
+      <li class="process-step {% if story.stage_step == 3 %}is-current{% endif %}">
+        <span class="step-num">3</span>
+        <span class="step-name">Vedtatt i statsråd</span>
+        <span class="step-desc">Formell beslutning</span>
+      </li>
+    </ol>
+    <p class="process-explainer">{{ story.stage_explainer }}</p>
+  </section>
+
+  <section class="article-body">
+    <div class="article-block">
+      <h2>{{ story.what_label }}</h2>
+      <p class="article-lead">{{ story.what }}</p>
+    </div>
+
+    {% if story.who %}
+    <div class="article-block">
+      <h2>Hvem berøres</h2>
+      <p>{{ story.who }}</p>
+    </div>
+    {% endif %}
+
+    {% if story.why_important %}
+    <div class="article-block">
+      <h2>Hvorfor saken er viktig</h2>
+      <p>{{ story.why_important }}</p>
+    </div>
+    {% endif %}
+
+    {% if story.related %}
+    <div class="article-block">
+      <h2>Relatert fra regjeringen.no</h2>
+      <ul class="related-external">
+        {% for r_title, r_url in story.related %}
+        <li><a href="{{ r_url }}" rel="noopener noreferrer">{{ r_title }} ↗</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+    <div class="article-cta">
+      <a href="{{ story.url }}" rel="noopener noreferrer" class="btn-primary">
+        Les originaldokumentet på regjeringen.no ↗
+      </a>
+      <a href="{{ story.report_url }}" rel="noopener noreferrer" class="btn-ghost">
+        Rapporter feil i oppsummeringen
+      </a>
+    </div>
+
+    <p class="article-colophon">
+      {% if story.manual %}
+        Denne teksten er redigert manuelt.
+      {% elif story.has_summary %}
+        Oppsummeringen er laget automatisk av KI ({{ story.model }}) basert på den offentlige siden på regjeringen.no.
+      {% endif %}
+      {% if story.uncertain and story.has_summary %}
+        <strong>Merk:</strong> Kildeteksten var kort — sjekk originaldokumentet for fullstendige detaljer.
+      {% endif %}
+      Sak-ID: <code>{{ story.id }}</code>.
+    </p>
+  </section>
+</article>
+
+{% if related_stories %}
+<section class="band" aria-label="Relaterte saker">
+  <div class="section-rule">
+    <h2 class="band-heading">Flere saker om samme tema</h2>
+  </div>
+  <div class="deadline-grid">
+    {% for rel in related_stories %}
+    <article class="deadline-card">
+      <div class="kicker-row">
+        <span class="kicker kicker--{{ rel.stage_css }}">{{ rel.stage_short }}</span>
+      </div>
+      <h3 class="compact-title">
+        <a href="{{ root }}{{ rel.story_path }}">{{ rel.plain_title }}</a>
+      </h3>
+      <p class="story-meta">{{ rel.ministry }} · {{ rel.published_short }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}
