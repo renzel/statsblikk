@@ -1,0 +1,54 @@
+# Fixed life-domain topic taxonomy and Claude summarization settings.
+# Every item is tagged with 1 to 2 slugs from [topics].
+
+[claude]
+model = "claude-sonnet-5-5"
+effort = "low"
+max_chars = 25000
+max_run_usd = 1.00
+usd_per_million_input = 2.0
+usd_per_million_output = 10.0
+
+[[topic]]
+slug = "skatt-okonomi"
+label = "Skatt og økonomi"
+
+[[topic]]
+slug = "helse-omsorg"
+label = "Helse og omsorg"
+
+[[topic]]
+slug = "skole-barn"
+label = "Skole, barn og utdanning"
+
+[[topic]]
+slug = "bolig-samferdsel"
+label = "Bolig, trafikk og samferdsel"
+
+[[topic]]
+slug = "arbeid-trygd"
+label = "Arbeidsliv og trygd"
+
+[[topic]]
+slug = "klima-energi"
+label = "Klima, natur og energi"
+
+[[topic]]
+slug = "justis-beredskap"
+label = "Justis, politi og beredskap"
+
+[[topic]]
+slug = "utenriks-forsvar"
+label = "Utenriks og forsvar"
+
+[[topic]]
+slug = "naering-landbruk"
+label = "Næring og landbruk"
+
+[[topic]]
+slug = "kultur-digitalt"
+label = "Kultur, medier og digitalt"
+
+[[topic]]
+slug = "forvaltning"
+label = "Annet og forvaltning"

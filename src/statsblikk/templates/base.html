@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="En enkel, nøytral ukesoversikt over forslag og vedtak fra regjeringen.no — skrevet i vanlig norsk.">
+  <link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="{{ root }}" class="brand-name">Statsblikk</a>
+        <span class="brand-tagline">Regjeringens forslag og vedtak, i klartekst</span>
+      </div>
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a href="{{ root }}" class="{% if active_nav == 'home' %}active{% endif %}">Denne uken</a>
+        <a href="{{ root }}apne-horinger/" class="{% if active_nav == 'open' %}active{% endif %}">
+          Åpne høringer{% if open_count %} <span class="nav-count">{{ open_count }}</span>{% endif %}
+        </a>
+        <a href="{{ root }}om/" class="{% if active_nav == 'about' %}active{% endif %}">Om siden</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% if failed_sources %}
+    <div class="notice-banner" role="status">
+      <strong>Merk:</strong> Ved siste innhenting kunne vi ikke hente fra: {{ failed_sources | join(", ") }}.
+      Oversikten kan mangle nylige saker fra disse kildene.
+    </div>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Hva Statsblikk ikke dekker</h2>
+        <ul class="not-covered">
+          {% for item in not_covered %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <p>
+          <strong>Uavhengig og åpen kildekode.</strong> Statsblikk er ikke tilknyttet regjeringen eller staten.
+          Alle oppsummeringer er generert med KI basert på offentlige sider på regjeringen.no (med mindre de er merket
+          <em>Redigert manuelt</em>). Kontroller alltid mot originalkilden.
+        </p>
+        <p>
+          {% if updated_label %}Sist oppdatert {{ updated_label }} · {% endif %}
+          <a href="{{ repo_url }}" rel="noopener noreferrer">Kildekode og KI-instruks på GitHub ↗</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ root }}assets/filter.js" defer></script>
+</body>
+</html>

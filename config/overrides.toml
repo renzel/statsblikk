@@ -1,0 +1,8 @@
+# Manual overrides keyed by item ID (e.g. "horing:3195829", "prop:3195440", "statsrad:3195786:forskrifter-1").
+# Any field set here wins over the AI summary at site build time and marks the item as manually edited.
+#
+# Example:
+# ["prop:3195440"]
+# plain_title = "Ny lov skal beskytte norsk forsvarsteknologi"
+# significance = "major"
+# hidden = false

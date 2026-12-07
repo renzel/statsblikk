@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="prose">
+  <p class="eyebrow">Åpenhet og metode</p>
+  <h1>Om Statsblikk</h1>
+
+  <p>
+    <strong>Statsblikk</strong> er et uavhengig, åpent kildekode-prosjekt som gjør det enklere for vanlige folk å
+    følge med på hva regjeringen faktisk foreslår og vedtar på
+    <a href="https://www.regjeringen.no/" rel="noopener noreferrer">regjeringen.no</a>.
+  </p>
+
+  <h2>Hva vi henter inn</h2>
+  <ul>
+    <li><strong>Høringer:</strong> Forslag departementene sender ut på offentlig høring før regler eller lover vedtas.</li>
+    <li><strong>Proposisjoner til Stortinget:</strong> Konkrete lov- og budsjettforslag regjeringen legger fram for Stortinget.</li>
+    <li><strong>Meldinger til Stortinget:</strong> Stortingsmeldinger om politikk, reformer og framtidsplaner.</li>
+    <li><strong>Offisielt fra statsråd:</strong> Fredagens formelle vedtak (forskrifter, sanksjoner, ikrafttredelser, utnevnelser og øvrige vedtak).</li>
+  </ul>
+
+  <h2>Hvordan KI brukes</h2>
+  <p>
+    Hver ny sak oppsummeres automatisk til nøytralt hverdagsspråk (bokmål) av en språkmodell (Anthropic Claude),
+    basert på den offisielle teksten på regjeringen.no. Alle oppsummeringer er merket <strong>AI-oppsummert</strong>,
+    viser alltid den offisielle tittelen rett under, og lenker direkte til kilden.
+  </p>
+  <p>
+    Rutinemessige forvaltningssaker — som enkeltutnevnelser og tekniske EØS-justeringer — samles nederst under
+    <em>Mindre saker</em> slik at saker som berører mange borgere kommer først, uten at noe skjules.
+  </p>
+
+  <h2>Personvern og opphavsrett</h2>
+  <p>
+    Statsblikk henter aldri innsendte høringssvar fra privatpersoner (<code>?showSvar=true</code>) og utelater
+    seksjonen <em>Klagesaker mv.</em> fra statsråd, som inneholder navn på enkeltpersoner. Råtekst fra regjeringen.no
+    lagres ikke i det offentlige kodearkivet — kun metadata, innholdssjekksummer og nyskrevne sammendrag.
+  </p>
+
+  <h2>Feil eller forbedringer?</h2>
+  <p>
+    Hver sak har en <em>Rapporter feil</em>-lenke. Hele kildekoden, temaoversikten og den eksakte KI-instruksen ligger
+    åpent på <a href="{{ repo_url }}" rel="noopener noreferrer">GitHub ↗</a>.
+  </p>
+</article>
+{% endblock %}

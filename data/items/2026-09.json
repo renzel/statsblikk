@@ -1,0 +1,417 @@
+[
+  {
+    "id": "horing:3173070",
+    "stage": "horing",
+    "title": "Høring av forslag om å presisere i opplæringsloven at skolene kan tilby elever å være med på gudstjenester og andre seremonier knyttet til religion og livssyn",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-om-a-presisere-i-opplaringsloven-at-skolene-kan-tilby-elever-a-vare-med-pa-gudstjenester-og-andre-seremonier-knyttet-til-religion-og-livssyn/id3173070/",
+    "published": "2026-09-30",
+    "deadline": "2027-01-06",
+    "status": "open",
+    "section": "",
+    "source_hash": "2c719dc18ea64b2221f7a3a81ef184d6c00986f1be2dd423919cf2873445421d",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om å presisere at skoler kan tilby elever å delta på gudstjenester og religiøse seremonier",
+      "what": "Kunnskapsdepartementet foreslår å endre opplæringsloven slik at det står tydelig at skolene kan tilby elever å være med på gudstjenester og andre seremonier knyttet til religion og livssyn. Forslaget er sendt på høring, med frist 6. januar 2027.",
+      "who": "Elever og foreldre, skoler, kommuner og fylkeskommuner, tros- og livssynssamfunn",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder en endring i opplæringsloven som angår skolehverdagen til mange elever og familier, og som berører spørsmål om religion og livssyn i skolen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171815",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i pengespillforskriften",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-pengespillforskriften/id3171815/",
+    "published": "2026-09-29",
+    "deadline": "2026-11-29",
+    "status": "closed",
+    "section": "",
+    "source_hash": "a989776ba016721d60bf811aadc626a9ba6fb94f859cb34b024508d616b51b05",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om nettpoker hos Norsk Tipping og nye krav til pengespillaktører",
+      "what": "Departementet sender på høring forslag om at Norsk Tipping kan tilby nettpoker. Det foreslås også at de største aktørene i pengespillmarkedet må rapportere avvik, og at reglene for utbetaling av Belago-midler fra bingo justeres noe.",
+      "who": "Norsk Tipping, de største pengespillaktørene, bingoarrangører og spillere",
+      "topics": [
+        "kultur-digitalt",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høring om reelle regelendringer i pengespillforskriften rettet mot spillbransjen, med noe betydning for spillere, men ikke bred hverdagseffekt for de fleste.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173614",
+    "stage": "horing",
+    "title": "Forslag til endringer i integreringsloven m.m. (permanente beredskapshjemler for å håndtere ev. fremtidige høye ankomster av asylsøkere)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-integreringsloven-m.m.-permanente-beredskapshjemler-for-a-handtere-ev.-fremtidige-hoye-ankomster-av-asylsokere/id3173614/",
+    "published": "2026-09-24",
+    "deadline": "2026-12-14",
+    "status": "open",
+    "section": "",
+    "source_hash": "e5b1ff9ffc63ea447a4fbb1efee7d16eed7a58f9848abec511ade3a0f73fff70",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Faste beredskapsregler ved høye ankomster av asylsøkere",
+      "what": "Departementet sender på høring forslag om permanente beredskapshjemler i flere lover, blant annet integreringsloven, opplæringsloven og barnehageloven. Forslagene bygger i hovedsak på de midlertidige reglene som ble innført etter ankomstene av fordrevne fra Ukraina, og skal gjelde ved en eventuell fremtidig situasjon med mange asylsøkere.",
+      "who": "Asylsøkere og fordrevne, kommuner, barnehager, skoler og utleiere",
+      "topics": [
+        "forvaltning",
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder permanente regler i flere lover og forskrifter for å håndtere høye ankomster, med betydning for kommuner, skole, barnehage og bolig.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173330",
+    "stage": "horing",
+    "title": "Høring - Strategi for besøkssentre for natur 2027-2037",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-strategi-for-besokssentre-for-natur-2027-2037/id3173330/",
+    "published": "2026-09-23",
+    "deadline": "2026-12-31",
+    "status": "open",
+    "section": "",
+    "source_hash": "f70a592665d2d79985e00a4d611dda6037765955e353c1be784539c8b09eec63",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om ny strategi for besøkssentre for natur fram mot 2037",
+      "what": "Klima- og miljødepartementet sender på høring en strategi for besøkssentre for natur for 2027–2037. Strategien legger ikke opp til store endringer i antall autoriserte sentre, men setter kriterier for plassering og kvalitet og åpner for at flere kan søke når dagens autorisasjonsperioder går ut.",
+      "who": "Dagens 39 autoriserte besøkssentre for natur, organisasjoner og kommuner som vil søke autorisasjon, og besøkende i naturen",
+      "topics": [
+        "klima-energi",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Strategi rettet mot en bestemt sektor med nye kriterier for autorisasjon og statlig støtte, men uten store endringer for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173007",
+    "stage": "horing",
+    "title": "Høring - endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-sykepleieres-og-farmasoyters-rett-til-a-rekvirere-vaksiner/id3173007/",
+    "published": "2026-09-23",
+    "deadline": "2026-12-23",
+    "status": "open",
+    "section": "",
+    "source_hash": "8623fa1bf285fa13d22fed9bf9d59129d92d83b3f0ce1a940b528f0fab2f9989",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om sykepleieres og farmasøyters rett til å rekvirere vaksiner",
+      "what": "Departementet sender på høring forslag om å endre reglene for når sykepleiere og farmasøyter kan rekvirere vaksiner. Endringene foreslås i to forskrifter om rekvirering og utlevering av legemidler og om legemiddelhåndtering.",
+      "who": "Sykepleiere, farmasøyter, helsetjenesten og pasienter som skal vaksineres",
+      "topics": [
+        "helse-omsorg"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder regelendringer for bestemte yrkesgrupper i helsetjenesten og apotek, ikke en bred reform. Forslaget er bare delvis oppfølging av Helsepersonellplan 2040.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171315",
+    "stage": "horing",
+    "title": "Høring om den uavhengige evalueringen av lov om Etterretningstjenesten",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-den-uavhengige-evalueringen-av-lov-om-etterretningstjenesten/id3171315/",
+    "published": "2026-09-22",
+    "deadline": "2026-12-21",
+    "status": "open",
+    "section": "",
+    "source_hash": "a744db7ec4414df0ba3691f9ef7f03cfd110f31ce37151ea559972fb8a1180ea",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om evaluering av loven om Etterretningstjenesten",
+      "what": "Forsvarsdepartementet sender på høring en rapport fra et utvalg som har evaluert loven om Etterretningstjenesten fra 2020. Alle kan sende inn uttalelse innen 21. desember 2026.",
+      "who": "Etterretningstjenesten, offentlige etater, organisasjoner og alle som vil uttale seg",
+      "topics": [
+        "utenriks-forsvar",
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høring om evaluering av en lov som styrer en sentral del av sikkerhetsapparatet, men teksten inneholder ennå ikke konkrete forslag til regelendringer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3172070",
+    "stage": "horing",
+    "title": "Høring av forslag til forskrifter om felles rammeplaner for lærerutdanninger og felles rammeplaner for samiske lærerutdanninger",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrifter-om-felles-rammeplaner-for-larerutdanninger-og-felles-rammeplaner-for-samiske-larerutdanninger/id3172070/",
+    "published": "2026-09-21",
+    "deadline": "2027-01-11",
+    "status": "open",
+    "section": "",
+    "source_hash": "494d5ec280db455370bc788be4eb3bc61608dd9d4fedc55b0bc4e2c7d93cd8d4",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye felles rammeplaner for lærerutdanningene sendes på høring",
+      "what": "Kunnskapsdepartementet foreslår to nye forskrifter om rammeplaner, én for lærerutdanningene og én for de samiske lærerutdanningene. De skal erstatte dagens elleve rammeplaner. Høringsfristen er 11. januar 2027, og departementet sikter mot å fastsette forskriftene våren 2027.",
+      "who": "Lærerstudenter, universiteter og høyskoler som tilbyr lærerutdanning, samiske utdanningsmiljøer og fremtidige lærere",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget endrer styringen av alle lærerutdanningene ved å erstatte elleve rammeplaner med to, og berører dermed hele sektoren og det fremtidige læreropplegget.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171614",
+    "stage": "horing",
+    "title": "Høring NOU 2026: 10 Fellesskolen Bærebjelken i framtidens samfunn",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-2026-10-fellesskolen-barebjelken-i-framtidens-samfunn/id3171614/",
+    "published": "2026-09-21",
+    "deadline": "2026-12-21",
+    "status": "open",
+    "section": "",
+    "source_hash": "015cf66d63a76b693bc28771e96b83d329c208894b32b933f529a497d2d542e9",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om utredning om hvordan fellesskolen skal rustes for framtiden",
+      "what": "Kunnskapsdepartementet sender en offentlig utredning om fellesskolen på høring. Utvalget foreslår tiltak for at alle elever skal få likeverdige muligheter, uavhengig av kjønn og bakgrunn. Høringsfristen er 21. desember 2026.",
+      "who": "Elever, foreldre, lærere, skoleeiere, kommuner, fylkeskommuner og utdanningsinstitusjoner",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningen gjelder hele fellesskolen og kan føre til endringer som påvirker mange elever, foresatte og ansatte i skolen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173109",
+    "stage": "horing",
+    "title": "Høring - Forslag om endringer i vilkårene for utvidet barnetrygd – fjerning av muligheten for dobbelt mottak",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-vilkarene-for-utvidet-barnetrygd-fjerning-av-muligheten-for-dobbelt-mottak/id3173109/",
+    "published": "2026-09-18",
+    "deadline": "2026-12-11",
+    "status": "open",
+    "section": "",
+    "source_hash": "c03d49dec31c15ca9c995a5e67f5863a68ad321079d82f0816bf393088ba9659",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om å hindre at begge foreldre får full utvidet barnetrygd for felles barn",
+      "what": "Barne- og familiedepartementet sender på høring et forslag om at foreldre som deler en søskenflokk mellom seg, og som begge har minst ett felles barn boende fast hos seg, skal dele én utvidet barnetrygd. I dag kan begge i noen tilfeller få full utvidet barnetrygd hver. Høringsfristen er 11. desember 2026.",
+      "who": "Foreldre som bor hver for seg og har delt barneflokken mellom seg, og som mottar utvidet barnetrygd",
+      "topics": [
+        "arbeid-trygd",
+        "skole-barn"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder en regelendring i barnetrygdloven som rammer en avgrenset gruppe foreldre, og er på høringsstadiet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173027",
+    "stage": "horing",
+    "title": "Høring av forslag til forskrift om fullsortimentsgrossister i dagligvarebransjen",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrift-om-fullsortimentsgrossister-i-dagligvarebransjen/id3173027/",
+    "published": "2026-09-18",
+    "deadline": "2027-01-18",
+    "status": "open",
+    "section": "",
+    "source_hash": "a3daa7e3e4de3ca3553d105715a9200c1d343d926a3aad5fc6a590a7a3990ae2",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Små dagligvarekjeder skal få kjøpe fra de store kjedenes grossister",
+      "what": "Departementet sender på høring et forslag om at detaljister med under fem prosent markedsandel skal ha rett til å kjøpe fra fullsortimentsgrossistene på rimelige og ikke-diskriminerende vilkår. Forslaget forbyr også at grossistene favoriserer egne merkevarer på en måte som skader konkurransen.",
+      "who": "Små og nye dagligvaredetaljister, de store dagligvarekjedene og deres grossister, leverandører og forbrukere",
+      "topics": [
+        "naering-landbruk",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Forskriftsforslaget griper inn i konkurransen i dagligvaremarkedet og kan påvirke et marked som berører alle forbrukere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3172071",
+    "stage": "horing",
+    "title": "Høring - Ny konkurranse om regionale ruteflyginger i Nord-Norge fra 1. november 2028",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-ny-konkurranse-om-regionale-ruteflyginger-i-nord-norge-fra-1.-november-2028/id3172071/",
+    "published": "2026-09-15",
+    "deadline": "2026-12-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "0705948f6ccd3b030c4d9bf75c6e13c4c97cb38d64bd67472b1ff0232ee41f5e",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om ny konkurranse om regionale flyruter i Nord-Norge fra 2028",
+      "what": "Samferdselsdepartementet sender på høring planene for en ny konkurranse om statlig kjøp av regionale flyruter i Nord-Norge, med kontraktsoppstart 1. november 2028. Innspillene skal brukes i vurderingen av nye krav til rutetilbudet, og høringsfristen er 15. desember 2026.",
+      "who": "Fylkeskommuner, kommuner, flyselskaper, flyplassoperatøren Avinor, helseforetak, Posten og reisende i Nord-Norge",
+      "topics": [
+        "bolig-samferdsel",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder utformingen av statlig kjøp av flyruter i én landsdel, og berører regioner og flyselskaper mer enn hele befolkningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3172458",
+    "stage": "horing",
+    "title": "Høring: Forslag til lov- og forskriftsendringer om nasjonale e-helseløsninger, behandling av helseopplysninger, smittevern m.m",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-lov-og-forskriftsendringer-om-nasjonale-e-helselosninger-behandling-av-helseopplysninger-smittevern-m.m/id3172458/",
+    "published": "2026-09-11",
+    "deadline": "2026-12-04",
+    "status": "closed",
+    "section": "",
+    "source_hash": "2a61d73cd1cbe8bd6852b1dfe5d3e2026bf9bfc2fdaf24514988556dc523c45f",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om endringer i e-helseløsninger, helseopplysninger og smittevern",
+      "what": "Helse- og omsorgsdepartementet sender på høring forslag om endringer i regler for nasjonale e-helseløsninger, kjernejournal, behandling av helseopplysninger og smittevern. Blant forslagene er at helsekort for gravide kan tas inn i kjernejournalen, at to smittsomme sykdommer (CPO og C. auris) blir allmennfarlige, og at covid-19-vaksinering for voksne følger anbefalingene fra Folkehelseinstituttet.",
+      "who": "Pasienter, gravide, helsepersonell, apotek, kommuner, asylsøkere, Folkehelseinstituttet og leverandører av e-helseløsninger",
+      "topics": [
+        "helse-omsorg",
+        "kultur-digitalt"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder flere regelendringer som berører pasienter og helsetjenesten, blant annet kjernejournal, personopplysninger, smittevern og vaksinasjonsprogram.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3172299",
+    "stage": "horing",
+    "title": "Høring - Kartleggingssystem for selvmord - forslag til lov- og forskriftsendringer",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-kartleggingssystem-for-selvmord-forslag-til-lov-og-forskriftsendringer/id3172299/",
+    "published": "2026-09-10",
+    "deadline": "2026-12-10",
+    "status": "open",
+    "section": "",
+    "source_hash": "d41ef44e24deb2dc67091504bb7162628592340f8706a96ecefc5a02c8557109",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om varig register for kartlegging av selvmord",
+      "what": "Departementet sender på høring forslag om å endre helseregisterloven § 11 og Dødsårsaksregisterforskriften. Kartleggingen av selvmord i helsetjenesten skal da bli et varig kvalitetsregister under Dødsårsaksregisteret, og kan på sikt utvides til å gjelde flere deler av helsetjenesten.",
+      "who": "Pasienter og pårørende, helsepersonell, helseforetak, kommuner og forskere",
+      "topics": [
+        "helse-omsorg",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring som gjør en eksisterende ordning permanent og kan utvides, men er rettet mot en avgrenset sektor og er foreløpig bare på høring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167476",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer (rammeforskriften)",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-omsetningsradets-myndighet-vedrorende-markedsregulering-for-jordbruksravarer-rammeforskriften/id3167476/",
+    "published": "2026-09-01",
+    "deadline": "2026-12-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "2a8c8e164af8a22a30482dc1e8db942332d7fae6ed6b69c2dc9996024a401d5c",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye regler for fordeling av kjøtt og egg når det er mangel på råvare",
+      "what": "Landbruks- og matdepartementet sender på høring forslag om endringer i rammeforskriften for markedsreguleringen av jordbruksråvarer. Forslaget innebærer nye prinsipper for hvordan kjøtt og egg fordeles ved underskudd eller forventet underskudd, og at dagens prioriteringsregler for konsumegg oppheves.",
+      "who": "Bønder, slakterier, eggpakkerier, Nortura og andre aktører som kjøper og selger kjøtt og egg",
+      "topics": [
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer regler for markedsregulering og fordeling av kjøtt og egg i landbrukssektoren, og er rettet mot bestemte næringsaktører.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]

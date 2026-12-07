@@ -1,0 +1,35 @@
+[project]
+name = "statsblikk"
+version = "0.1.0"
+description = "Statsblikk: en enkel, nøytral ukesoversikt over forslag og vedtak fra regjeringen.no"
+requires-python = ">=3.14.6"
+dependencies = [
+    "anthropic>=2.6",
+    "jinja2>=3.1",
+    "pypdf>=7.0",
+]
+
+[project.scripts]
+statsblikk = "statsblikk.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.11",
+    "ty>=0.0.1a1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["F", "E9", "E501", "B", "SIM", "UP"]
+ignore = ["SIM905"]

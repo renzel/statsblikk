@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <p class="eyebrow">{% if is_front %}Denne uken i regjeringen{% else %}Ukearkiv{% endif %}</p>
+    <h1>{{ week.label }}</h1>
+    <p class="subtitle">{{ week.range_label }} · {{ week.total }} {% if week.total == 1 %}sak{% else %}saker{% endif %}</p>
+  </div>
+  <div class="week-nav">
+    {% if prev_week %}
+      <a class="btn" href="{{ root }}uke/{{ prev_week }}/">← Forrige uke</a>
+    {% endif %}
+    {% if next_week %}
+      <a class="btn" href="{{ root }}uke/{{ next_week }}/">Neste uke →</a>
+    {% endif %}
+  </div>
+</section>
+
+<section class="filter-bar" aria-label="Filtrer saker" data-filter-bar>
+  <div class="filter-row">
+    <label class="search-wrap">
+      <span class="sr-only">Søk i saker</span>
+      <input type="search" placeholder="Søk i saker, tema eller departement ..." data-filter-search>
+    </label>
+    <div class="filter-group" role="group" aria-label="Stadium">
+      <button type="button" class="chip active" data-filter-stage="">Alle stadier</button>
+      {% for key, label in stages %}
+        <button type="button" class="chip" data-filter-stage="{{ key }}">{{ label }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="filter-row">
+    <div class="filter-group" role="group" aria-label="Tema">
+      <button type="button" class="chip active" data-filter-topic="">Alle temaer</button>
+      {% for topic in topics %}
+        <button type="button" class="chip" data-filter-topic="{{ topic.slug }}">{{ topic.label }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="filter-status" data-filter-status></p>
+</section>
+
+{% if week.total == 0 %}
+  <p class="empty-state">Ingen saker registrert for denne uken ennå.</p>
+{% else %}
+  <section class="cards-list" aria-label="Hovedsaker">
+    {% for card in week.major_and_normal %}
+      {% include "_card.html" %}
+    {% endfor %}
+  </section>
+
+  {% if week.minor %}
+  <details class="minor-group" data-minor-group>
+    <summary>
+      Mindre saker (<span data-minor-count>{{ week.minor | length }}</span>) — utnevnelser, tekniske EØS-saker og rutinevedtak
+    </summary>
+    <div class="cards-list minor-cards">
+      {% for card in week.minor %}
+        {% include "_card.html" %}
+      {% endfor %}
+    </div>
+  </details>
+  {% endif %}
+{% endif %}
+
+{% if all_weeks | length > 1 %}
+<section class="archive-strip" aria-label="Tidligere uker">
+  <h2>Tidligere uker</h2>
+  <div class="archive-links">
+    {% for key, label, range_label, count in all_weeks %}
+      <a href="{{ root }}uke/{{ key }}/" class="archive-pill {% if key == week.key %}active{% endif %}">
+        {{ label }} <span>({{ count }})</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

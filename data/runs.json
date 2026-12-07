@@ -1,0 +1,34 @@
+[
+  {
+    "ran_at": "2026-12-07T17:58:37",
+    "sources": {
+      "horinger": {
+        "ok": true,
+        "items": 75,
+        "error": ""
+      },
+      "meldinger": {
+        "ok": true,
+        "items": 0,
+        "error": ""
+      },
+      "proposisjoner": {
+        "ok": true,
+        "items": 5,
+        "error": ""
+      },
+      "statsrad": {
+        "ok": true,
+        "items": 21,
+        "error": ""
+      }
+    },
+    "summarized": 101,
+    "cached": 0,
+    "failed": 0,
+    "budget_stopped": false,
+    "input_tokens": 133042,
+    "output_tokens": 31485,
+    "estimated_usd": 0.580934
+  }
+]

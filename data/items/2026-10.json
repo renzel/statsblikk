@@ -1,0 +1,896 @@
+[
+  {
+    "id": "horing:3181463",
+    "stage": "horing",
+    "title": "Høring - EUs KI-omnibus",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-eus-ki-omnibus/id3181463/",
+    "published": "2026-10-30",
+    "deadline": "2026-12-11",
+    "status": "open",
+    "section": "",
+    "source_hash": "36319e283c97da314aaa4f1d311198fb772a2b51d3cab108f78fbd365b2f3cda",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om EUs endringer i KI-forordningen (KI-omnibus)",
+      "what": "Departementet sender på høring EUs forslag om målrettede endringer i KI-forordningen. Formålet er å fremme innovasjon og konkurranseevne, mens kravene til sikkerhet og grunnleggende rettigheter skal opprettholdes.",
+      "who": "Virksomheter som utvikler eller bruker kunstig intelligens, offentlige etater, organisasjoner og alle som vil uttale seg",
+      "topics": [
+        "kultur-digitalt",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder endringer i regelverket for kunstig intelligens, som kan få betydning for mange virksomheter og for hvordan KI-forordningen gjennomføres i norsk rett.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3179022",
+    "stage": "horing",
+    "title": "Høring av forlengelse av midlertidig ordning for bruk av flaskehalsinntekter",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/ny-side/id3179022/",
+    "published": "2026-10-30",
+    "deadline": "2026-12-11",
+    "status": "open",
+    "section": "",
+    "source_hash": "b8ffce9054b73b0c4171158a07eebafcaea40e1ccf6cb647bffd8af926a947e3",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forlenger ordning som skal dempe nettleia med inntekter fra overføringskabler",
+      "what": "Energidepartementet sender på høring et forslag om å forlenge den midlertidige ordningen der flaskehalsinntekter går fra Statnett til regionale og lokale nettselskaper. Ordningen skal etter forslaget gjelde ut 2027, og målet er å redusere sjansen for økt nettleie på grunn av høye kraftpriser.",
+      "who": "Strømkunder, nettselskaper og Statnett",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget forlenger en eksisterende midlertidig ordning for nettselskaper og kan påvirke nettleia, men gjør ingen nye endringer i regelverket.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3186497",
+    "stage": "horing",
+    "title": "Høring - fire EU-forordninger som utfyller og endrer lov om infrastruktur for alternativt drivstoff (AFIR)",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-fire-eu-forordninger-som-utfyller-og-endrer-lov-om-infrastruktur-for-alternativt-drivstoff-afir/id3186497/",
+    "published": "2026-10-29",
+    "deadline": "2026-12-10",
+    "status": "open",
+    "section": "",
+    "source_hash": "60e9d76f1566f4806d701b451ddf807811f6dddb400b733760763dccc851a9a0",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om tekniske krav til lade- og fyllestasjoner for alternativt drivstoff",
+      "what": "Samferdselsdepartementet sender på høring forslag til forskrift som gjennomfører fire EU-forordninger om infrastruktur for alternativt drivstoff. Forslaget gjelder blant annet data om lade- og fyllepunkter, tekniske standarder og krav til nye private ladepunkter fra 2027.",
+      "who": "Operatører av offentlige lade- og fyllepunkter, eiere av private ladere (også borettslag og sameier), elbilister og nasjonale myndigheter",
+      "topics": [
+        "bolig-samferdsel",
+        "klima-energi"
+      ],
+      "significance": "major",
+      "significance_reason": "Forskriften kan gi nye tekniske krav til private ladepunkter og mer informasjon til brukere av lade- og fyllestasjoner, og den berører mange borgere og aktører.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3183537",
+    "stage": "horing",
+    "title": "Høyring - forslag om endring i forskrift om opptak til høgare utdanning - ny omrekningstabell for International Baccalaureate",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/holring-om/id3183537/",
+    "published": "2026-10-29",
+    "deadline": "2026-12-10",
+    "status": "open",
+    "section": "",
+    "source_hash": "ee8eaea64e55af4894197c13cbb60d41440ebfc2be30acfcb3294e622c289e51",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Ny omregningstabell for International Baccalaureate ved opptak til høyere utdanning",
+      "what": "Departementet sender på høring et forslag om en ny tabell for å regne om International Baccalaureate-karakterer til poeng ved opptak til høyere utdanning. Tabellen er laget av HK-dir og skal gjelde fra opptaket til studieåret 2030–2031.",
+      "who": "Søkere med International Baccalaureate (IB) fra videregående, samt universiteter og høyskoler",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en avgrenset gruppe søkere og en teknisk endring i vedlegg til opptaksforskriften, med virkning først fra 2030–2031.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3184403",
+    "stage": "horing",
+    "title": "Høring – utkast til en helhetlig strategi for informasjon på pensjonsområdet",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-utkast-til-en-helhetlig-strategi-for-informasjon-pa-pensjonsomradet/id3184403/",
+    "published": "2026-10-28",
+    "deadline": "2027-01-27",
+    "status": "open",
+    "section": "",
+    "source_hash": "f46096f04ecd28f873176520fe2bbd82bba0e2dc2f2bf37b4bef8750468faf7a",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om strategi for bedre informasjon om pensjon",
+      "what": "Departementet sender på høring et utkast til en helhetlig strategi for informasjon på pensjonsområdet. Målet er å gjøre det lettere å forstå økonomiske følger av valg, for eksempel når pensjonen skal tas ut, og å styrke tilliten til pensjonssystemet.",
+      "who": "Alle som skal ta pensjonsvalg, særlig de som er lite digitale eller har begrensede norskkunnskaper, samt NAV og pensjonsleverandører",
+      "topics": [
+        "arbeid-trygd",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Strategien gjelder pensjonsinformasjon som berører mange borgere og følger opp pensjonsforliket i Stortinget. Høringen er åpen for alle.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3183616",
+    "stage": "horing",
+    "title": "Høring – forslag til endringer i utlendingsforskriften kapittel 6 (mindre misbruk og raskere saksbehandling i arbeidsinnvandringssaker mv.)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsforskriften-kapittel-6-mindre-misbruk-og-raskere-saksbehandling-i-arbeidsinnvandringssaker-mv/id3183616/",
+    "published": "2026-10-28",
+    "deadline": "2027-01-22",
+    "status": "open",
+    "section": "",
+    "source_hash": "cb466c789eabe5d82d6fc2941b77d252048c10630fb93bd238e7db7658ce1eb1",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Strengere regler mot misbruk og raskere saker for arbeidsinnvandring",
+      "what": "Departementet sender på høring forslag om å endre utlendingsforskriften kapittel 6 for å motvirke misbruk av arbeidsinnvandringsreglene og gjøre saksbehandlingen raskere. Blant forslagene er at rett til opphold som faglært og selvstendig næringsdrivende blir «kan-regler», krav om digital bekreftelse av jobbtilbud og strengere regler for opphold på grunn av spesielle kvalifikasjoner.",
+      "who": "Utenlandske arbeidstakere og selvstendig næringsdrivende, arbeidsgivere, doktorgradsstipendiater, nyutdannede og utlendingsmyndighetene",
+      "topics": [
+        "arbeid-trygd",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Høring om endringer i viktige regler for arbeidsinnvandring som kan påvirke mange søkere og arbeidsgivere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3180127",
+    "stage": "horing",
+    "title": "Høyring - forslag til lov om digitale marknader - gjennomføring av EUs forordning (EU) 2022/1925 om opne og rettferdige marknader i den digitale sektoren",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/hoyring-forslag-til-lov-om-digitale-marknader-gjennomforing-av-eus-forordning-eu-20221925-om-opne-og-rettferdige-marknader-i-den-digitale-sektoren/id3180127/",
+    "published": "2026-10-23",
+    "deadline": "2026-12-03",
+    "status": "closed",
+    "section": "",
+    "source_hash": "d9e9a8836caa69a361315b22c03d5c096be6bdb0ca61babe576999b17f348b34",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag til ny lov om digitale markeder og store nettplattformer",
+      "what": "Departementet sender på høring et forslag til lov som gjennomfører EUs forordning om åpne og rettferdige markeder i den digitale sektoren (Digital Markets Act) i norsk rett. Kildeteksten gir ikke detaljer om innholdet i lovforslaget, bare at forordningen følger vedlagt i uoffisiell norsk oversettelse. Høringsfristen er 3. desember 2026.",
+      "who": "Store digitale plattformselskaper, norske nettbedrifter som bruker plattformene, forbrukere og tilsynsmyndigheter",
+      "topics": [
+        "kultur-digitalt",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslag til ny lov som gjennomfører EU-regler for digitale markeder og kan få betydning for næringsliv og brukere av store nettplattformer.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3180079",
+    "stage": "horing",
+    "title": "Høring om forslag om endringer i CO2-kompensasjonsordningen for fiskeflåten",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-om-endringer-i-co2-kompensasjonsordningen-for-fiskeflaten/id3180079/",
+    "published": "2026-10-21",
+    "deadline": "2026-12-02",
+    "status": "closed",
+    "section": "",
+    "source_hash": "7d7f87bef8a2a852a91da57a53822bdbfbb502e81e1543e9ded8a8c7a1ed0398",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Endringer i CO2-kompensasjon for fiskeflåten sendes på høring",
+      "what": "Nærings- og fiskeridepartementet sender på høring forslag om endringer i forskriften om tilskudd som kompensasjon for CO2-avgift på drivstoff i fiske og fangst. Endringene skal gjelde fra 1. januar 2027 for kompensasjon som utbetales i 2027, og rammen avhenger av Stortingets budsjettvedtak.",
+      "who": "Fiskere og rederier i fiskeflåten, fiskeriorganisasjoner og miljøorganisasjoner",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder regelendringer i en tilskuddsordning rettet mot én næring, fiskeflåten. Selve forslagene går ikke fram av utdraget.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173894",
+    "stage": "horing",
+    "title": "Høring av forslag til endringer i enkelte saksbehandlings- og klageregler i opplæringsloven og opplæringsforskriften mv.",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endringer-i-enkelte-saksbehandlings-og-klageregler-i-opplaringsloven-og-opplaringsforskriften-mv/id3173894/",
+    "published": "2026-10-21",
+    "deadline": "2027-01-07",
+    "status": "open",
+    "section": "",
+    "source_hash": "b1c64d59e63a6150232c04914e78e386b1ca115902934099e20b69f2aeb75616",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om å fjerne klageretten på standpunktkarakterer og endre permisjonsregler i skolen",
+      "what": "Departementet sender på høring forslag om å oppheve retten til å klage på hvordan standpunktkarakterer er satt i grunnskolen, videregående og voksenopplæringen. Det foreslås også endringer i reglene om permisjon fra grunnskolen og at inntak til videregående opplæring kan avgjøres med automatiserte vedtak.",
+      "who": "Elever og foresatte, lærere, skoleeiere, fylkeskommuner og private skoler",
+      "topics": [
+        "skole-barn",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan endre klageretten og reglene for permisjon og skoleinntak for mange elever og foresatte i hele landet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3179142",
+    "stage": "horing",
+    "title": "Høring av Europakommisjonens forslag til ny anskaffelsesforordning",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-europakommisjonens-forslag-til-ny-anskaffelsesforordning/id3179142/",
+    "published": "2026-10-20",
+    "deadline": "2026-12-02",
+    "status": "closed",
+    "section": "",
+    "source_hash": "fb057e72f78ad3e916d84e4cc5c84ecc422b4552520fbd67ffeee936b52fd654",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om EUs forslag til nye regler for offentlige anskaffelser",
+      "what": "Nærings- og fiskeridepartementet sender Europakommisjonens forslag til ny anskaffelsesforordning på høring. Innspillene brukes til å vurdere hva som bør være Norges posisjon og til et norsk innspill til Europakommisjonen.",
+      "who": "Offentlige virksomheter som kjøper varer og tjenester, bedrifter som leverer til det offentlige, og alle som ønsker å gi innspill",
+      "topics": [
+        "naering-landbruk",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høringen gjelder EU-regler som kan få betydning for hvordan stat, kommuner og næringsliv driver offentlige anskaffelser, men er foreløpig bare en innspillsrunde og ikke en norsk regelendring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3179072",
+    "stage": "horing",
+    "title": "Høring av rapporten - Likeverdige spesialisthelsetjenester til samene i Norge",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-rapporten-likeverdige-spesialisthelsetjenester-til-samene-i-norge/id3179072/",
+    "published": "2026-10-20",
+    "deadline": "2027-02-19",
+    "status": "open",
+    "section": "",
+    "source_hash": "570eba9da0e9bc14330c6eeb489244c256fec376104b56bf64b91443c7488970",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om bedre spesialisthelsetjenester til samer",
+      "what": "Departementet sender på høring en rapport fra et ekspertutvalg om spesialisthelsetjenester til samer. Utvalget anbefaler en nasjonal struktur med en nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
+      "who": "Samiske pasienter, sykehus og helseforetak, Sámi klinihkka og SÁNÁG/SANKS, ansatte i helsetjenesten",
+      "topics": [
+        "helse-omsorg"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder organiseringen av spesialisthelsetjenester til en hel folkegruppe og statens forpliktelser overfor samer, og alle kan uttale seg.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3178998",
+    "stage": "horing",
+    "title": "Høring av forslag til forskriftsfestet tilskuddordning for økt produksjonskapasitet i norsk forsvarsindustri",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskriftsfestet-tilskuddordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3178998/",
+    "published": "2026-10-20",
+    "deadline": "2026-12-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "3498dd0fdc6354513d7ef93c9cf11535a96e25cdff9aecebe614fde6d5a2854a",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag til tilskuddsordning for å øke produksjonen i norsk forsvarsindustri",
+      "what": "Forsvarsdepartementet sender på høring et forslag til ny forskrift som oppretter en tilskuddsordning for å øke produksjonskapasiteten i norsk forsvarsindustri. Ordningen skal forvalte midlene regjeringen har satt av til formålet. Høringsfristen er 1. desember 2026.",
+      "who": "Norsk forsvarsindustri, aktuelle tilskuddsmottakere og høringsinstanser",
+      "topics": [
+        "utenriks-forsvar",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder nye regler for en tilskuddsordning rettet mot én næring, og påvirker ikke mange borgere direkte.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176947",
+    "stage": "horing",
+    "title": "Høring om utvidet bachelor i militære ingeniørfag og ledelse og oppheving av rammeplan ingeniørutdanning",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-utvidet-bachelor-i-militare-ingeniorfag-og-ledelse-og-oppheving-av-rammeplan-ingeniorutdanning/id3176947/",
+    "published": "2026-10-20",
+    "deadline": "2026-12-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "e3ecdf44aef57adfd655a3dc4e78e363b90bacb08426f308e68a8d3f3816bb2b",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Fireårig bachelor i militære ingeniørfag og slutt på statlig rammeplan for ingeniørutdanning",
+      "what": "Kunnskapsdepartementet foreslår at Forsvarets høgskole kan gi en fireårig bachelorgrad (240 studiepoeng) i militære ingeniørfag og ledelse. Departementet foreslår også å oppheve forskriften om rammeplan for ingeniørutdanning, slik at skolene selv får bestemme mer av det faglige innholdet.",
+      "who": "Forsvarets høgskole og kadetter, universiteter og høyskoler med ingeniørutdanning, studenter og fagmiljøer",
+      "topics": [
+        "skole-barn",
+        "utenriks-forsvar"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring for utdanningssektoren, rettet mot ingeniørutdanninger og Forsvarets høgskole, med planlagt ikrafttredelse 1. januar 2027.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3179055",
+    "stage": "horing",
+    "title": "Høring – forslag til endringer i forskrift om bruk av statsflagget og handelsflagget",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-bruk-av-statsflagget-og-handelsflagget/id3179055/",
+    "published": "2026-10-19",
+    "deadline": "2026-12-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "5a395af5e270ed06f9401fe8777427ac8a589d2ff3480efa98083f66fca5593f",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Endringer i reglene om flagging: Frigjørings- og veterandagen og kongelige flaggdager",
+      "what": "Utenriksdepartementet sender på høring forslag om å endre flaggforskriften. Henvisningen til statskirken tas ut, 8. mai får navnet «Frigjørings- og veterandagen», og Kong Haralds fødselsdag foreslås fjernet som offisiell flaggdag etter tronskiftet.",
+      "who": "Alle som flagger på offisielle flaggdager, og offentlige og private flaggeiere, samt høringsinstanser",
+      "topics": [
+        "forvaltning",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gir tekniske og språklige endringer i en forskrift og reduserer antall offisielle flaggdager med én, men har små praktiske konsekvenser.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3179002",
+    "stage": "horing",
+    "title": "Høring - Forslag til ny forskrift om opprinnelsesgarantier",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-forskrift-om-opprinnelsesgarantier/id3179002/",
+    "published": "2026-10-19",
+    "deadline": "2027-01-18",
+    "status": "open",
+    "section": "",
+    "source_hash": "0f5cf83ba3f39ce51942604719db7e69b6c918881588f7c0227026249e917fc0",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Ny forskrift om opprinnelsesgarantier for fornybar energi på høring",
+      "what": "Energidepartementet foreslår en ny forskrift som utvider ordningen med opprinnelsesgarantier. I tillegg til strøm skal det kunne utstedes garantier for biogass, fornybar gass av ikke-biologisk opprinnelse og fornybar varme og kjøling. Høringsfristen er 18. januar 2027.",
+      "who": "Produsenter av fornybar energi, energiselskaper, nettselskaper og kunder som vil dokumentere at energien er fornybar",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høring om ny forskrift som følger opp EØS-reglene og endrer regelverket for energiprodusenter og energibransjen, men har begrenset direkte hverdagseffekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3178971",
+    "stage": "horing",
+    "title": "Høring – forslag til ny lov om fylkeskommunale tannhelsetjenester mv.",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-lov-om-fylkeskommunale-tannhelsetjenester-mv/id3178971/",
+    "published": "2026-10-19",
+    "deadline": "2027-01-19",
+    "status": "open",
+    "section": "",
+    "source_hash": "20967241ac29854eac10ff49bc82c83e49bf118e47986cb7cf6843a397cb6dfc",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag til ny lov om fylkeskommunal tannhelsetjeneste sendes på høring",
+      "what": "Departementet sender på høring forslag til ny lov som skal regulere all offentlig finansiert tannhelsehjelp, med endringer i flere helselover. Forslaget er første steg i en tannhelsereform og kan på sikt gi flere rett til offentlig tannhelsehjelp hvis det bevilges penger.",
+      "who": "Pasienter, fylkeskommuner, tannhelsepersonell og resten av helse- og omsorgstjenesten",
+      "topics": [
+        "helse-omsorg"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder en ny lov og første steg i en reform av tannhelsetjenesten som kan berøre hele befolkningen, og flere helselover endres.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3178382",
+    "stage": "horing",
+    "title": "Høring - forslag om pliktig tilslutning til godkjent klagenemd i finanssektoren",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-pliktig-tilslutning-til-godkjent-klagenemd-i-finanssektoren/id3178382/",
+    "published": "2026-10-16",
+    "deadline": "2027-01-04",
+    "status": "open",
+    "section": "",
+    "source_hash": "e150e18cdadc84b15204b7d8313e765e8193e3953b28c1d35cc8116dfbca96ed",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om at alle finansselskaper må være med i godkjent klagenemd",
+      "what": "Departementet sender på høring et forslag fra Finanstilsynet om at hele finanssektoren skal være tilsluttet en godkjent klagenemd for å løse tvister med forbrukere. Forslaget innebærer endringer i flere lover og forskrifter, også for tjenester der EØS-reglene ikke krever slik tilknytning.",
+      "who": "Forbrukere og kunder i banker, forsikringsselskaper og andre finansforetak, samt selskapene i finanssektoren",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høring om nye krav til hele finanssektoren som styrker ordningen for tvisteløsning, men som i hovedsak gjelder foretakene og klageordninger.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3178316",
+    "stage": "horing",
+    "title": "Høyring - teknisk revisjon av forskriftene til petroleumsskattelova",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/hoyring-teknisk-revisjon-av-forskriftene-til-petroleumsskattelova/id3178316/",
+    "published": "2026-10-16",
+    "deadline": "2026-11-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "e7329095a07b639919c4711e7c050ca0076401144b92a2d520840f1ab4b5d116",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Teknisk opprydding i forskriftene til petroleumsskatteloven sendes på høring",
+      "what": "Finansdepartementet sender på høring et utkast der reglene i forskriftene til petroleumsskatteloven i hovedsak flyttes til Finansdepartementets forskrift til skatteloven. Forslaget er rent teknisk, og departementet legger til grunn at det ikke gir endrede skatteinntekter.",
+      "who": "Olje- og gasselskaper, skattemyndigheter og høringsinstanser som arbeider med petroleumsskatt",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høring om en teknisk omlegging av forskrifter for petroleumsbeskatning, rettet mot en bestemt næring og uten endring i skattenivået.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3178089",
+    "stage": "horing",
+    "title": "Høring - forenklinger i regler om eiendomsmegling",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forenklinger-i-regler-om-eiendomsmegling/id3178089/",
+    "published": "2026-10-16",
+    "deadline": "2027-01-04",
+    "status": "open",
+    "section": "",
+    "source_hash": "c9b9bc4f6445a6f904e8c6bbc014df994f7cae92f8a3ff8c90613ab45b85bc3c",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om enklere regler for eiendomsmeglere sendes på høring",
+      "what": "Departementet sender på høring Finanstilsynets forslag om å forenkle eiendomsmeglingsloven og -forskriften. Blant annet foreslås det å fjerne plikten til å gi timepristilbud, begrense plikten til å skrive regning, lempe kravene ved utleiemegling og rapportere sjeldnere til Finanstilsynet.",
+      "who": "Eiendomsmeglingsforetak, eiendomsmeglere og dem som kjøper, selger eller leier ut bolig",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder regelendringer for en bestemt næring, med forventet begrenset effekt for brukerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3177607",
+    "stage": "horing",
+    "title": "Høyring – NOU 2026: 11 En ansvarlig, finansiell forvaltning – etisk rammeverk for Statens pensjonsfond utland",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/hoyring-nou-2026-11-en-ansvarlig-finansiell-forvaltning-etisk-rammeverk-for-statens-pensjonsfond-utland/id3177607/",
+    "published": "2026-10-15",
+    "deadline": "2027-01-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "70efb2b11be3ce270297f0967ab7e00e0cd09714693d49da09a7f66ba5145795",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om etiske regler for Oljefondet",
+      "what": "Finansdepartementet sender på høring en utredning fra et utvalg som har vurdert det etiske rammeverket for Statens pensjonsfond utland (Oljefondet). Utredningen inneholder også forslag om endringer i sentralbankloven om unntak fra innsyn for enkelte saksdokumenter.",
+      "who": "Forvaltere av Oljefondet, organisasjoner, næringsliv, forskningsmiljøer og andre høringsinstanser, og indirekte alle som har interesse i hvordan fellesskapets formue forvaltes",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Gjelder de etiske retningslinjene for et av verdens største fond og mulige endringer i sentralbankloven, men er foreløpig bare et forslag på høring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3177359",
+    "stage": "horing",
+    "title": "Høring om forslag til endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer - adgang til å begrense størrelsen på energileddet i nettleien",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-til-endring-i-forskrift-om-tariffer-og-rapporteringsplikt-for-omsetningskonsesjonarer-adgang-til-a-begrense-storrelsen-pa-energileddet-i-nettleien/id3177359/",
+    "published": "2026-10-14",
+    "deadline": "2026-12-04",
+    "status": "closed",
+    "section": "",
+    "source_hash": "8d1ff3f411019998643b4e0802678cf2fa45901a6c3023bc1b0bd8056c9f3679",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om å forlenge taket på kraftprisen i nettleien til 2027",
+      "what": "Energidepartementet sender på høring et forslag om at nettselskapene også i 2027 kan bruke et tak på kraftprisen når energileddet i nettleien beregnes, med en kraftpris på minimum 45 øre per kWh. Departementet foreslår også at kravet om at energileddet skal dekke marginale tapskostnader i distribusjonsnettet settes til side ut 2027.",
+      "who": "Nettselskaper og nettkunder, både husholdninger og bedrifter",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder en konkret regelendring for nettleie og nettselskaper, med mål om mer forutsigbare strømkostnader. Det er en forlengelse av en eksisterende ordning.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3177107",
+    "stage": "horing",
+    "title": "Høring Forslag til endringer i forskrift om utdanningsstøtte i Lånekassen",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-utdanningsstotte/id3177107/",
+    "published": "2026-10-14",
+    "deadline": "2027-01-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "e3fe1e77455d84538890d30912609b30015c693f065657873407374175c861d9",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om endringer i reglene for stipend og lån i Lånekassen",
+      "what": "Kunnskapsdepartementet sender på høring forslag om å unnta visse erstatningsutbetalinger fra behovsprøving av stipend, oppdatere utstyrsstipend til elever som også er lærlinger, og redusere omgjøringen fra lån til stipend etter fullført folkehøgskole. Endringene er foreslått å tre i kraft fra studieåret 2027–2028.",
+      "who": "Studenter og elever med støtte fra Lånekassen, folkehøgskoleelever, lærlinger og personer med erstatning for sykdom eller skade",
+      "topics": [
+        "skole-barn",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i utdanningsstøtten som berører bestemte grupper av elever og studenter, ikke hele befolkningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3177055",
+    "stage": "horing",
+    "title": "Høring - adgang til valutasikring av verdipapirfonds investeringer på andelsklassenivå",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-adgang-til-valutasikring-av-verdipapirfonds-investeringer-pa-andelsklasseniva/id3177055/",
+    "published": "2026-10-12",
+    "deadline": "2026-12-07",
+    "status": "open",
+    "section": "",
+    "source_hash": "a594873926af9580eafdecbfd8ab1ac7337ff2b3e242ebb6eea33313bb228778",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om valutasikring på andelsklassenivå i verdipapirfond",
+      "what": "Finansdepartementet sender på høring et forslag fra Finanstilsynet om å endre en forskrift. Et verdipapirfond skal kunne ha andelsklasser med ulike vilkår for valutasikring av investeringene mot fondets basisvaluta, også når andelsklassene ikke har ulik utstedelsesvaluta.",
+      "who": "Forvaltningsselskaper for verdipapirfond, fondsandelseiere og andre høringsinstanser i finansnæringen",
+      "topics": [
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell forskriftsendring rettet mot fondsbransjen og fondssparere, men med begrenset effekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176704",
+    "stage": "horing",
+    "title": "Høring av Lotteri- og stiftelsestilsynets utredning om regulering av pengespill-lignende elementer i dataspill",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lotteritilsynets-utredning-om-regulering-av-pengespill-lignende-elementer-i-dataspill/id3176704/",
+    "published": "2026-10-12",
+    "deadline": "2027-01-12",
+    "status": "open",
+    "section": "",
+    "source_hash": "62b930a998628bcd1a764b14ac7c1da4aada4df40a2a5abc9ecfd9f2956bb3a7",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om å regulere lootbokser og lignende pengespill-elementer i dataspill",
+      "what": "Departementet sender på høring en rapport fra Lotteri- og stiftelsestilsynet. Tilsynet foreslår at flere pengespill-lignende elementer i dataspill, som lootbokser der spilleren betaler uten å vite hva en får, skal omfattes av pengespilloven. Tre alternative modeller er skissert, og høringsfristen er 12. januar 2027.",
+      "who": "Spillere i dataspill, foreldre, dataspillbransjen og Lotteri- og stiftelsestilsynet",
+      "topics": [
+        "kultur-digitalt",
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan gi nye regler for hvordan mange dataspill kan selge og markedsføre tilfeldige gjenstander, og kan påvirke mange spillere og barn.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176605",
+    "stage": "horing",
+    "title": "Høring av forslag til endringer i energiloven og energilovforskriften om prisregulering av fjernvarme med mer",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endringer-i-energiloven-og-energilovforskriften-om-prisregulering-av-fjernvarme-med-mer/id3176605/",
+    "published": "2026-10-08",
+    "deadline": "2026-12-08",
+    "status": "open",
+    "section": "",
+    "source_hash": "d2de44e2ed42a8863185a239a18fb805003779338dd35960c8ca797eb080b76f",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om nye regler for prisregulering av fjernvarme og sikring ved konkurs",
+      "what": "Departementet sender på høring forslag om å videreføre dagens maksimalpris for fjernvarme, men med tydeligere regler om hvem som omfattes og hvordan prisen beregnes. Det foreslås også at tidsbegrensede avtaler som fastprisavtaler kan avvike fra reguleringen, en hjemmel for å prisregulere nærvarme og en ny regel om å sikre fjernvarmeleveransen hvis en konsesjonær går konkurs.",
+      "who": "Fjernvarmeselskaper, fjernvarmekunder som husholdninger og bedrifter, og eiere av nærvarmeanlegg",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder endringer i energiloven og forskriften om prisregulering som kan påvirke prisene og leveransesikkerheten for mange fjernvarmekunder.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176630",
+    "stage": "horing",
+    "title": "Høring - Høring om endring i forskrift om ordningen Arktis 2030",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-horing-om-endring-i-forskrift-om-ordningen-arktis-2030/id3176630/",
+    "published": "2026-10-07",
+    "deadline": "2026-12-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "1194f57a42161711d2826ea43d9196fb3d7238b701e81c431132f174fdb9ca72",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Endringer i regelverket for tilskuddsordningen Arktis 2030 sendes på høring",
+      "what": "Kommunal- og distriktsdepartementet foreslår endringer i forskriften for tilskuddsordningen Arktis 2030. Endringene bygger på dagens forskrift og følger opp budsjettvedtaket om at Arktis 2030 fra 2026 er én samlet ordning. Forskriften er planlagt å gjelde fra 15. januar 2027.",
+      "who": "Troms, Finnmark og Nordland fylkeskommuner, Innovasjon Norge og aktører i nord som kan søke tilskudd",
+      "topics": [
+        "naering-landbruk",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder regelverket for en tilskuddsordning rettet mot Nord-Norge og nordområdene, ikke brede regler for hele befolkningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3170886",
+    "stage": "horing",
+    "title": "Forslag til endringer i opplæringsloven og privatskoleloven om plikt til smågruppeundervisning og fjerning av krav om leksehjelp",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-opplaringsloven-og-privatskolen-smagruppeundervisning-og-leksehjelp/id3170886/",
+    "published": "2026-10-07",
+    "deadline": "2027-01-07",
+    "status": "open",
+    "section": "",
+    "source_hash": "67fed1f2e9b142e1a8fde1ba4107089f9326459a8914b4b02d4ba89c6b36b4cb",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om smågruppeundervisning på 1.–2. trinn og slutt på krav om leksehjelp",
+      "what": "Departementet sender på høring et forslag om at skolene skal ha plikt til å organisere deler av opplæringen i lesing, skriving og regning på 1.–2. trinn som smågruppeundervisning. Samtidig foreslås det å fjerne kravet om at skolene skal tilby leksehjelp.",
+      "who": "Elever på 1.–2. trinn og foreldre, grunnskoler, private skoler, kommuner og lærere",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget endrer opplæringsloven og privatskoleloven og gjelder alle grunnskoler, med nye plikter for undervisningen til de yngste elevene og fjerning av leksehjelpkravet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176304",
+    "stage": "horing",
+    "title": "Høring av rapporten - Tidlig tilgang til legemidler for alvorlig syke med kort forventet levetid",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-rapporten-tidlig-tilgang-til-legemidler-for-alvorlig-syke-med-kort-forventet-levetid/id3176304/",
+    "published": "2026-10-05",
+    "deadline": "2027-01-05",
+    "status": "open",
+    "section": "",
+    "source_hash": "1e75b56d732f029fe047445947a8224920911c5d880f435476b3dc06489a8fb0",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om tidlig tilgang til legemidler for alvorlig syke med kort levetid",
+      "what": "Departementet sender på høring en rapport fra en ekspertgruppe om hvordan alvorlig syke pasienter uten behandlingsalternativer kan få tidlig tilgang til legemidler utenfor kliniske studier. Gruppen foreslår blant annet en ny bestemmelse i legemiddelforskriften om godkjenningsfritak og endringer i dagens regler og saksbehandling.",
+      "who": "Alvorlig syke pasienter med kort forventet levetid, leger, sykehus, legemiddelmyndighetene og legemiddelindustrien",
+      "topics": [
+        "helse-omsorg"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslagene gjelder regler for tilgang til legemidler for alvorlig syke og kan endre legemiddelforskriften. Alle kan sende inn høringssvar.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3175552",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i politiloven - utvidelse av fristen for innbringelse og adgang til å stille krav om skikkethet ved opptak til videreutdanning og høyere grads studier ved Politihøgskolen",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-politiloven-utvidelse-av-fristen-for-innbringelse-og-adgang-til-a-stille-krav-om-skikkethet-ved-opptak-til-videreutdanning-og-hoyere-grads-studier-ved-politihogskolen/id3175552/",
+    "published": "2026-10-05",
+    "deadline": "2027-01-04",
+    "status": "open",
+    "section": "",
+    "source_hash": "cc39c7abd5bcee6ea1111ca3c0dfdbb4f3d5a1c5a69199e583effe3a51919e5d",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om lengre frist for å holde barn tilbake av politiet og skikkethetskrav ved Politihøgskolen",
+      "what": "Justis- og beredskapsdepartementet sender på høring to forslag til endringer i politiloven. Fristen for innbringelse av barn under 18 år foreslås utvidet fra fire til seks timer, og Politihøgskolen foreslås få adgang til å stille krav om skikkethet ved opptak til videreutdanning og høyere grads studier.",
+      "who": "Barn under 18 år og foreldre, politiet, Politihøgskolen og søkere til videreutdanning og høyere grads studier ved Politihøgskolen",
+      "topics": [
+        "justis-beredskap",
+        "skole-barn"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder endringer i politiloven, blant annet om hvor lenge politiet kan holde barn under 18 år tilbake, og er åpent for høringsuttalelser fra alle.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3174984",
+    "stage": "horing",
+    "title": "Høyring - utkast til endringar i forskrift 1. juli 2009 nr. 956 om samtykke til overdraging av løyve og interesseoverføring etter petroleumsskattelova § 10 m.m.",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/hoyring-utkast-til-endringar-i-forskrift-1.-juli-2009-nr.-956-om-samtykke-til-overdraging-av-loyve-og-interesseoverforing-etter-petroleumsskattelova-10-m.m/id3174984/",
+    "published": "2026-10-02",
+    "deadline": "2027-01-02",
+    "status": "open",
+    "section": "",
+    "source_hash": "ba9dc2307c5dbf866166b27d4c2c6cc09be5fb48fc292e5e72bcf4c32dab8941",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Enklere regler for salg av andeler i petroleumslisenser",
+      "what": "Finansdepartementet sender på høring forslag om å utvide forskriften om samtykke til overdragelse av utvinningstillatelser og eierandeler i petroleumsvirksomhet. Flere typer transaksjoner skal kunne følge faste regler i stedet for individuell saksbehandling, og reglene om vilkårsbundet betaling, effektiv dato og samtykkeår justeres.",
+      "who": "Oljeselskaper og andre selskaper som kjøper og selger andeler i petroleumsvirksomhet på norsk sokkel",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Regelendring rettet mot petroleumsnæringen som gir kortere saksbehandling og mer forutsigbarhet. Departementet legger til grunn at den ikke har provenyvirkning.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]

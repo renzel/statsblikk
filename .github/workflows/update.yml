@@ -1,0 +1,69 @@
+name: Update & Deploy Statsblikk
+
+on:
+  schedule:
+    # Mon-Fri at 13:00 UTC (14:00 CET / 15:00 CEST), right after Friday's Statsråd.
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Collect items since YYYY-MM-DD (leave empty for default 14-day window)"
+        required: false
+        default: ""
+      no_ai:
+        description: "Skip Claude summarization (metadata & rebuild only)"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  deployments: write
+
+concurrency:
+  group: statsblikk-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.14.6"
+
+      - run: uv sync --frozen
+
+      - name: Collect, summarize and build static site
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          STATSBLIKK_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          args=(update)
+          if [ -n "${{ inputs.since }}" ]; then
+            args+=(--since "${{ inputs.since }}")
+          fi
+          if [ "${{ inputs.no_ai }}" = "true" ]; then
+            args+=(--no-ai)
+          fi
+          uv run statsblikk "${args[@]}"
+
+      - name: Commit updated data/ snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Oppdater data ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Deploy dist/ to Cloudflare Pages
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=statsblikk --branch=main

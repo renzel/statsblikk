@@ -1,0 +1,61 @@
+<article class="card card--{{ card.significance.value }}"
+         data-card
+         data-stage="{{ card.stage.value }}"
+         data-topics="{{ card.topic_slugs }}"
+         data-search="{{ card.search_blob }}">
+  <div class="card-top">
+    <span class="pill pill--stage pill--{{ card.stage_css }}">{{ card.stage_label }}</span>
+    {% if card.deadline_label %}
+      <span class="pill pill--deadline">
+        Frist {{ card.deadline_label }}
+        {% if card.days_left is not none and card.days_left >= 0 %}
+          ({% if card.days_left == 0 %}i dag{% elif card.days_left == 1 %}1 dag{% else %}{{ card.days_left }} dager{% endif %})
+        {% endif %}
+      </span>
+    {% endif %}
+    {% for slug, label in card.topics %}
+      <span class="pill pill--topic">{{ label }}</span>
+    {% endfor %}
+  </div>
+
+  <h3 class="card-title">
+    <a href="{{ card.url }}" rel="noopener noreferrer">{{ card.plain_title }}</a>
+  </h3>
+  <p class="card-official">{{ card.official_title }} · <span>{{ card.ministry }}</span></p>
+
+  <dl class="card-details">
+    <dt>{{ card.what_label }}</dt>
+    <dd>{{ card.what }}</dd>
+    {% if card.who %}
+    <dt>Hvem berøres</dt>
+    <dd>{{ card.who }}</dd>
+    {% endif %}
+  </dl>
+
+  {% if card.related %}
+  <p class="card-related">
+    Relatert fra regjeringen.no:
+    {% for r_title, r_url in card.related %}
+      <a href="{{ r_url }}" rel="noopener noreferrer">{{ r_title }} ↗</a>{% if not loop.last %} · {% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
+
+  <div class="card-footer">
+    <span class="card-date">{{ card.published_label }}</span>
+    <span class="card-badges">
+      {% if card.manual %}
+        <span class="badge badge--manual">Redigert manuelt</span>
+      {% elif card.has_summary %}
+        <span class="badge badge--ai">AI-oppsummert</span>
+      {% endif %}
+      {% if card.uncertain and card.has_summary %}
+        <span class="badge badge--warn" title="Kildeteksten var kort; les gjerne originalen">Kort kildetekst</span>
+      {% endif %}
+    </span>
+    <span class="card-links">
+      <a href="{{ card.url }}" rel="noopener noreferrer" class="source-link">Les på regjeringen.no ↗</a>
+      <a href="{{ card.report_url }}" rel="noopener noreferrer" class="report-link">Rapporter feil</a>
+    </span>
+  </div>
+</article>

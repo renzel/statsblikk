@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Offentlige høringer</p>
+    <h1>Åpne høringer akkurat nå</h1>
+    <p class="subtitle">
+      {{ cards | length }} åpne høringer fra regjeringen.no, sortert med nærmeste frist først.
+      Kun informasjon og lenke til original høringsside.
+    </p>
+  </div>
+</section>
+
+<section class="filter-bar" aria-label="Filtrer høringer" data-filter-bar>
+  <div class="filter-row">
+    <label class="search-wrap">
+      <span class="sr-only">Søk i åpne høringer</span>
+      <input type="search" placeholder="Søk i åpne høringer ..." data-filter-search>
+    </label>
+  </div>
+  <div class="filter-row">
+    <div class="filter-group" role="group" aria-label="Tema">
+      <button type="button" class="chip active" data-filter-topic="">Alle temaer</button>
+      {% for topic in topics %}
+        <button type="button" class="chip" data-filter-topic="{{ topic.slug }}">{{ topic.label }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="filter-status" data-filter-status></p>
+</section>
+
+{% if cards %}
+  <section class="cards-list" aria-label="Åpne høringer">
+    {% for card in cards %}
+      {% include "_card.html" %}
+    {% endfor %}
+  </section>
+{% else %}
+  <p class="empty-state">Ingen åpne høringer registrert akkurat nå.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "statsrad:3195074:utnemningar-m-m-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Utanriksdepartementet): Utnevning av ambassadør Leif Trana til ambassadør ved WTO-delegasjonen i Genève, Det sveitsiske edsforbund. Han...",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "848da62811b9ac8c55669bf70ec90fdd57d604f5f8e8d90381d950c9dc395f39",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye utnevnelser i Utenriksdepartementet og utenrikstjenesten",
+      "what": "Regjeringen har i statsråd utnevnt Leif Trana til ambassadør ved WTO-delegasjonen i Genève og Stine Thomassen til underdirektør i Utenriksdepartementet. Ambassadør Kristian Netland i Manila er i tillegg utnevnt til ambassadør i Palau.",
+      "who": "Utenrikstjenesten og de ansatte som utnevnes",
+      "topics": [
+        "utenriks-forsvar",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser av ambassadører og embetsfolk uten direkte effekt på borgernes hverdag.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:styre-og-utval-kultur-og-likestillingsdepartementet",
+    "stage": "statsrad",
+    "title": "Styre og utval (Kultur- og likestillingsdepartementet): Det oppnevnes et utvalg som skal foreta en helhetlig gjennomgang av mediestøtte.",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Styre og utval",
+    "source_hash": "90efddcbd2f42d8157d83f7becf5eba9cc23f2d47561479161e0f28f64aa0b88",
+    "related": [
+      {
+        "title": "Ekspertutvalg skal foreslå fremtidens mediestøtte",
+        "url": "https://www.regjeringen.no/no/aktuelt/ekspertutvalg-skal-foresla-fremtidens-mediestotte/id3195123/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Regjeringen oppnevner utvalg som skal gjennomgå mediestøtten",
+      "what": "I statsråd er det oppnevnt et utvalg som skal foreta en helhetlig gjennomgang av mediestøtten. Utvalget ledes av professor Lars Sørgard og har sju andre medlemmer.",
+      "who": "Mediebedrifter, journalister og andre som bruker norske medier",
+      "topics": [
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Utvalget skal gjennomgå hele mediestøtten og kan legge grunnlag for senere endringer, men oppnevningen i seg selv endrer ingen regler.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:sanksjonar-og-iverksetjingar-kultur-og-likestillingsdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Kultur- og likestillingsdepartementet): Delt ikraftsetting av lov 28. februar 2025 nr. 2 om endringer i kringkastingsloven mv....",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "ab6bd2934a66e76024cfd7af1f2e3d3ed9ac6496f0099780890e19452444b16e",
+    "related": [
+      {
+        "title": "Strømmetjenestene pålegges investeringsplikt fra nyttår",
+        "url": "https://www.regjeringen.no/no/aktuelt/strommetjenestene-palegges-investeringsplikt-fra-nyttar/id3195120/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Investeringsplikt for strømmetjenester trer i kraft 1. januar 2027",
+      "what": "Regjeringen har bestemt at nye regler i kringkastingsloven (§§ 2-22 og 2-23) og en oppheving i film- og videogramloven trer i kraft 1. januar 2027. Dette er en delvis ikraftsetting av lovendringene fra februar 2025 som gjennomfører EUs endringsdirektiv om audiovisuelle medietjenester.",
+      "who": "Strømmetjenester, norske filmprodusenter og medieaktører, og publikum",
+      "topics": [
+        "kultur-digitalt",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring som gjelder strømmetjenester og mediebransjen, men er en ikraftsetting av en lov som allerede er vedtatt.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:sanksjonar-og-iverksetjingar-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Klima- og miljødepartementet): Ikraftsetting av lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "beb2a53cee522fc0a9575c4a6a5990906617f1f9dad04574f11de92da156a81b",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Lov om karbonpris på importerte varer (CBAM) trer i kraft 1. desember 2026",
+      "what": "Regjeringen har vedtatt at loven om justering av karbonpris ved import av varer til EØS settes i kraft 1. desember 2026. Teksten viser også til et punkt om delegasjon av myndighet.",
+      "who": "Bedrifter som importerer varer til EØS, og norske myndigheter som skal følge opp loven",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "En ny lov om karbonpris på import settes i kraft og gjelder viktige nasjonale regler for importører og handel.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:sanksjonar-og-iverksetjingar-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Finansdepartementet): Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav...",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "8ff980eaad49e89de71825da8005b691f4f2eea76802ad246bdd68eec17317c0",
+    "related": [
+      {
+        "title": "Nytt kapitalkravsregelverk for verdipapirforetak trer i kraft 1. januar 2027",
+        "url": "https://www.regjeringen.no/no/aktuelt/nytt-kapitalkravsregelverk-for-verdipapirforetak-trer-i-kraft-1.-januar-2027/id3194903/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye kapitalkrav for verdipapirforetak trer i kraft 1. januar 2027",
+      "what": "Regjeringen har vedtatt at deler av endringene i verdipapirhandelloven om kapitalkrav for verdipapirforetak skal gjelde fra 1. januar 2027. Det gjelder del I, II, IV og V i loven fra 6. februar 2026.",
+      "who": "Verdipapirforetak, som investeringsselskaper og meglerforetak, og tilsynsmyndighetene",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Setter i kraft reelle regelendringer om kapitalkrav som retter seg mot verdipapirforetak, ikke mot folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:sanksjonar-og-iverksetjingar-arbeids-og-inkluderingsdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Arbeids- og inkluderingsdepartementet): Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endringer i...",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "292f4448411e92b80ebadfd66fab7f9ba8ec2857eac5561fa9cafeb907d3d138",
+    "related": [
+      {
+        "title": "Ny yrkessjukdomsliste blir forsenka",
+        "url": "https://www.regjeringen.no/no/aktuelt/ny-yrkessjukdomsliste-blir-forsenka/id3195111/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye regler om yrkessykdom og arbeidsulykke i folketrygden trer i kraft 1. mai 2027",
+      "what": "I statsråd er det fastsatt at endringer i folketrygdloven § 13-4 tredje og fjerde ledd trer i kraft 1. mai 2027. Det gjelder lovendringer om yrkessykdommer og elektronisk melding av yrkesskade, og om utvidet arbeidsulykkesbegrep og tydeligere bevisbyrde. Ikrafttredelsen for den første loven er endret, og den nye listen over yrkessykdommer blir forsinket.",
+      "who": "Arbeidstakere som får yrkesskade eller yrkessykdom, og NAV som behandler sakene",
+      "topics": [
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Saken fastsetter når reelle endringer i trygdereglene for yrkesskade og yrkessykdom trer i kraft, men gjelder først og fremst tidspunkt for en avgrenset del av regelverket.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:forskrifter-kultur-og-likestillingsdepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Kultur- og likestillingsdepartementet): Det fastsettes forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og...",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "308f35d1020f048597103a262a019ab0a3d15ab6ecfda7b3a55a1becdd032461",
+    "related": [
+      {
+        "title": "Strømmetjenestene pålegges investeringsplikt fra nyttår",
+        "url": "https://www.regjeringen.no/no/aktuelt/strommetjenestene-palegges-investeringsplikt-fra-nyttar/id3195120/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Strømmetjenester pålegges investeringsplikt i norsk innhold fra nyttår",
+      "what": "I statsråd er det fastsatt en endring i forskriften om kringkasting og audiovisuelle bestillingstjenester. Ifølge en relatert sak innebærer endringen at strømmetjenestene får en plikt til å investere i norsk innhold fra nyttår.",
+      "who": "Strømmetjenester, norsk film- og tv-bransje og seere",
+      "topics": [
+        "kultur-digitalt",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Forskriften gir nye, bindende regler for strømmetjenester og påvirker medietilbudet og norsk innholdsproduksjon.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:forskrifter-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Justis- og beredskapsdepartementet): Det fastsettes forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger...",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "f28880bdbafbada2f8392480c94a7a4a8d734bef70103463f05a7d7ea204ea9c",
+    "related": [
+      {
+        "title": "Politiet får klarere adgang til å dele opplysninger med privat sektor",
+        "url": "https://www.regjeringen.no/no/aktuelt/politiet-far-klarere-adgang-til-a-dele-opplysninger-med-privat-sektor/id3195121/"
+      },
+      {
+        "title": "Regjeringen vil øke erstatningen ved yrkesskader",
+        "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-oke-erstatningen-ved-yrkesskader/id3195106/"
+      }
+    ],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye regler om politiets opplysninger og erstatning ved yrkesskade",
+      "what": "I statsråd er det fastsatt to forskriftsendringer. Den ene gjelder hvordan politiet og påtalemyndigheten behandler opplysninger. Den andre gjelder standardisert erstatning etter yrkesskadeforsikringsloven. Kildeteksten oppgir ikke detaljene i endringene.",
+      "who": "Politiet, påtalemyndigheten, privat sektor, yrkesskadde og forsikringsselskaper",
+      "topics": [
+        "justis-beredskap",
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle forskriftsendringer som gjelder politiets databehandling og erstatning ved yrkesskade, men rettet mot avgrensede grupper.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:delegasjon-av-myndigheit-statsministerens-kontor",
+    "stage": "statsrad",
+    "title": "Delegasjon av myndigheit (Statsministerens kontor): Forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 om autorisering av...",
+    "ministry": "Statsministerens kontor",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Delegasjon av myndigheit",
+    "source_hash": "7d7e724bf23712796767e420e2e4a9e0da8652a24675e2369e8a70d0c8673cf4",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Ansvar for godkjenning av CBAM-deklaranter flyttes til Finansdepartementet",
+      "what": "I statsråd er det fastsatt at forvaltningsansvaret for oppgaver knyttet til å godkjenne CBAM-deklaranter etter EUs CBAM-forordning flyttes fra Klima- og miljødepartementet til Finansdepartementet. Endringen gjelder fra nå av.",
+      "who": "Importører som skal godkjennes som CBAM-deklaranter, og departementene som forvalter ordningen",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Intern flytting av forvaltningsansvar mellom departementer, uten direkte nye regler for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:delegasjon-av-myndigheit-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Delegasjon av myndigheit (Klima- og miljødepartementet): Skatteetaten er ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM deklaranter etter...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Delegasjon av myndigheit",
+    "source_hash": "dfea08ad06b0bbe6af7b3d2b6401fce0edd4c995c24301e8b49b0a519f769e8b",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Skatteetaten får ansvar for å godkjenne importører under EUs karbontollordning (CBAM)",
+      "what": "I statsråd er det fastsatt at Skatteetaten er ansvarlig myndighet for å godkjenne CBAM-deklaranter, som er virksomheter som skal rapportere utslipp knyttet til importerte varer. Kongens myndighet til å gi forskrifter og peke ut ansvarlig myndighet etter loven er delegert til Klima- og miljødepartementet og Finansdepartementet.",
+      "who": "Virksomheter som importerer varer omfattet av EUs CBAM-regelverk, Skatteetaten og departementene",
+      "topics": [
+        "skatt-okonomi",
+        "klima-energi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Dette er en forvaltningsmessig fordeling av myndighet og ansvar etter en eksisterende lov, uten nye materielle regler for borgerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:andre-saker-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Utanriksdepartementet): Norge meddeler at de forfatningsrettslige kravene er oppfylt for at EØS-komiteens beslutning nr. 228/2026 av 10. juli...",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "ecc483f3c324fb7a514c7c10cd988c7dd5941e0479de81d9009ba65c8ef6a154",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Norge godkjenner deltakelse i EUs romprogram for sikker satellittkommunikasjon",
+      "what": "I statsråd er det meddelt at Norge har oppfylt de forfatningsrettslige kravene for at EØS-beslutningen om EUs program for sikker konnektivitet og GOVSATCOM kan bli bindende. Samtidig er det inngått en avtale mellom Norge og EU om norsk deltakelse og tilgang til tjenestene.",
+      "who": "Norske myndigheter, offentlige virksomheter med behov for sikker kommunikasjon og romsektoren",
+      "topics": [
+        "utenriks-forsvar",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder norsk deltakelse i et EU-program for sikker satellittkommunikasjon, med betydning for sikkerhet og beredskap, men uten direkte hverdagseffekt for de fleste.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3195074:andre-saker-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Klima- og miljødepartementet): Grunnet organisatoriske endringer i Artsdatabanken oppheves mandatet for Artsdatabanken fastsatt i kongelig...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "2e3d950cc4e6bfd00bef1e5951173b8def897a4eb909d5004e6be2fdb61b3652",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Gammelt mandat for Artsdatabanken oppheves etter organisasjonsendringer",
+      "what": "I statsråd er det vedtatt å oppheve mandatet for Artsdatabanken fra 2018 med virkning fra 1. januar 2027, fordi Artsdatabanken endrer organisering. Klima- og miljødepartementet fastsetter et nytt mandat for rådet for Artsdatabanken, som trer i kraft samme dato.",
+      "who": "Artsdatabanken, rådet for Artsdatabanken og Klima- og miljødepartementet",
+      "topics": [
+        "klima-energi",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig forvaltningssak om mandat for et fagorgan som følge av organisatoriske endringer, uten direkte hverdagseffekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3194960",
+    "stage": "proposisjon",
+    "title": "Prop. 28 S (2026–2027) - Ny saldering av statsbudsjettet 2026 — Videre behandling av saken",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-28-s-20262027/id3194960/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "4cc1f54f9d5e76794226ac3d676b4ccc35a80f5ad29af0d17e7f515da8f7a061",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Regjeringen foreslår siste justering av statsbudsjettet for 2026",
+      "what": "Regjeringen foreslår å justere statsbudsjettet for 2026 med nye anslag for inntekter og utgifter. Det oljekorrigerte underskuddet øker med 0,9 mrd. kroner til 457,7 mrd. kroner, mens det strukturelle underskuddet bedres med 7,5 mrd. kroner fra forrige anslag.",
+      "who": "Staten, kommuner, folketrygdens mottakere og strømkunder med Norgespris",
+      "topics": [
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Nysalderingen er en årlig proposisjon som endrer hele statsbudsjettet, med store beløp på skatter, folketrygd og strømstøtte.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3194838",
+    "stage": "proposisjon",
+    "title": "Prop. 32 L (2026–2027) - Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen) — Videre behandling av saken",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-32-l-20262027/id3194838/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "ffa1171da73678ca37536d789c1915b77470d7d7e5af09790e7d3a5a615dd770",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Tydeligere regler for hvem som har ansvar for personopplysninger i Nav",
+      "what": "Regjeringen foreslår å presisere at Arbeids- og velferdsdirektoratet og kommunene er felles ansvarlige for behandlingen av personopplysninger når Nav vurderer behovet for bistand for å komme i arbeid. Den foreslår også et ekstra rettsgrunnlag for kommunenes behandling av personopplysninger og en omstrukturering av lovteksten om personopplysninger.",
+      "who": "Nav-brukere, Arbeids- og velferdsdirektoratet og kommuner",
+      "topics": [
+        "arbeid-trygd",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Lovendringer som klargjør ansvar og rettsgrunnlag for personopplysninger i Nav, en reell regelendring for én sektor uten store direkte endringer for brukerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3194784",
+    "stage": "proposisjon",
+    "title": "Prop. 31 LS (2026–2027) - Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke  til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen  av forordning (EU) 2019/1238 — Videre behandling av saken",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-31-ls-20262027/id3194784/",
+    "published": "2026-11-27",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "143de7862d6affa721aabf816e341e9a94174fc486e9235b60ccfd1b5c4ff4e0",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Ny lov om felleseuropeisk pensjonssparing (PEPP) som følger EU-regler",
+      "what": "Regjeringen foreslår en ny lov som tar EUs regler om et felleseuropeisk individuelt pensjonsprodukt (PEPP) inn i norsk rett. Finanstilsynet skal føre tilsyn og kunne bruke sanksjoner. Regjeringen foreslår ingen egne skatteregler for produktet nå og vil vente på hva EU vedtar.",
+      "who": "Banker, forsikringsselskaper og andre finansforetak som kan tilby PEPP, sparere som vil ha pensjonsprodukter på tvers av land, og Finanstilsynet",
+      "topics": [
+        "skatt-okonomi",
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Ny lov som gjennomfører EØS-regler for en bestemt sektor, finansnæringen, og krever Stortingets samtykke. Produktet er frivillig og skattebehandlingen er ikke avklart.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3195086",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i utenrikstjenesteloven",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utenrikstjenesteloven/id3195086/",
+    "published": "2026-11-27",
+    "deadline": "2027-01-08",
+    "status": "open",
+    "section": "",
+    "source_hash": "dad4e455a0a4365b89428b539183dbe9e7a1d1f26a9c2c07bfd77a8d5fe80c0a",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Presisering av hvem som er arbeidsgiver for lokalt ansatte på utenriksstasjoner",
+      "what": "Utenriksdepartementet sender på høring forslag om å tydeliggjøre i utenrikstjenesteloven hvem som har arbeidsgiveransvaret for lokalt ansatte på norske utenriksstasjoner. Departementet opplyser at forslaget skal skrive ned gjeldende rett og ikke endre praksis.",
+      "who": "Lokalt ansatte ved norske utenriksstasjoner, utenrikstjenesten og høringsinstanser",
+      "topics": [
+        "forvaltning",
+        "arbeid-trygd"
+      ],
+      "significance": "minor",
+      "significance_reason": "Forslaget gjelder interne forhold i utenrikstjenesten og skal bare presisere gjeldende rett uten endringer i praksis.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3194550",
+    "stage": "horing",
+    "title": "Høring – forslag til endringer i plan- og bygningslovgivningen om regulering av korttidsutleie",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-plan-og-bygningslovgivningen-om-regulering-av-korttidsutleie/id3194550/",
+    "published": "2026-11-26",
+    "deadline": "2027-01-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "4ea63bc027b2232f818a0e4caa5c5462e44cea925760766586329923d5703778",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om at kommuner kan begrense korttidsutleie av boliger",
+      "what": "Departementet sender på høring forslag om at kommuner kan be departementet om forskrift som forbyr eller begrenser korttidsutleie av boliger i hele eller deler av kommunen. Kommunene skal også kunne kreve opplysninger om utleie direkte fra digitale utleieplattformer og gi dem pålegg om å levere dem.",
+      "who": "Kommuner, boligeiere som leier ut kort tid, utleieplattformer, naboer og turister",
+      "topics": [
+        "bolig-samferdsel",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder endringer i plan- og bygningsloven som kan påvirke boligtilgang, nabolag og mange boligeiere og utleiere over hele landet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3194760",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i vinmonopolloven - innføring av generalforsamling, opphevelse av bedriftsforsamling mv.",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-vinmonopolloven-innforing-av-generalforsamling-opphevelse-av-bedriftsforsamling-mv.ny-side/id3194760/",
+    "published": "2026-11-25",
+    "deadline": "2027-02-03",
+    "status": "open",
+    "section": "",
+    "source_hash": "b40f1993676a8401e61e903b16196dfc2ab75d730344ad023762bb848cbaaba4",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om generalforsamling i Vinmonopolet og endringer i vinmonopolloven",
+      "what": "Departementet sender på høring forslag om å innføre generalforsamling i AS Vinmonopolet og å avvikle bedriftsforsamlingen og kontrollkomiteen. Forslaget omfatter også endring i pensjonsbestemmelsen for ansatte og oppdatering av utdaterte bestemmelser fordi staten er eneeier.",
+      "who": "AS Vinmonopolet, selskapets ansatte og staten som eneeier",
+      "topics": [
+        "naering-landbruk",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell endring i lov om eierstyring og selskapsorganer for Vinmonopolet, men rettet mot ett selskap og med liten direkte hverdagseffekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3194621",
+    "stage": "horing",
+    "title": "Høring - Endringer i regelverket om samordning av offentlig tjenestepensjon med folketrygdens etterlatteytelser",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-regelverket-om-samordning-av-offentlig-tjenestepensjon-med-folketrygdens-etterlatteytelser/id3194621/",
+    "published": "2026-11-25",
+    "deadline": "2027-01-06",
+    "status": "open",
+    "section": "",
+    "source_hash": "2ecfd95f45c287abbea52db733c1c4166eaf582841f3bd71ea59edb42d983983",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om samordning av tjenestepensjon og nye etterlatteytelser fra folketrygden",
+      "what": "Departementet sender på høring forslag om å tilpasse reglene som samordner offentlig tjenestepensjon med folketrygdens etterlatteytelser, etter etterlattereformen som gjaldt fra 1. januar 2024. Forslagene gjelder blant annet gjenlevendefordel og -tillegg som fryses, og omstillingsstønad for ytelser gitt før 2024.",
+      "who": "Etterlatte og pensjonister med offentlig tjenestepensjon, særlig årskullene født 1944–1962, samt pensjonsordninger som Statens pensjonskasse",
+      "topics": [
+        "arbeid-trygd",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i pensjonssamordning som berører en avgrenset gruppe pensjonister og etterlatte, og som fullfører en tidligere reform.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3192418",
+    "stage": "horing",
+    "title": "Høring – Endringer i vareomfang og tilskuddssatser i RÅK-tilskuddsordningene",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endring-i-tilskuddssatser-i-rak-ordningen-for-2027/id3192418/",
+    "published": "2026-11-24",
+    "deadline": "2026-12-14",
+    "status": "open",
+    "section": "",
+    "source_hash": "b8656be7ad8d3d1339038ec89bed22275f5d01871ed537eaf7979e6c1969cbee",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye tilskuddssatser og færre varer i støtteordning for bearbeidede jordbruksvarer",
+      "what": "Landbruks- og matdepartementet sender på høring forslag om nye tilskuddssatser for alle råvarer i RÅK-ordningen fra 1. januar 2027. Departementet foreslår også å ta risgrøt, lomper/lefser/potetkaker og sodd ut av ordningen fra 1. juli 2027, fordi de i liten grad møter importkonkurranse.",
+      "who": "Norsk næringsmiddelindustri som lager bearbeidede jordbruksvarer, bønder som leverer råvarer, og produsenter av risgrøt, lefser og sodd",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle endringer i tilskuddssatser og vareomfang som retter seg mot næringsmiddelindustrien og landbrukssektoren, ikke mot folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3194221",
+    "stage": "horing",
+    "title": "Høring - om forslag til endringer i forskrift om tilskudd til forebygging av kriminalitet",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-til-endringer-i-forskrift-om-tilskudd-til-forebygging-av-kriminalitet/id3194221/",
+    "published": "2026-11-20",
+    "deadline": "2027-01-08",
+    "status": "open",
+    "section": "",
+    "source_hash": "4e13b4387779b53f4f5ec9ebe6fa580262657cf5b6d2736532bb5ad98875d26b",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Endringer i regler om tilskudd til kriminalitetsforebygging sendes på høring",
+      "what": "Justis- og beredskapsdepartementet foreslår å tydeliggjøre at frivillige organisasjoner med tiltak for personer som vil hoppe av kriminelle eller ekstreme miljøer, kan søke om tilskudd. Forslaget gjelder også forskriftens formål, rapporteringskrav og hvordan søknader vurderes.",
+      "who": "Frivillige organisasjoner som driver avhopperrettede tiltak, andre søkere om tilskudd og offentlige etater",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring i en tilskuddsordning rettet mot en avgrenset gruppe organisasjoner, uten bred hverdagseffekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3193969",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i folketrygdloven mv. – utstedelse av legeerklæring mv.",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-folketrygdloven-mv.-utstedelse-av-legeerklaring-mv/id3193969/",
+    "published": "2026-11-20",
+    "deadline": "2027-01-05",
+    "status": "open",
+    "section": "",
+    "source_hash": "b0c1b49f4de751345ac195dcebbe198e7bc0516825b59ddf89f7ea999ca0633f",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Ny digital løsning for sykmeldinger og regler for deling av helseopplysninger",
+      "what": "Departementet sender på høring forslag om lovendringer som gjør at Nav skal stille en digital løsning til rådighet for sykmeldere. Forslaget regulerer også deling av opplysninger mellom Nav og helsepersonell og tydeliggjør Navs rett til å behandle personopplysninger etter at sykmeldingen er mottatt.",
+      "who": "Sykmeldte, leger og annet helsepersonell som sykmelder, arbeidsgivere og Arbeids- og velferdsetaten (Nav)",
+      "topics": [
+        "arbeid-trygd",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i folketrygdloven og ny forskrift som gjelder sykmeldingsordningen og behandling av personopplysninger, men rettet mot en avgrenset prosess og sektor.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3192178",
+    "stage": "horing",
+    "title": "Tilleggshøring om endringer i byggteknisk forskrift (grad av utnytting, minste uteoppholdsareal m.m.)",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/tilleggshoring-om-grad-av-utnytting-minste-uteoppholdsareal-m.m/id3192178/",
+    "published": "2026-11-20",
+    "deadline": "2027-01-08",
+    "status": "open",
+    "section": "",
+    "source_hash": "844ed176763476a014b744a61a702ab767948de4c4ba0bbe54f10c8b62757b00",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye regler for utnyttingsgrad og uteareal i byggteknisk forskrift på tilleggshøring",
+      "what": "Departementet sender på tilleggshøring forslag om endringer i byggteknisk forskrift (TEK17) om hvordan utnyttingsgrad og minste uteoppholdsareal skal beregnes og fastsettes i planer. Forslaget innebærer at nye planer skal bruke standarden NS 3940:2023 til å beregne bebygd areal og bruksareal, og at reglene skal gjelde for planer vedtatt fra 1. april 2027.",
+      "who": "Kommuner, utbyggere, arkitekter og andre som lager eller bruker reguleringsplaner, samt fremtidige boligkjøpere",
+      "topics": [
+        "bolig-samferdsel",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer tekniske regler for planlegging og utbygging, rettet mot kommuner og byggebransjen, med liten direkte hverdagseffekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3193444",
+    "stage": "horing",
+    "title": "Høring av forslag til endring i energiloven om sektoravgift for omsetningskonsesjonærer",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endring-i-energiloven-om-sektoravgift-for-omsetningskonsesjonarer/id3193444/",
+    "published": "2026-11-18",
+    "deadline": "2027-01-06",
+    "status": "open",
+    "section": "",
+    "source_hash": "4b64f279e399b642b96e5c94dd9829421c3cf2a0519abb3554fb1e773f71fe73",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om ny avgift for strømselskaper til digitalisering hos reguleringsmyndigheten",
+      "what": "Departementet sender på høring et forslag om å gi hjemmel i energiloven til en sektoravgift for omsetningskonsesjonærer. Avgiften skal dekke kostnader til digital infrastruktur, rapporteringsløsninger og deling av data hos reguleringsmyndigheten. Detaljene kommer i en forskrift som sendes på høring senere.",
+      "who": "Selskaper med omsetningskonsesjon i kraftmarkedet og reguleringsmyndigheten",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder en ny avgift rettet mot en bestemt næring, og det er foreløpig bare lovhjemmelen som foreslås.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3184604",
+    "stage": "horing",
+    "title": "Høring om endring i sentralbankloven - arkivlovas anvendelse på Norges Bank",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-endring-i-sentralbankloven-arkivlovas-anvendelse-pa-norges-bank/id3184604/",
+    "published": "2026-11-18",
+    "deadline": "2027-01-13",
+    "status": "open",
+    "section": "",
+    "source_hash": "59851f8d2562668978fc740a64cc60c4002a8d7d9379d61f2889a7c8c78dae86",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Arkivlova skal gjelde for hele Norges Banks virksomhet",
+      "what": "Finansdepartementet sender på høring et forslag fra Norges Bank om å endre sentralbankloven slik at arkivlova gjelder for hele bankens virksomhet. I dag gjelder den bare når banken treffer enkeltvedtak eller lager forskrift, og dermed ikke for for eksempel Statens pensjonsfond utland og valutareservene.",
+      "who": "Norges Bank, offentlige arkiver, forskere og andre som er interessert i innsyn og dokumentasjon om bankens arbeid",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en konkret lovendring for én institusjon, med liten direkte hverdagseffekt for folk flest, men viktig for dokumentasjon og innsyn.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3193247",
+    "stage": "horing",
+    "title": "Høring - Endringer i folketrygdloven, sosialtjenesteloven og lov om supplerende stønad til personer med kort botid, samt noen tilhørende forskrifter (normert pensjonsalder slitertillegg, m.m.)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-folketrygdloven-sosialtjenesteloven-og-lov-om-supplerende-stonad-til-personer-med-kort-botid-samt-noen-tilhorende-forskrifter-normert-pensjonsalder/id3193247/",
+    "published": "2026-11-17",
+    "deadline": "2027-02-17",
+    "status": "open",
+    "section": "",
+    "source_hash": "1b27bb049921690df10c6dc56c39193db85e437eaf583795ac5e4ce78ece73a1",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Pensjonsalderen foreslås knyttet til levealder, med nytt slitertillegg",
+      "what": "Departementet sender på høring et forslag om at pensjonsalderen for personer født i 1967 og senere skal følge utviklingen i forventet levealder. Samtidig foreslås et slitertillegg for dem som går av tidlig, sterkere alderspensjon for uføre og bedre regulering av minsteytelser. Endringene tas sikte på å gjelde fra 1. januar 2029.",
+      "who": "Personer født i 1967 og senere, uføre, pensjonister med lav pensjon, tidlige pensjonister og mottakere av sykepenger, dagpenger og arbeidsavklaringspenger",
+      "topics": [
+        "arbeid-trygd",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget endrer sentrale pensjonsregler og aldersgrenser i folketrygden og vil påvirke mange borgere og deres pensjon og trygdeytelser.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3193201",
+    "stage": "horing",
+    "title": "Høring av områdetildelingsforskrift, endringer i laksetildelingsforskriften, og utkast til veileder til områdeplan",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-omradetildelingsforskrift-endringer-i-laksetildelingsforskriften-og-utkast-til-veileder-til-omradeplan/id3193201/",
+    "published": "2026-11-17",
+    "deadline": "2027-02-17",
+    "status": "open",
+    "section": "",
+    "source_hash": "9919eae6d0af9ff40585834ad2931995328e78176cac31eed60d7dec0b72f764",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Nye regler for tildeling av områder til havbruk til havs sendes på høring",
+      "what": "Nærings- og fiskeridepartementet sender på høring en ny forskrift om tildeling av områder til havbruk til havs, endringer i laksetildelingsforskriften og et utkast til veileder for områdeplan. Forslaget deler havet inn i tre utlysningsområder og fastsetter rammer for konkurransen, krav til aktører og kriterier for rangering av søknader.",
+      "who": "Selskaper som vil drive havbruk til havs, oppdrettsnæringen, kystkommuner og tilsynsmyndigheter",
+      "topics": [
+        "naering-landbruk",
+        "klima-energi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder regelverk for en ny næring, havbruk til havs, og berører først og fremst oppdrettsbransjen og relevante myndigheter.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191986",
+    "stage": "horing",
+    "title": "Høring- om endringer i reguleringen av Norsk pasientregister (NPR) og Kommunalt pasient- og brukerregister (KPR)",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-endringer-i-reguleringen-av-norsk-pasientregister-npr-og-kommunalt-pasient-og-brukerregister-kpr/id3191986/",
+    "published": "2026-11-17",
+    "deadline": "2027-01-07",
+    "status": "open",
+    "section": "",
+    "source_hash": "81a409236967a2b8121eb691024eddb96e529781c8a4e73105261e9dcdb95d29",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om nye regler for pasientregistrene NPR og KPR",
+      "what": "Helse- og omsorgsdepartementet sender på høring forslag om at opplysninger i Norsk pasientregister og Kommunalt pasient- og brukerregister også kan brukes til helsehjelp til enkeltpersoner. Departementet foreslår også regler som åpner for å slå de to registrene sammen til ett og harmonisere forskriftene.",
+      "who": "Pasienter og brukere av helse- og omsorgstjenester, kommuner, sykehus, Folkehelseinstituttet og helsepersonell",
+      "topics": [
+        "helse-omsorg",
+        "kultur-digitalt"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder hvordan helseopplysninger om alle som får spesialisthelsetjenester og kommunale tjenester kan brukes, og endrer flere lover og forskrifter.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191224",
+    "stage": "horing",
+    "title": "Høring NOU 2026: 14 Kunstig intelligens i høyere utdanning: I kunnskapens tjeneste",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202614-kunstig-intelligens-i-hoyere-utdanning-i-kunnskapens-tjeneste/id3191224/",
+    "published": "2026-11-10",
+    "deadline": "2027-02-10",
+    "status": "open",
+    "section": "",
+    "source_hash": "4089bc20d34c4e71e310659731d52f7988240b8f2cb4246d45b88db4c2a2354b",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om bruk av kunstig intelligens i høyere utdanning",
+      "what": "Kunnskapsdepartementet sender en utredning fra et ekspertutvalg om kunstig intelligens i høyere utdanning på høring. Utvalget har vurdert muligheter og utfordringer og gitt råd om hvordan teknologien kan håndteres. Departementet ber også om svar på hvilke anbefalinger det haster mest å følge opp.",
+      "who": "Universiteter og høyskoler, studenter, ansatte i høyere utdanning og fagmiljøer",
+      "topics": [
+        "skole-barn",
+        "kultur-digitalt"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningen kan påvirke hvordan kunstig intelligens brukes og reguleres i hele høyere utdanning, og høringen er åpen for alle.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191919",
+    "stage": "horing",
+    "title": "Høring – NOU 2026:13 Matsystemet mot 2050 - utfordringer, dilemma og muligheter",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202613-matsystemet-mot-2050-utfordringer-dilemma-og-muligheter/id3191919/",
+    "published": "2026-11-06",
+    "deadline": "2027-02-06",
+    "status": "open",
+    "section": "",
+    "source_hash": "97aecf4fbd91031310c1dfe78be30cf78d011d15d36ac5f9229c468696c5fe6a",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om utredning om fremtidens matsystem i Norge mot 2050",
+      "what": "Landbruks- og matdepartementet sender en offentlig utredning om det norske matsystemet mot 2050 på høring. Utvalget har vurdert utfordringer, dilemma og muligheter for et bærekraftig matsystem, blant annet knyttet til folkehelse, klima, natur og beredskap.",
+      "who": "Bønder, fiskeri- og havbruksnæringen, matbransjen, organisasjoner, kommuner og forbrukere",
+      "topics": [
+        "naering-landbruk",
+        "klima-energi"
+      ],
+      "significance": "major",
+      "significance_reason": "Bred utredning om hele matsystemet med mulige følger for landbruks-, fiskeri-, helse- og klimapolitikken, og for matberedskapen. Fire departementer skal bruke høringssvarene.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3190736",
+    "stage": "horing",
+    "title": "Høring av forslag til lovendringer – vindkraft på land, innsigelsesordningen i energi- og vassdragssaker mv.",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/Horing-av-forslag-til-lovendringer-vindkraft-pa-and-innsigelsesordningen-i-energi--og-vassdragssaker-mv/id3190736/",
+    "published": "2026-11-06",
+    "deadline": "2027-01-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "74b01099fbcb8679939d657b92cc47215105f4357550977f2de5a0d938a69f61",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag til nye regler for vindkraft på land, innsigelser og raskere konsesjonsbehandling",
+      "what": "Energidepartementet sender på høring forslag om endringer i flere lover som gjelder vindkraft på land, innsigelsesordningen i energi- og vassdragssaker, batterier i kraftsystemet og frister for saksbehandling av konsesjonssøknader. Alle kan sende inn høringssvar innen 15. januar 2027.",
+      "who": "Kommuner, kraftselskaper, utbyggere av vindkraft og batterier, grunneiere, myndigheter og innbyggere i berørte områder",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder flere lovendringer som kan påvirke hvordan vindkraft, vassdragstiltak og batterier planlegges og behandles, og som berører kommuner og lokalsamfunn over hele landet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191243",
+    "stage": "horing",
+    "title": "Høring - Utredning av pilotordning for beboerrabatt i Lofoten og Vesterålen",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-utredning-av-pilotordning-for-beboerrabatt-i-lofoten-og-vesteralen/id3191243/",
+    "published": "2026-11-05",
+    "deadline": "2026-12-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "0e7550f4233bb5d839311828a9e08ac6846c63b250c16a58f6cdd5315c3acb25",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om rabatt på flybilletter for beboere i Lofoten og Vesterålen",
+      "what": "Samferdselsdepartementet sender på høring en utredning om en pilotordning med beboerrabatt på flyruter i Lofoten og Vesterålen. Høringen skal vise om ordningen er et egnet tiltak og hvordan den best kan utformes, før nye regler for flyrutene skal gjelde fra 1. november 2028.",
+      "who": "Folkeregistrerte innbyggere rundt flyplassene Stokmarknes, Svolvær, Leknes og Røst, kommuner, fylkeskommuner, helseforetak og næringsliv",
+      "topics": [
+        "bolig-samferdsel"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høringen gjelder en mulig pilotordning for en bestemt region og bestemte flyruter, ikke en landsomfattende regelendring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191049",
+    "stage": "horing",
+    "title": "Høring - lov om innsamling og deling av data knyttet til korttidsutleie av overnattingssteder",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-lov-om-innsamling-og-deling-av-data-knyttet-til-korttidsutleie-av-overnattingssteder/id3191049/",
+    "published": "2026-11-04",
+    "deadline": "2027-01-14",
+    "status": "open",
+    "section": "",
+    "source_hash": "29ee9edecdaca93e836b2f9b291ce484ff8f0734964326dfdbd6814b065d9ade",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om regler for deling av data om korttidsutleie av overnatting",
+      "what": "Departementet sender på høring et forslag til ny lov som skal gjennomføre en EU-forordning om innsamling og deling av data om korttidsutleie av overnattingssteder, for eksempel via nettplattformer. Det er sendt ut en korrigert versjon av høringsnotatet med mindre justeringer om hvordan loven skal gjelde på Svalbard.",
+      "who": "Utleiere, nettplattformer for utleie, kommuner, turistnæringen og offentlige myndigheter",
+      "topics": [
+        "naering-landbruk",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslag til ny lov som gir regler for én sektor, korttidsutleie av overnatting, og berører utleiere, plattformer og kommuner.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3191007",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing3/id3191007/",
+    "published": "2026-11-04",
+    "deadline": "2026-12-18",
+    "status": "open",
+    "section": "",
+    "source_hash": "d4d2a57eef6c931f72252eb09dddeb74a43914fa76424cfba3442eca1cb9998c",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om å utvide tilskudd til sjøfolk til skip i andre EØS-land",
+      "what": "Departementet sender på høring forslag om å endre forskriften for tilskudd til sysselsetting av sjøfolk. Ordningen gjelder i dag bare skip i norske skipsregistre (NOR og NIS), og forslaget er at den også skal omfatte skip registrert i andre EØS-stater, med skille mellom nasjonale og internasjonale skipsregistre. Departementet vil samtidig be om en midlertidig forlengelse av dagens ordning i ett år.",
+      "who": "Rederier, sjøfolk og organisasjoner i sjøfartsnæringen",
+      "topics": [
+        "naering-landbruk",
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell endring i en tilskuddsordning rettet mot én sektor, sjøfart, og ikke mot allmennheten.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3190689",
+    "stage": "horing",
+    "title": "Høring - NOU 2026:12 Én helsetjeneste",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/",
+    "published": "2026-11-02",
+    "deadline": "2027-02-02",
+    "status": "open",
+    "section": "",
+    "source_hash": "a2e4262e49c1a3b8920c9e513cd947ce0a7cc41343a1298345414a86d78a1804",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om utvalgets forslag til én sammenhengende helse- og omsorgstjeneste",
+      "what": "Departementet sender på høring en utredning (NOU) om hvordan helse- og omsorgstjenesten kan organiseres, styres og finansieres bedre. Utvalget har sett på arbeidsdelingen mellom kommuner, fylkeskommuner og sykehus, og på samarbeid med private aktører. Svarfristen er 2. februar 2027.",
+      "who": "Pasienter og brukere, kommuner, fylkeskommuner, sykehus, helsepersonell, private aktører og organisasjoner i helsesektoren",
+      "topics": [
+        "helse-omsorg",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningen gjelder framtidig organisering og finansiering av hele helse- og omsorgstjenesten og skal danne grunnlag for en helsereform som kan berøre mange borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3190669",
+    "stage": "horing",
+    "title": "Høring av forslag til endringer i forskrift om gebyrer for Norsk akkrediterings tjenester",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endringer-i-forskrift-om-gebyrer-for-norsk-akkrediterings-tjenester/id3190669/",
+    "published": "2026-11-02",
+    "deadline": "2026-12-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "c5921f5e1ab40b79559b6f091dcb0017a437ca82a318f09c38ab4a58e06db229",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Høring om 10 prosent høyere gebyrer for Norsk akkrediterings tjenester",
+      "what": "Nærings- og fiskeridepartementet sender på høring et forslag om å øke alle gebyrsatsene for Norsk akkrediterings tjenester med 10 prosent. Formålet er at akkrediteringstjenestene i større grad skal finansieres gjennom gebyrer.",
+      "who": "Virksomheter som bruker akkrediteringstjenester, som laboratorier, kontroll- og sertifiseringsorgan, og Norsk akkreditering",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder gebyrsatser for en avgrenset gruppe virksomheter som bruker akkrediteringstjenester, og ikke allmennheten.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3190647",
+    "stage": "horing",
+    "title": "Høring – endringer i straffeloven, straffeprosessloven og politiloven (styrket vern mot skadelig etterretningsvirksomhet)",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-straffeloven-straffeprosessloven-og-politiloven-styrket-vern-mot-skadelig-etterretningsvirksomhet/id3190647/",
+    "published": "2026-11-02",
+    "deadline": "2027-02-02",
+    "status": "open",
+    "section": "",
+    "source_hash": "dc5b847110457aa6a1655a87332629825d564a1555f5299d640cae65dd329bc6",
+    "related": [],
+    "first_seen": "2026-12-07",
+    "updated_at": "2026-12-07T17:58:37",
+    "summary": {
+      "plain_title": "Forslag om strengere vern mot skadelig etterretningsvirksomhet",
+      "what": "Justis- og beredskapsdepartementet sender på høring forslag om nye straffebestemmelser mot bidrag til skadelig etterretningsvirksomhet, og om høyere straffer i dagens bestemmelser. PST foreslås også å få bruke skjulte tvangsmidler for å etterforske, avverge og forebygge slike lovbrudd.",
+      "who": "PST og politiet, personer som innhenter eller deler opplysninger, og høringsinstanser",
+      "topics": [
+        "justis-beredskap",
+        "utenriks-forsvar"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget endrer straffeloven, straffeprosessloven og politiloven, innfører nye straffebestemmelser og gir PST utvidede fullmakter til skjult overvåking.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]
