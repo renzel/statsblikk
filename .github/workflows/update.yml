@@ -1,4 +1,4 @@
-name: Update & Deploy Statsblikk
+name: Update Statsblikk Data
 
 on:
   schedule:
@@ -18,14 +18,13 @@ on:
 
 permissions:
   contents: write
-  deployments: write
 
 concurrency:
   group: statsblikk-update
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -50,7 +49,7 @@ jobs:
           fi
           uv run statsblikk "${args[@]}"
 
-      - name: Commit updated data/ snapshots
+      - name: Commit updated data/ snapshots (triggers Cloudflare auto-deploy)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -59,11 +58,3 @@ jobs:
             git commit -m "Oppdater data ($(date -u +%Y-%m-%d))"
             git push
           fi
-
-      - name: Deploy dist/ to Cloudflare Pages
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=statsblikk --branch=main

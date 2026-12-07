@@ -33,19 +33,17 @@ uv run statsblikk build
 uv run statsblikk preview --open
 ```
 
-## Automatisk drift og Cloudflare Pages
+## Automatisk drift og Cloudflare
 
-Workflowen [`.github/workflows/update.yml`](.github/workflows/update.yml) kjører automatisk **man–fre kl. 13:00 UTC** (rett etter fredagens statsråd), lagrer metadata og oppsummeringer i `data/items/YYYY-MM.json`, bygger `dist/` og publiserer til **Cloudflare Pages** (`statsblikk`).
+Workflowen [`.github/workflows/update.yml`](.github/workflows/update.yml) kjører automatisk **man–fre kl. 13:00 UTC** (rett etter fredagens statsråd), lagrer metadata og oppsummeringer i `data/items/YYYY-MM.json`, og pusher til `main`. Cloudflare Workers (koblet direkte til repoet via [`wrangler.jsonc`](wrangler.jsonc)) bygger og publiserer `dist/` automatisk ved hver push.
 
-Legg inn disse hemmelighetene i GitHub-repoet (*Settings → Secrets and variables → Actions*):
+Legg inn denne hemmeligheten i GitHub-repoet (*Settings → Secrets and variables → Actions*):
 
 | Secret | Brukes til |
 |---|---|
 | `ANTHROPIC_API_KEY` | Klarspråk-oppsummeringer med Claude (stoppes automatisk ved `max_run_usd` i `config/topics.toml`) |
-| `CLOUDFLARE_API_TOKEN` | Publisering til Cloudflare Pages (`Cloudflare Pages: Edit`) |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare-kontoen for `statsblikk`-prosjektet |
 
-For første gangs oppstart (60–90 dagers historikk + alle åpne høringer), kjør workflowen manuelt under *Actions → Update & Deploy Statsblikk → Run workflow* med `since` satt til 60–90 dager tilbake.
+For manuell backfill, kjør workflowen under *Actions → Update Statsblikk Data → Run workflow* med `since` satt til ønsket startdato.
 
 ## Utvikling og tester
 
