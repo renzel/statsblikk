@@ -1,0 +1,15 @@
+{#
+  Provenance label for AI-written text. README promise: every summary is marked "AI-oppsummert",
+  or "Redigert manuelt" when config/overrides.toml corrected it. Use it wherever a summary is shown.
+  `sep=true` prefixes the "·" separator used in .story-meta lines, only when a label is rendered.
+#}
+{% macro provenance(story, sep=false) %}
+{% if story.manual or story.has_summary %}
+{% if sep %}<span>·</span>{% endif %}
+{% if story.manual %}
+<span class="badge badge--manual">Redigert manuelt</span>
+{% else %}
+<span class="badge badge--ai">AI-oppsummert</span>
+{% endif %}
+{% endif %}
+{% endmacro %}

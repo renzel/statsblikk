@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <section class="section-head section-head--row">
   <div>
     <p class="kicker">Ukearkiv</p>
@@ -33,7 +34,10 @@
         <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
       </h2>
       <p class="digest-lead">{{ story.what }}</p>
-      <p class="story-meta">{{ story.ministry }}</p>
+      <p class="story-meta">
+        <span>{{ story.ministry }}</span>
+        {{ provenance(story, sep=true) }}
+      </p>
     </div>
   </article>
   {% endfor %}
@@ -48,6 +52,7 @@
     <li>
       <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
       <span class="minor-meta">· {{ story.ministry }} · {{ story.published_short }}</span>
+      {{ provenance(story) }}
     </li>
     {% endfor %}
   </ul>

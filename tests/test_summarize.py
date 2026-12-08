@@ -1,8 +1,23 @@
+import json
+from dataclasses import replace
 from datetime import date, datetime
+from pathlib import Path
+from types import SimpleNamespace
 
-from statsblikk.config import ClaudeConfig
-from statsblikk.domain import Significance, SourceItem, Stage, Status, Summary, item_id
-from statsblikk.summarize import AuthFailed, SummaryResult, prepare_prompt_text, update_items
+from statsblikk.config import AppConfig, ClaudeConfig, load_config
+from statsblikk.domain import ItemId, Significance, SourceItem, Stage, Status, Summary, item_id
+from statsblikk.store import StoredItem
+from statsblikk.summarize import (
+    AuthFailed,
+    ClaudeSummarizer,
+    SummaryResult,
+    brief_fingerprint,
+    generate_weekly_brief,
+    prepare_prompt_text,
+    update_items,
+)
+
+REPO = Path(__file__).resolve().parents[1]
 
 
 class _StubSummarizer:
@@ -108,3 +123,96 @@ def test_prepare_prompt_text_truncates_to_max_chars():
     prompt = prepare_prompt_text(item, http=None, max_chars=800)
     assert "[... avkortet ...]" in prompt
     assert len(prompt) <= 860
+
+
+class _FakeClaude:
+    """Stands in for anthropic.Anthropic: records each request and answers with the queued texts in order."""
+
+    def __init__(self, *answers: str, in_tokens: int = 400, out_tokens: int = 60) -> None:
+        self.requests: list[dict[str, object]] = []
+        self._answers = list(answers)
+        self._usage = SimpleNamespace(input_tokens=in_tokens, output_tokens=out_tokens)
+        self.beta = SimpleNamespace(messages=SimpleNamespace(create=self._create))
+
+    def _create(self, **request: object) -> SimpleNamespace:
+        self.requests.append(request)
+        return SimpleNamespace(
+            content=[SimpleNamespace(type="text", text=self._answers.pop(0))],
+            usage=self._usage,
+            stop_reason="end_turn",
+            model="claude-test",
+        )
+
+
+def _app_config(*, max_run_usd: float = 1.0) -> AppConfig:
+    cfg = load_config(REPO / "config" / "topics.toml")
+    return replace(cfg, claude=replace(cfg.claude, max_run_usd=max_run_usd))
+
+
+def _stored_item(native: str, *, what: str = "Regjeringen foreslår nye regler.") -> StoredItem:
+    return StoredItem(
+        id=ItemId(f"prop:{native}"),
+        stage=Stage.PROPOSISJON,
+        title=f"Prop. {native} L",
+        ministry="Finansdepartementet",
+        url=f"https://www.regjeringen.no/no/dokumenter/p/id{native}/",
+        published=date(2026, 12, 4),
+        deadline=None,
+        status=Status.PUBLISHED,
+        section="",
+        source_hash=f"hash-{native}",
+        related=(),
+        first_seen=date(2026, 12, 4),
+        updated_at=datetime(2026, 12, 7, 14, 0),
+        summary=Summary(
+            plain_title=f"Klarspråk {native}",
+            what=what,
+            who="Alle innbyggere",
+            topics=("forvaltning",),
+            significance=Significance.MAJOR,
+            significance_reason="Bred effekt",
+            uncertain=False,
+            model="stub-sonnet",
+        ),
+    )
+
+
+def _brief(fake: _FakeClaude, cfg: AppConfig, *, spent_usd: float = 0.0):
+    return generate_weekly_brief(
+        [_stored_item("1")],
+        existing=None,
+        config=cfg,
+        summarizer=ClaudeSummarizer(cfg, client=fake),  # type: ignore[arg-type]
+        now=datetime(2026, 12, 7, 14, 0),
+        spent_usd=spent_usd,
+    )
+
+
+def test_weekly_brief_is_skipped_once_the_run_has_spent_its_cap():
+    fake = _FakeClaude('{"headline": "Ukens viktigste", "bullets": []}')
+    assert _brief(fake, _app_config(max_run_usd=0.5), spent_usd=0.5) == (None, 0, 0)
+    assert fake.requests == []
+
+
+def test_weekly_brief_reports_billed_tokens_when_the_answer_is_unusable():
+    fake = _FakeClaude("dette er ikke JSON", in_tokens=400, out_tokens=60)
+    assert _brief(fake, _app_config()) == (None, 400, 60)
+
+
+def test_weekly_brief_keeps_only_bullets_about_items_it_was_given():
+    answer = {
+        "headline": "Ukens viktigste",
+        "bullets": [
+            {"text": "Om sak 1.", "item_id": "prop:1"},
+            {"text": "Om en sak modellen fant på.", "item_id": "prop:999"},
+        ],
+    }
+    brief, in_tokens, out_tokens = _brief(_FakeClaude(json.dumps(answer)), _app_config())
+    assert brief is not None
+    assert brief.bullets == (("Om sak 1.", "prop:1"),)
+    assert (in_tokens, out_tokens) == (400, 60)
+
+
+def test_brief_fingerprint_changes_when_an_items_text_is_corrected():
+    original = brief_fingerprint([_stored_item("1")])
+    assert brief_fingerprint([_stored_item("1", what="Rettet tekst fra redaksjonen.")]) != original

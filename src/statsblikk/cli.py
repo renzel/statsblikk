@@ -10,7 +10,7 @@ from collections.abc import Sequence
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from .config import load_config, load_overrides
+from .config import load_config, load_overrides, usd
 from .domain import SourceItem
 from .fetch import Http
 from .site import DEFAULT_REPO_URL, build_site
@@ -83,18 +83,28 @@ def run_update(
     )
     store.save_all(batch.items)
 
+    # The brief puts AI text on the front page, so it must see the same corrected, unhidden items as the site.
+    visible_items = [
+        resolved
+        for item in batch.items.values()
+        if (resolved := item.with_override(overrides.get(item.id))) is not None
+    ]
     recent_cutoff = today - timedelta(days=14)
-    recent_items = [i for i in batch.items.values() if i.effective_date() >= recent_cutoff]
+    recent_items = [i for i in visible_items if i.effective_date() >= recent_cutoff]
     brief, brief_in, brief_out = generate_weekly_brief(
-        recent_items or list(batch.items.values()),
+        recent_items or visible_items,
         existing=store.load_brief(),
         config=cfg,
         summarizer=active_summarizer if not batch.budget_stopped and not batch.auth_failed else None,
         now=now,
+        spent_usd=batch.estimated_usd,
     )
     if brief is not None:
         store.save_brief(brief)
 
+    input_tokens = batch.input_tokens + brief_in
+    output_tokens = batch.output_tokens + brief_out
+    estimated_usd = usd(cfg.claude, input_tokens, output_tokens)
     run = RunRecord(
         ran_at=now,
         sources=statuses,
@@ -102,9 +112,9 @@ def run_update(
         cached=batch.cached,
         failed=batch.failed,
         budget_stopped=batch.budget_stopped,
-        input_tokens=batch.input_tokens + brief_in,
-        output_tokens=batch.output_tokens + brief_out,
-        estimated_usd=batch.estimated_usd,
+        input_tokens=input_tokens,
+        output_tokens=output_tokens,
+        estimated_usd=estimated_usd,
     )
     store.record_run(run)
 
@@ -121,7 +131,7 @@ def run_update(
 
     print(
         f"Oppsummering: {batch.summarized} nye, {batch.cached} fra cache, {batch.failed} feilet "
-        f"(estimert kostnad ${batch.estimated_usd:.4f})."
+        f"(estimert kostnad ${estimated_usd:.4f})."
     )
     if batch.budget_stopped:
         print(

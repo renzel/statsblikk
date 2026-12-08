@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <section class="section-head">
   <p class="kicker kicker--statsrad">Kongen i statsråd</p>
   <h1>Offisielt fra statsråd</h1>
@@ -21,7 +22,10 @@
     <div class="statsrad-grid">
       {% for story in day.main %}
       <article class="statsrad-card">
-        <p class="story-meta"><span>{{ story.section or "Vedtak" }}</span> · <span>{{ story.ministry }}</span></p>
+        <p class="story-meta">
+          <span>{{ story.section or "Vedtak" }}</span> · <span>{{ story.ministry }}</span>
+          {{ provenance(story, sep=true) }}
+        </p>
         <h3 class="compact-title">
           <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
         </h3>
@@ -39,6 +43,7 @@
         <li>
           <a href="{{ root }}{{ story.story_path }}">{{ story.plain_title }}</a>
           <span class="minor-meta">· {{ story.ministry }}</span>
+          {{ provenance(story) }}
         </li>
         {% endfor %}
       </ul>

@@ -323,8 +323,18 @@ _BRIEF_SCHEMA: dict[str, object] = {
 }
 
 
+def _brief_prompt_lines(items: Sequence[StoredItem]) -> list[str]:
+    lines = []
+    for item in items:
+        title = item.summary.plain_title if item.summary else item.title
+        what = item.summary.what if item.summary else ""
+        lines.append(f"- {item.id} [{item.stage.label}, {short_date(item.effective_date())}]: {title} — {what}")
+    return lines
+
+
 def brief_fingerprint(items: Sequence[StoredItem]) -> str:
-    payload = [(i.id, i.source_hash, i.summary.plain_title if i.summary else i.title) for i in items]
+    """Changes whenever the brief prompt would change: the instructions, the schema or any item line."""
+    payload = [_BRIEF_INSTRUCTIONS, _BRIEF_SCHEMA, _brief_prompt_lines(items)]
     return hashlib.sha256(json.dumps(payload, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -335,8 +345,14 @@ def generate_weekly_brief(
     config: AppConfig,
     summarizer: Summarizer | None,
     now: datetime,
+    spent_usd: float = 0.0,
 ) -> tuple[WeeklyBrief | None, int, int]:
-    """Generate or reuse the front-page 30-second brief from the top recent items."""
+    """Generate or reuse the front-page 30-second brief from the top recent items.
+
+    Pass items with manual overrides applied and hidden items removed: the brief is AI text on the front page and
+    must not repeat anything an editor corrected or hid. `spent_usd` is what this run has already spent; the call is
+    skipped once that reaches `max_run_usd`. Returns the brief plus the input and output tokens actually billed.
+    """
     candidates = [i for i in recent_items if i.summary is not None and i.summary.significance is not Significance.MINOR]
     candidates.sort(
         key=lambda i: (
@@ -353,16 +369,12 @@ def generate_weekly_brief(
         return existing, 0, 0
     if not isinstance(summarizer, ClaudeSummarizer):
         return existing, 0, 0
+    cap = config.claude.max_run_usd
+    if cap > 0 and spent_usd >= cap:
+        log.warning("Skipping weekly brief: per-run USD cap ($%.2f) reached at $%.4f", cap, spent_usd)
+        return existing, 0, 0
 
-    lines = []
-    valid_ids = {i.id for i in top}
-    for item in top:
-        assert item.summary is not None
-        lines.append(
-            f"- {item.id} [{item.stage.label}, {short_date(item.effective_date())}]: "
-            f"{item.summary.plain_title} — {item.summary.what}"
-        )
-    user_text = "Her er de viktigste sakene fra regjeringen den siste tiden:\n" + "\n".join(lines)
+    user_text = "Her er de viktigste sakene fra regjeringen den siste tiden:\n" + "\n".join(_brief_prompt_lines(top))
     output_config: BetaOutputConfigParam = {
         "effort": config.claude.effort,
         "format": {"type": "json_schema", "schema": _BRIEF_SCHEMA},
@@ -377,25 +389,30 @@ def generate_weekly_brief(
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
         )
-        if response.stop_reason == "refusal":
-            return existing, response.usage.input_tokens, response.usage.output_tokens
-        raw = json.loads(next(block.text for block in response.content if block.type == "text"))
-    except Exception as error:
+    except anthropic.APIError as error:
         log.warning("Weekly brief generation skipped: %s", error)
         return existing, 0, 0
 
-    bullets = tuple(
-        (" ".join(str(b["text"]).split()), str(b["item_id"]) if str(b["item_id"]) in valid_ids else "")
-        for b in raw.get("bullets", [])[:4]
-        if str(b.get("text", "")).strip()
-    )
-    if not bullets:
-        return existing, response.usage.input_tokens, response.usage.output_tokens
-    brief = WeeklyBrief(
-        headline=" ".join(str(raw["headline"]).split()),
-        bullets=bullets,
-        fingerprint=fp,
-        generated_at=now,
-        model=response.model,
-    )
-    return brief, response.usage.input_tokens, response.usage.output_tokens
+    # The call was billed from here on, so every return reports its tokens.
+    in_tokens = response.usage.input_tokens
+    out_tokens = response.usage.output_tokens
+    if response.stop_reason == "refusal":
+        log.warning("Weekly brief generation skipped: model refused")
+        return existing, in_tokens, out_tokens
+    valid_ids = {i.id for i in top}
+    try:
+        raw = json.loads(next(block.text for block in response.content if block.type == "text"))
+        headline = " ".join(str(raw["headline"]).split())
+        # Keep only bullets that point at an item we sent, so every bullet links to a story page.
+        bullets = tuple(
+            (" ".join(str(b["text"]).split()), str(b["item_id"]))
+            for b in raw["bullets"]
+            if str(b["item_id"]) in valid_ids and str(b["text"]).strip()
+        )[:4]
+    except (StopIteration, ValueError, KeyError, TypeError, AttributeError) as error:
+        log.warning("Weekly brief generation skipped: unusable answer (%s)", error)
+        return existing, in_tokens, out_tokens
+    if not headline or not bullets:
+        return existing, in_tokens, out_tokens
+    brief = WeeklyBrief(headline=headline, bullets=bullets, fingerprint=fp, generated_at=now, model=response.model)
+    return brief, in_tokens, out_tokens

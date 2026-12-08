@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <section class="section-head">
   <p class="kicker kicker--horing">Offentlige høringer</p>
   <h1>Åpne høringer akkurat nå</h1>
@@ -40,8 +41,11 @@
         <span>{{ story.ministry }}</span>
         <span>·</span>
         <span>Publisert {{ story.published_short }}</span>
+        {{ provenance(story, sep=true) }}
         <span>·</span>
         <a href="{{ root }}{{ story.story_path }}" class="read-more">Les hele saken →</a>
+        <span>·</span>
+        <a href="{{ story.url }}" rel="noopener noreferrer">Original høringsside ↗</a>
       </p>
     </div>
   </article>

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <section class="section-head">
   <p class="kicker">{{ eyebrow }}</p>
   <h1>{{ heading }}</h1>
@@ -29,6 +30,7 @@
       <p class="digest-lead">{{ story.what }}</p>
       <p class="story-meta">
         <span>{{ story.ministry }}</span>
+        {{ provenance(story, sep=true) }}
         <span>·</span>
         <a href="{{ root }}{{ story.story_path }}" class="read-more">Les hele saken →</a>
       </p>

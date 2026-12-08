@@ -1,4 +1,6 @@
+import re
 from datetime import date, datetime
+from html.parser import HTMLParser
 from pathlib import Path
 
 from statsblikk.config import Override, load_config
@@ -111,8 +113,9 @@ def test_build_site_renders_rolling_front_page_story_pages_sections_and_override
     assert "Tre viktige grep denne uken" in index
     assert "Manuelt rettet tittel" in index
     assert "sak/prop-1/" in index
-    assert "prop:4" not in index
-    assert "statsrad" in index
+    assert "sak/prop-4/" not in index
+    assert "Klarspråk prop:4" not in index
+    assert "kunne vi ikke hente fra: statsrad" in index
     assert "Hva Statsblikk ikke dekker" in index
 
     # Dedicated story page has process tracker, official title, why it matters, manual badge, and error link.
@@ -128,6 +131,7 @@ def test_build_site_renders_rolling_front_page_story_pages_sections_and_override
     horinger_page = (tmp_path / "horinger" / "index.html").read_text(encoding="utf-8")
     assert "Klarspråk horing:3" in horinger_page
     assert "15.01.2027" in horinger_page
+    assert 'href="https://www.regjeringen.no/no/dokumenter/horing:3/"' in horinger_page
 
     assert (tmp_path / "apne-horinger" / "index.html").exists()
     assert (tmp_path / "lovforslag" / "index.html").exists()
@@ -139,3 +143,141 @@ def test_build_site_renders_rolling_front_page_story_pages_sections_and_override
     assert (tmp_path / "om" / "index.html").exists()
     assert (tmp_path / "assets" / "style.css").exists()
     assert (tmp_path / "assets" / "filter.js").exists()
+
+
+class _StoryLinkLabels(HTMLParser):
+    """Records story links whose innermost list item or card carries no provenance badge."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._cards: list[list] = []  # [first story link or None, has a badge]
+        self.labeled: list[str] = []
+        self.unlabeled: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attr = dict(attrs)
+        href = attr.get("href") or ""
+        if tag in ("li", "article"):
+            self._cards.append([None, False])
+        elif self._cards and tag == "a" and "sak/" in href and not href.startswith("http"):
+            self._cards[-1][0] = self._cards[-1][0] or href
+        elif self._cards and tag == "span" and "badge" in (attr.get("class") or "").split():
+            self._cards[-1][1] = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("li", "article") and self._cards:
+            href, has_badge = self._cards.pop()
+            if href:
+                (self.labeled if has_badge else self.unlabeled).append(href)
+
+
+def test_every_story_title_sits_next_to_its_provenance_label(tmp_path: Path):
+    # README: summaries are "merket som AI-oppsummert", and manual overrides show "Redigert manuelt".
+    cfg = load_config(REPO / "config" / "topics.toml")
+    items = {
+        ItemId(f"prop:{n}"): _stored(f"prop:{n}", stage=Stage.PROPOSISJON, published=date(2026, 12, n))
+        for n in range(1, 6)
+    }
+    items[ItemId("horing:6")] = _stored(
+        "horing:6", stage=Stage.HORING, published=date(2026, 12, 1), deadline=date(2027, 1, 15), status=Status.OPEN
+    )
+    items[ItemId("statsrad:7")] = _stored("statsrad:7", stage=Stage.STATSRAD, published=date(2026, 12, 4))
+    items[ItemId("statsrad:8")] = _stored(
+        "statsrad:8", stage=Stage.STATSRAD, published=date(2026, 12, 4), significance=Significance.MINOR
+    )
+    overrides = {ItemId("prop:2"): Override(plain_title="Manuelt rettet tittel")}
+    # No AI brief, so the front page falls back to listing top stories by their titles.
+    build_site(items, config=cfg, overrides=overrides, output_dir=tmp_path, today=date(2026, 12, 7))
+
+    # Front page: brief, lead, teasers, wire, statsråd band and drawer, deadline cards. Story page: related cards.
+    for page in ("", "sok", "lovforslag", "horinger", "statsrad", "tema/skatt-okonomi", "uke/2026-W49", "sak/prop-1"):
+        parser = _StoryLinkLabels()
+        parser.feed((tmp_path / page / "index.html").read_text(encoding="utf-8"))
+        assert parser.labeled, f"{page}: no story links found"
+        assert parser.unlabeled == [], page
+    index = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert '<span class="badge badge--manual">Redigert manuelt</span>' in index
+    assert "Utvalgte toppsaker" in index
+
+
+def _tracker(html: str) -> list[tuple[str, str]]:
+    """(state class, step name) for each step of a story page's process tracker."""
+    steps = re.findall(r'<li class="process-step([^"]*)"[^>]*>.*?<span class="step-name">([^<]*)</span>', html, re.S)
+    return [(state.strip(), name) for state, name in steps]
+
+
+def test_process_tracker_only_marks_steps_a_document_has_actually_been_through(tmp_path: Path):
+    cfg = load_config(REPO / "config" / "topics.toml")
+    items = {
+        ItemId("horing:1"): _stored(
+            "horing:1", stage=Stage.HORING, published=date(2026, 12, 1), deadline=date(2027, 1, 15), status=Status.OPEN
+        ),
+        ItemId("horing:2"): _stored(
+            "horing:2",
+            stage=Stage.HORING,
+            published=date(2026, 10, 1),
+            deadline=date(2026, 11, 1),
+            status=Status.CLOSED,
+        ),
+        # Still marked open at the source, but the deadline has passed.
+        ItemId("horing:3"): _stored(
+            "horing:3", stage=Stage.HORING, published=date(2026, 10, 1), deadline=date(2026, 12, 6), status=Status.OPEN
+        ),
+        ItemId("prop:4"): _stored("prop:4", stage=Stage.PROPOSISJON, published=date(2026, 12, 4)),
+        ItemId("statsrad:5"): _stored("statsrad:5", stage=Stage.STATSRAD, published=date(2026, 12, 4)),
+        ItemId("melding:6"): _stored("melding:6", stage=Stage.MELDING, published=date(2026, 12, 4)),
+    }
+    build_site(items, config=cfg, overrides={}, output_dir=tmp_path, today=date(2026, 12, 7))
+
+    def page(slug: str) -> str:
+        return (tmp_path / "sak" / slug / "index.html").read_text(encoding="utf-8")
+
+    open_horing = [("is-current", "Høring"), ("", "Departementet vurderer"), ("", "Vedtak")]
+    closed_horing = [("is-passed", "Høring"), ("is-current", "Departementet vurderer"), ("", "Vedtak")]
+    assert _tracker(page("horing-1")) == open_horing
+    assert _tracker(page("horing-2")) == closed_horing
+    assert _tracker(page("horing-3")) == closed_horing
+    assert "Høringsfristen er ute" in page("horing-3")
+    # A proposition or a cabinet decision never claims an earlier høring or Stortinget step.
+    assert _tracker(page("prop-4")) == [("is-current", "Lagt fram"), ("", "Stortinget behandler"), ("", "Vedtak")]
+    assert _tracker(page("melding-6")) == [("is-current", "Lagt fram"), ("", "Stortinget behandler")]
+    assert _tracker(page("statsrad-5")) == [("is-current", "Vedtatt i statsråd")]
+    assert '<li class="process-step is-current" aria-current="step">' in page("statsrad-5")
+
+
+def test_ai_brief_falls_back_to_headlines_when_a_bullet_points_at_a_hidden_unknown_or_old_item(tmp_path: Path):
+    cfg = load_config(REPO / "config" / "topics.toml")
+    recent = {
+        ItemId(f"prop:{n}"): _stored(f"prop:{n}", stage=Stage.PROPOSISJON, published=date(2026, 12, n))
+        for n in range(1, 8)
+    }
+    old = {ItemId("prop:old"): _stored("prop:old", stage=Stage.PROPOSISJON, published=date(2026, 10, 1))}
+
+    def front_page(name: str, bullets: tuple[tuple[str, str], ...], overrides: dict[ItemId, Override] | None = None):
+        brief = WeeklyBrief(
+            headline="KI-skrevet overskrift",
+            bullets=bullets,
+            fingerprint="fp",
+            generated_at=datetime(2026, 12, 7, 14, 0),
+            model="claude-sonnet-5-5",
+        )
+        out = tmp_path / name
+        build_site(
+            recent | old, config=cfg, overrides=overrides or {}, output_dir=out, today=date(2026, 12, 7), brief=brief
+        )
+        return (out / "index.html").read_text(encoding="utf-8")
+
+    two_bullets = (("Punkt om sak 1.", "prop:1"), ("Punkt om sak 2.", "prop:2"))
+    shown = front_page("shown", two_bullets)
+    assert "KI-skrevet overskrift" in shown
+    assert "Punkt om sak 2." in shown
+
+    for page in (
+        front_page("hidden", two_bullets, {ItemId("prop:2"): Override(hidden=True)}),
+        front_page("unknown", (("Punkt uten sak.", ""),)),
+        front_page("old", (("Punkt om en gammel sak.", "prop:old"),)),
+    ):
+        assert "KI-skrevet overskrift" not in page
+        assert "Punkt om" not in page
+        assert "Punkt uten sak." not in page
+        assert "Utvalgte toppsaker" in page

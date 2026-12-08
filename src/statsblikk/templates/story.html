@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <article class="article-shell">
   <nav class="breadcrumbs" aria-label="Brødsmulesti">
     <a href="{{ root }}">Forsiden</a>
@@ -36,13 +37,7 @@
       <span>{{ story.ministry }}</span>
       <span>·</span>
       <time datetime="{{ story.published.isoformat() }}">Publisert {{ story.published_label }}</time>
-      {% if story.manual %}
-        <span>·</span>
-        <span class="badge badge--manual">Redigert manuelt</span>
-      {% elif story.has_summary %}
-        <span>·</span>
-        <span class="badge badge--ai">AI-oppsummert</span>
-      {% endif %}
+      {{ provenance(story, sep=true) }}
     </div>
 
     {% if story.deadline_label %}
@@ -60,21 +55,14 @@
   <section class="process-box" aria-label="Hvor i prosessen er denne saken">
     <p class="process-label">Hvor i prosessen er denne saken?</p>
     <ol class="process-steps">
-      <li class="process-step {% if story.stage_step == 1 %}is-current{% elif story.stage_step > 1 %}is-passed{% endif %}">
-        <span class="step-num">1</span>
-        <span class="step-name">Høring</span>
-        <span class="step-desc">Forslag ute til innspill</span>
+      {% for step in story.process %}
+      <li class="process-step{% if step.state == 'done' %} is-passed{% elif step.state == 'current' %} is-current{% endif %}"{% if step.state == 'current' %} aria-current="step"{% endif %}>
+        {% if story.process | length > 1 %}<span class="step-num">{{ loop.index }}</span>{% endif %}
+        <span class="step-name">{{ step.name }}</span>
+        <span class="step-desc">{{ step.description }}</span>
+        {% if step.state == 'done' %}<span class="sr-only">(fullført)</span>{% endif %}
       </li>
-      <li class="process-step {% if story.stage_step == 2 %}is-current{% elif story.stage_step > 2 %}is-passed{% endif %}">
-        <span class="step-num">2</span>
-        <span class="step-name">Til Stortinget</span>
-        <span class="step-desc">Lovforslag eller melding</span>
-      </li>
-      <li class="process-step {% if story.stage_step == 3 %}is-current{% endif %}">
-        <span class="step-num">3</span>
-        <span class="step-name">Vedtatt i statsråd</span>
-        <span class="step-desc">Formell beslutning</span>
-      </li>
+      {% endfor %}
     </ol>
     <p class="process-explainer">{{ story.stage_explainer }}</p>
   </section>
@@ -147,7 +135,10 @@
       <h3 class="compact-title">
         <a href="{{ root }}{{ rel.story_path }}">{{ rel.plain_title }}</a>
       </h3>
-      <p class="story-meta">{{ rel.ministry }} · {{ rel.published_short }}</p>
+      <p class="story-meta">
+        <span>{{ rel.ministry }}</span> · <span>{{ rel.published_short }}</span>
+        {{ provenance(rel, sep=true) }}
+      </p>
     </article>
     {% endfor %}
   </div>

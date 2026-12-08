@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+{% from "_macros.html" import provenance %}
 <section class="section-head">
   <p class="kicker">Søk og arkiv</p>
   <h1>Alle saker fra regjeringen</h1>
@@ -64,6 +65,7 @@
         {% if story.significance.value == 'minor' %}
           <span>·</span><span>Mindre sak</span>
         {% endif %}
+        {{ provenance(story, sep=true) }}
       </p>
     </div>
   </article>

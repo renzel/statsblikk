@@ -6,6 +6,7 @@ import urllib.parse
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from datetime import date, timedelta
+from enum import StrEnum
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -35,11 +36,11 @@ _STAGE_EXPLAINER = {
     ),
     Stage.PROPOSISJON: (
         "Proposisjon betyr at regjeringen nå ber Stortinget om å vedta et konkret lov- eller budsjettforslag. "
-        "Det er Stortinget som avgjør om forslaget blir vedtatt."
+        "Det er Stortinget som avgjør om forslaget blir vedtatt. Statsblikk følger ikke behandlingen i Stortinget."
     ),
     Stage.MELDING: (
         "Stortingsmelding betyr at regjeringen legger fram en større drøfting eller strategi for Stortinget, "
-        "uten et direkte lovvedtak i denne omgang."
+        "uten et direkte lovvedtak i denne omgang. Statsblikk følger ikke behandlingen i Stortinget."
     ),
     Stage.STATSRAD: (
         "Vedtatt i statsråd betyr at Kongen i statsråd har fattet et formelt vedtak — for eksempel fastsatt en "
@@ -47,12 +48,57 @@ _STAGE_EXPLAINER = {
     ),
 }
 
-_STAGE_STEP = {
-    Stage.HORING: 1,
-    Stage.PROPOSISJON: 2,
-    Stage.MELDING: 2,
-    Stage.STATSRAD: 3,
+_CLOSED_HORING_EXPLAINER = (
+    "Høringsfristen er ute. Departementet går nå gjennom innspillene før regjeringen bestemmer seg. "
+    "Statsblikk følger ikke saken videre, så sjekk originalsiden for siste status."
+)
+
+# The usual path for each kind of document. Every path starts at the step the document itself is, so the tracker
+# never claims that an earlier step happened: an appointment never went on høring, and a budget bill rarely does.
+_PROCESS_PATHS: dict[Stage, tuple[tuple[str, str], ...]] = {
+    Stage.HORING: (
+        ("Høring", "Alle kan gi innspill til forslaget"),
+        ("Departementet vurderer", "Innspillene gås gjennom, og forslaget kan endres"),
+        ("Vedtak", "Regjeringen fastsetter reglene, eller sender et lovforslag til Stortinget"),
+    ),
+    Stage.PROPOSISJON: (
+        ("Lagt fram", "Regjeringen sender forslaget til Stortinget"),
+        ("Stortinget behandler", "En komité går gjennom forslaget før Stortinget stemmer"),
+        ("Vedtak", "Stortinget avgjør. Nye lover må så godkjennes av Kongen i statsråd"),
+    ),
+    Stage.MELDING: (
+        ("Lagt fram", "Regjeringen sender meldingen til Stortinget"),
+        ("Stortinget behandler", "Meldingen debatteres, men fører ikke direkte til et lovvedtak"),
+    ),
+    Stage.STATSRAD: (("Vedtatt i statsråd", "Kongen i statsråd har fattet et formelt vedtak"),),
 }
+
+assert _STAGE_SHORT.keys() == _STAGE_EXPLAINER.keys() == _PROCESS_PATHS.keys() == set(Stage), "every stage needs copy"
+
+
+class StepState(StrEnum):
+    DONE = "done"
+    CURRENT = "current"
+    NEXT = "next"
+
+
+@dataclass(frozen=True, slots=True)
+class ProcessStep:
+    name: str
+    description: str
+    state: StepState
+
+
+def _process_steps(stage: Stage, *, current: int) -> tuple[ProcessStep, ...]:
+    """The stage's usual path, with steps before `current` done and steps after it still to come."""
+    return tuple(
+        ProcessStep(
+            name=name,
+            description=description,
+            state=StepState.DONE if index < current else StepState.CURRENT if index == current else StepState.NEXT,
+        )
+        for index, (name, description) in enumerate(_PROCESS_PATHS[stage])
+    )
 
 
 def item_slug(item_id: str) -> str:
@@ -68,7 +114,7 @@ class StoryView:
     stage_label: str
     stage_short: str
     stage_css: str
-    stage_step: int
+    process: tuple[ProcessStep, ...]
     stage_explainer: str
     plain_title: str
     official_title: str
@@ -106,6 +152,9 @@ class BriefBullet:
     story_path: str | None
     stage_short: str
     stage_css: str
+    # Provenance of the linked story. The fallback brief shows that story's title, so it needs the story's label.
+    manual: bool
+    has_summary: bool
 
 
 @dataclass(frozen=True, slots=True)
@@ -154,7 +203,6 @@ def build_site(
 
     stories = [_story_view(item, config=config, today=today, repo_url=repo_url) for item in effective]
     stories.sort(key=lambda s: (s.published, s.id), reverse=True)
-    by_id = {s.id: s for s in stories}
 
     open_horinger = sorted(
         (s for s in stories if s.is_open),
@@ -186,7 +234,7 @@ def build_site(
     more_stories = tuple(s for s in non_minor if s.id not in featured_ids)[:12]
     latest_statsrad = statsrad_days[0] if statsrad_days else None
 
-    brief_view = _build_brief_view(brief, ranked_front, by_id)
+    brief_view = _build_brief_view(brief, ranked_front)
 
     # Week archive pages.
     weeks_map: dict[str, list[StoryView]] = {}
@@ -392,42 +440,36 @@ def build_site(
     }
 
 
-def _build_brief_view(
-    brief: WeeklyBrief | None,
-    ranked_front: Sequence[StoryView],
-    by_id: Mapping[str, StoryView],
-) -> BriefView | None:
-    if brief is not None and brief.bullets:
-        bullets = []
-        for text, ref_id in brief.bullets:
-            linked = by_id.get(ref_id)
-            bullets.append(
-                BriefBullet(
-                    text=text,
-                    story_path=linked.story_path if linked else None,
-                    stage_short=linked.stage_short if linked else "",
-                    stage_css=linked.stage_css if linked else "",
-                )
-            )
-        return BriefView(headline=brief.headline, bullets=tuple(bullets), ai_generated=True)
+def _build_brief_view(brief: WeeklyBrief | None, ranked_front: Sequence[StoryView]) -> BriefView | None:
+    # Show the AI brief only while every bullet points at a story still on the front page. A bullet about a hidden,
+    # removed or aged-out item means the brief, headline included, is outdated: use the headline fallback instead.
+    front_by_id = {s.id: s for s in ranked_front}
+    if brief is not None and brief.bullets and all(ref_id in front_by_id for _, ref_id in brief.bullets):
+        return BriefView(
+            headline=brief.headline,
+            bullets=tuple(_brief_bullet(text, front_by_id[ref_id]) for text, ref_id in brief.bullets),
+            ai_generated=True,
+        )
 
     # Deterministic editorial fallback from top recent major/normal items until an AI brief is generated.
     picks = ranked_front[:3]
     if not picks:
         return None
-    fallback_bullets = tuple(
-        BriefBullet(
-            text=s.plain_title,
-            story_path=s.story_path,
-            stage_short=s.stage_short,
-            stage_css=s.stage_css,
-        )
-        for s in picks
-    )
     return BriefView(
         headline="De viktigste sakene fra regjeringen den siste tiden",
-        bullets=fallback_bullets,
+        bullets=tuple(_brief_bullet(s.plain_title, s) for s in picks),
         ai_generated=False,
+    )
+
+
+def _brief_bullet(text: str, story: StoryView) -> BriefBullet:
+    return BriefBullet(
+        text=text,
+        story_path=story.story_path,
+        stage_short=story.stage_short,
+        stage_css=story.stage_css,
+        manual=story.manual,
+        has_summary=story.has_summary,
     )
 
 
@@ -517,6 +559,8 @@ def _story_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: s
         )
         if part
     ).casefold()
+    is_open = item.is_open_horing(today)
+    closed_horing = item.stage is Stage.HORING and not is_open
 
     return StoryView(
         id=item.id,
@@ -526,8 +570,8 @@ def _story_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: s
         stage_label=item.stage.label,
         stage_short=_STAGE_SHORT[item.stage],
         stage_css=item.stage.value,
-        stage_step=_STAGE_STEP[item.stage],
-        stage_explainer=_STAGE_EXPLAINER[item.stage],
+        process=_process_steps(item.stage, current=1 if closed_horing else 0),
+        stage_explainer=_CLOSED_HORING_EXPLAINER if closed_horing else _STAGE_EXPLAINER[item.stage],
         plain_title=plain_title,
         official_title=item.title,
         ministry=item.ministry,
@@ -551,7 +595,7 @@ def _story_view(item: StoredItem, *, config: AppConfig, today: date, repo_url: s
         deadline=item.deadline,
         deadline_label=deadline_label,
         days_left=days,
-        is_open=item.is_open_horing(today),
+        is_open=is_open,
         url=item.url,
         related=item.related,
         report_url=report_url,
