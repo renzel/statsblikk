@@ -1,0 +1,32 @@
+[
+  {
+    "id": "horing:3155294",
+    "stage": "horing",
+    "title": "Offentlig høring av NOU 2026:4 Kjernekraft i Norge?",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/offentlig-horing-av-nou-20264-kjernekraft-i-norge/id3155294/",
+    "published": "2026-04-08",
+    "deadline": "2026-10-08",
+    "status": "closed",
+    "section": "",
+    "source_hash": "d81dc78c91f66946a208d8412272e65cee3281ca976e66ba155b23045f9796ab",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om kjernekraft som mulig kraftkilde i Norge",
+      "what": "Energidepartementet sender en utredning fra Kjernekraftutvalget på høring. Utredningen vurderer kjernekraft som mulig kraftkilde i det norske kraftsystemet, og tar blant annet for seg regulering, energisystemet, etikk og samfunnsaksept. Alle kan sende inn uttalelse innen 8. oktober 2026.",
+      "who": "Kommuner, kraftbransjen, industri, organisasjoner og alle som vil gi innspill om kjernekraft",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Bred utredning om en ny kraftkilde som kan påvirke energiforsyning, strømsystem og viktige nasjonale veivalg.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]

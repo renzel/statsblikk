@@ -1,5 +1,69 @@
 [
   {
+    "ran_at": "2026-12-08T21:37:11",
+    "sources": {
+      "horinger": {
+        "ok": true,
+        "items": 120,
+        "error": ""
+      },
+      "meldinger": {
+        "ok": true,
+        "items": 3,
+        "error": ""
+      },
+      "proposisjoner": {
+        "ok": true,
+        "items": 51,
+        "error": ""
+      },
+      "statsrad": {
+        "ok": true,
+        "items": 81,
+        "error": ""
+      }
+    },
+    "summarized": 75,
+    "cached": 180,
+    "failed": 0,
+    "budget_stopped": false,
+    "input_tokens": 193290,
+    "output_tokens": 21989,
+    "estimated_usd": 0.60647
+  },
+  {
+    "ran_at": "2026-12-08T21:10:03",
+    "sources": {
+      "horinger": {
+        "ok": true,
+        "items": 120,
+        "error": ""
+      },
+      "meldinger": {
+        "ok": true,
+        "items": 3,
+        "error": ""
+      },
+      "proposisjoner": {
+        "ok": true,
+        "items": 51,
+        "error": ""
+      },
+      "statsrad": {
+        "ok": true,
+        "items": 81,
+        "error": ""
+      }
+    },
+    "summarized": 80,
+    "cached": 100,
+    "failed": 74,
+    "budget_stopped": true,
+    "input_tokens": 369402,
+    "output_tokens": 27156,
+    "estimated_usd": 1.010364
+  },
+  {
     "ran_at": "2026-12-07T17:58:37",
     "sources": {
       "horinger": {

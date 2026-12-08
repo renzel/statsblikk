@@ -1,0 +1,181 @@
+[
+  {
+    "id": "horing:3169361",
+    "stage": "horing",
+    "title": "Høring - forslag til ny ruteplan for kystruten Bergen-Kirkenes",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-ruteplan-for-kystruten-bergen-kirkenes/id3169361/",
+    "published": "2026-07-28",
+    "deadline": "2026-10-28",
+    "status": "closed",
+    "section": "",
+    "source_hash": "eb15a0fa7f47410a86c96f8ee01723ce3849e14844d1d22d888c63ca39e8ca15",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag til justert ruteplan for kystruten mellom Bergen og Kirkenes",
+      "what": "Samferdselsdepartementet sender på høring et forslag om å endre rutetidene for kystruten, blant annet med minst 20 minutters liggetid i havner med godshåndtering nord for Bodø og litt lavere fart. Departementet ber også om innspill til tidligere avgang fra kai og til egne sommer- og vinterruter.",
+      "who": "Passasjerer og lokalbefolkning langs kysten, næringsliv som sender gods, havner og rederiene Hurtigruten og Havila",
+      "topics": [
+        "bolig-samferdsel",
+        "klima-energi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder endringer i en statlig kjøpt transporttjeneste langs kysten, med konsekvenser for lokalsamfunn og næringsliv i bestemte regioner.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3168935",
+    "stage": "horing",
+    "title": "Høring - forslag om endringer i forskrift om kontroll av reisende til og fra Svalbard og forslag om innføring av en bestemmelse om visitasjon av fartøy",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-forskrift-om-kontroll-av-reisende-til-og-fra-svalbard-og-forslag-om-innforing-av-en-bestemmelse-om-visitasjon-av-fartoy/id3168935/",
+    "published": "2026-07-08",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "159b098b16366f9371b7916f521af26af7327b1b45118f41fc7ce563813a3306",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i reglene for kontroll av reisende til og fra Svalbard",
+      "what": "Justis- og beredskapsdepartementet sender på høring forslag om mindre endringer i forskriften om kontroll av reisende til og fra Svalbard. Departementet foreslår også en ny regel som lar myndighetene visitere fartøy i Svalbards territorialfarvann. Høringsfristen er 15. oktober 2026.",
+      "who": "Reisende til og fra Svalbard, fartøy i Svalbards farvann og Sysselmesteren",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder regelendringer for et avgrenset område, Svalbard, og omfatter en ny hjemmel for visitasjon av fartøy. Mange av endringene er mindre justeringer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3168908",
+    "stage": "horing",
+    "title": "Høring - ny kostnadsmodell for tilrettelegging for lovbestemt tilgang til informasjon",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-ny-kostnadsmodell-for-tilrettelegging-for-lovbestemt-tilgang-til-informasjon/id3168908/",
+    "published": "2026-07-08",
+    "deadline": "2026-10-07",
+    "status": "closed",
+    "section": "",
+    "source_hash": "1c900f710900f128e5b40756d64e4d849aaa9a5d11780d9289869e81465eaf01",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny modell for hvem som skal betale for lovpålagt tilgang til informasjon hos tilbydere",
+      "what": "Departementet foreslår at tilbydere av ekomtjenester selv dekker investerings- og driftskostnader for å legge til rette for lovbestemt tilgang til informasjon, mens staten dekker kostnadene ved å utlevere informasjonen. Departementet ber også om synspunkter på en alternativ modell med forhåndsbestemte satser for merkostnadene.",
+      "who": "Tilbydere av ekomtjenester, politiet og andre myndigheter med lovbestemt tilgang til informasjon, og staten",
+      "topics": [
+        "kultur-digitalt",
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer kostnadsfordelingen for en bestemt sektor og gjelder tilbydere og myndigheter, ikke direkte folk flest.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3168423",
+    "stage": "horing",
+    "title": "Høring av forslag til endringer i forskrift om kost-nytteanalyse av mulighetene for å utnytte overskuddsvarme",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endringer-i-forskrift-om-kost-nytteanalyse-av-mulighetene-for-a-utnytte-overskuddsvarme/id3168423/",
+    "published": "2026-07-03",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "f491820fe124b5e5bf631e391505bf678725a0eae00d05bf0d2fa0c15ab558e3",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye regler om å utnytte overskuddsvarme fra bygg og anlegg på høring",
+      "what": "Energidepartementet sender på høring forslag til endringer i forskriften om overskuddsvarme, slik at den følger opp endringene i energiloven. Forslaget senker terskelverdiene for analyseplikten, utvider plikten til alle typer anlegg ved omfattende oppgradering og følger opp en ny plikt til å utnytte overskuddsvarmen når det er bedriftsøkonomisk lønnsomt. Det foreslås også regler om tvangsmulkt og overtredelsesgebyr.",
+      "who": "Eiere og utbyggere av anlegg som produserer overskuddsvarme, industri og næringsliv, og NVE",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer som gjelder bestemte næringer og anlegg, med nye plikter og sanksjoner, men uten direkte stor effekt på folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3168325",
+    "stage": "horing",
+    "title": "Høring - NOU 2026: 8 Samarbeid og informasjonsdeling for å forebygge kriminalitet",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-2026-8-samarbeid-og-informasjonsdeling-for-a-forebygge-kriminalitet/id3168325/",
+    "published": "2026-07-02",
+    "deadline": "2026-11-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "1db6ad42582edf6df2038c6e432cb3c07c9ab28b3b4271fc1e0c44517f466382",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om bedre samarbeid og deling av opplysninger for å forebygge kriminalitet",
+      "what": "Justis- og beredskapsdepartementet sender på høring en utredning om hvordan etater kan samarbeide og dele opplysninger for å forebygge kriminalitet blant barn og unge, vold og overgrep i nære relasjoner og voldelig ekstremisme. Utredningen foreslår en ny lov om deling av opplysninger og felles faglige anbefalinger, med ansvar lagt til ett statlig organ.",
+      "who": "Barn og unge, utsatte for vold i nære relasjoner, politi, kommuner, skoler, helsetjenester og andre offentlige etater",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningen foreslår en ny lov om deling av personopplysninger og taushetsbelagte opplysninger, noe som kan berøre mange borgere og flere offentlige tjenester.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167177",
+    "stage": "horing",
+    "title": "Høring - Forslag til forskrifter om boligkjøpsmodeller",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-forskrifter-om-boligkjopsmodeller/id3167177/",
+    "published": "2026-07-01",
+    "deadline": "2026-10-16",
+    "status": "closed",
+    "section": "",
+    "source_hash": "27ccc087b6cd9d6c6b101bd478783ede3158a94e3596f1d16d5db30845f346a1",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye regler for leie til eie og deleie i nye boligprosjekter",
+      "what": "Departementet sender på høring forslag til forskrifter som lar firmaer eie flere boliger i nye borettslag og eierseksjonssameier når de tilbyr leie til eie eller deleie. Forslaget har også vilkår for avtalene, blant annet om leie, kjøpesum, tinglysning og mangler.",
+      "who": "Boligkjøpere uten mye egenkapital, boligutviklere, borettslag og sameier, kommuner",
+      "topics": [
+        "bolig-samferdsel",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan påvirke hvordan mange kan kjøpe bolig i nyboligmarkedet og gir nye forbrukerregler. Det er en høring om forskrifter som følger opp en ny lov.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]

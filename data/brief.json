@@ -1,0 +1,24 @@
+{
+  "headline": "Regjeringen sender utlendings- og trafikkforslag på høring og vedtar nye forskrifter",
+  "bullets": [
+    {
+      "text": "Forslag på høring: EUs returforordning skal delvis inn i utlendingsloven, blant annet med adgang til aldersundersøkelse.",
+      "item_id": "horing:3196194"
+    },
+    {
+      "text": "Forslag på høring: høyere bøtesatser i trafikken i takt med prisveksten, men halverte satser for mindreårige.",
+      "item_id": "horing:3195829"
+    },
+    {
+      "text": "Vedtatt i statsråd: forskrift om kommunal cruiseavgift er fastsatt og gir regler for avgiften kommuner kan innføre.",
+      "item_id": "statsrad:3195786:forskrifter-naerings-og-fiskeridepartementet"
+    },
+    {
+      "text": "Vedtatt i statsråd: strømmetjenester får plikt til å investere i norsk innhold fra nyttår.",
+      "item_id": "statsrad:3195074:forskrifter-kultur-og-likestillingsdepartementet"
+    }
+  ],
+  "fingerprint": "b99a3e801c7061d2",
+  "generated_at": "2026-12-08T21:37:11",
+  "model": "claude-sonnet-5-5"
+}

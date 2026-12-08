@@ -1,5 +1,34 @@
 [
   {
+    "id": "horing:3173432",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i kringkastingsforskriften",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-kringkastingsforskriften/id3173432/",
+    "published": "2026-09-30",
+    "deadline": "2026-11-12",
+    "status": "closed",
+    "section": "",
+    "source_hash": "0d10e6af0235b46838327aa3deae6628ebc3e5ad9d1ccc89fcfdba97f05555f5",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forlengelse av lokalradiokonsesjoner på FM til og med 2031",
+      "what": "Departementet sender på høring forslag om å endre kringkastingsforskriften slik at lokalradiokonsesjoner på FM kan forlenges fra 2027 til 2031. Forslaget presiserer også at Medietilsynet kan sette vilkår, og at tilsynet kan gi senderanleggskonsesjon til en ny aktør som får frekvenstillatelse.",
+      "who": "Lokalradioer, lyttere til lokalradio på FM, Medietilsynet og Nkom",
+      "topics": [
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring rettet mot lokalradiobransjen som skal sikre at sendingene fortsetter uten avbrudd, men uten stor virkning for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
     "id": "horing:3173070",
     "stage": "horing",
     "title": "Høring av forslag om å presisere i opplæringsloven at skolene kan tilby elever å være med på gudstjenester og andre seremonier knyttet til religion og livssyn",
@@ -12,7 +41,7 @@
     "source_hash": "2c719dc18ea64b2221f7a3a81ef184d6c00986f1be2dd423919cf2873445421d",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om å presisere at skoler kan tilby elever å delta på gudstjenester og religiøse seremonier",
       "what": "Kunnskapsdepartementet foreslår å endre opplæringsloven slik at det står tydelig at skolene kan tilby elever å være med på gudstjenester og andre seremonier knyttet til religion og livssyn. Forslaget er sendt på høring, med frist 6. januar 2027.",
@@ -41,7 +70,7 @@
     "source_hash": "a989776ba016721d60bf811aadc626a9ba6fb94f859cb34b024508d616b51b05",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om nettpoker hos Norsk Tipping og nye krav til pengespillaktører",
       "what": "Departementet sender på høring forslag om at Norsk Tipping kan tilby nettpoker. Det foreslås også at de største aktørene i pengespillmarkedet må rapportere avvik, og at reglene for utbetaling av Belago-midler fra bingo justeres noe.",
@@ -52,6 +81,95 @@
       ],
       "significance": "normal",
       "significance_reason": "Høring om reelle regelendringer i pengespillforskriften rettet mot spillbransjen, med noe betydning for spillere, men ikke bred hverdagseffekt for de fleste.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173791",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i utlendingsforskriften (utvikling og testing av IT-systemer i utlendingsforvaltningen mv.)",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsforskriften-utvikling-og-testing-av-it-systemer-i-utlendingsforvaltningen-mv/id3173791/",
+    "published": "2026-09-28",
+    "deadline": "2026-11-20",
+    "status": "closed",
+    "section": "",
+    "source_hash": "92f4a25c0c886997506a9aefbf273e239d16fb72b6b6c89205d9bda173c292e7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om bruk av personopplysninger til å utvikle og teste IT-systemer i utlendingsforvaltningen",
+      "what": "Justis- og beredskapsdepartementet sender på høring forslag om å tydeliggjøre at utlendingsmyndighetene kan bruke innhentede personopplysninger til å utvikle og teste IT-systemer, også systemer med kunstig intelligens. Det foreslås også mindre følgeendringer i utlendingsforskriften på grunn av Eurodac-forordningen fra 2024.",
+      "who": "Utlendingsmyndighetene, søkere i utlendingsforvaltningen og andre som er registrert med personopplysninger i systemene",
+      "topics": [
+        "justis-beredskap",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder regler for én sektor, utlendingsforvaltningen, men berører behandling av personopplysninger og kunstig intelligens.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173664",
+    "stage": "horing",
+    "title": "Høring - Endring i forskrift om administrative tollnedsettelser for landbruksvarer",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endring-i-forskrift-om-administrative-tollnedsettelser-for-landbruksvarer/id3173664/",
+    "published": "2026-09-28",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "5f9e3f32e641fe9a2d2b16a53deaccccff64b236dd726ff992876312234b0007",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Foreslår lavere toll på melasserte roesnitter til kraftfôr",
+      "what": "Landbruks- og matdepartementet sender på høring et forslag om å utvide kvoten for råvarer til kraftfôr, slik at den også omfatter melasserte roesnitter. Hensikten er å sikre kraftfôrindustrien tilgang til nødvendige råvarer, og departementet ønsker at endringen trer i kraft så tidlig som mulig.",
+      "who": "Kraftfôrindustrien, importører av fôrråvarer og landbruksnæringen",
+      "topics": [
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en konkret regelendring i tollordningen for én sektor, kraftfôrindustrien, og har liten direkte effekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173635",
+    "stage": "horing",
+    "title": "Høring - Forslag til endring i trygderettsloven mv. (annengangsbehandling av vedtak om sakskostnader etter fvl. § 36)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-trygderettsloven-mv.-annengangsbehandling-av-vedtak-om-sakskostnader-etter-fvl.-36/id3173635/",
+    "published": "2026-09-25",
+    "deadline": "2026-11-09",
+    "status": "closed",
+    "section": "",
+    "source_hash": "a035d80ed76ad1036b1def7d0d8362dc82609b786a367aa7b75a17922a37e26f",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om klage på avslag om sakskostnader i trygdesaker til Trygderetten",
+      "what": "Departementet sender på høring forslag om at avslag på krav om dekning av sakskostnader etter forvaltningsloven § 36 fra Arbeids- og velferdsdirektoratet kan ankes til Trygderetten. Det foreslås også at slike saker ikke gir rett til fri sakførsel etter rettshjelpsloven.",
+      "who": "Personer som krever dekket sakskostnader i trygdesaker, Arbeids- og velferdsdirektoratet, Trygderetten og departementene",
+      "topics": [
+        "arbeid-trygd",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en reell endring i klageadgang og saksbehandling for en avgrenset type saker, etter at Nav klageinstans ble flyttet til direktoratet.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -71,7 +189,7 @@
     "source_hash": "e5b1ff9ffc63ea447a4fbb1efee7d16eed7a58f9848abec511ade3a0f73fff70",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Faste beredskapsregler ved høye ankomster av asylsøkere",
       "what": "Departementet sender på høring forslag om permanente beredskapshjemler i flere lover, blant annet integreringsloven, opplæringsloven og barnehageloven. Forslagene bygger i hovedsak på de midlertidige reglene som ble innført etter ankomstene av fordrevne fra Ukraina, og skal gjelde ved en eventuell fremtidig situasjon med mange asylsøkere.",
@@ -101,7 +219,7 @@
     "source_hash": "f70a592665d2d79985e00a4d611dda6037765955e353c1be784539c8b09eec63",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om ny strategi for besøkssentre for natur fram mot 2037",
       "what": "Klima- og miljødepartementet sender på høring en strategi for besøkssentre for natur for 2027–2037. Strategien legger ikke opp til store endringer i antall autoriserte sentre, men setter kriterier for plassering og kvalitet og åpner for at flere kan søke når dagens autorisasjonsperioder går ut.",
@@ -131,7 +249,7 @@
     "source_hash": "8623fa1bf285fa13d22fed9bf9d59129d92d83b3f0ce1a940b528f0fab2f9989",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om sykepleieres og farmasøyters rett til å rekvirere vaksiner",
       "what": "Departementet sender på høring forslag om å endre reglene for når sykepleiere og farmasøyter kan rekvirere vaksiner. Endringene foreslås i to forskrifter om rekvirering og utlevering av legemidler og om legemiddelhåndtering.",
@@ -160,7 +278,7 @@
     "source_hash": "a744db7ec4414df0ba3691f9ef7f03cfd110f31ce37151ea559972fb8a1180ea",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om evaluering av loven om Etterretningstjenesten",
       "what": "Forsvarsdepartementet sender på høring en rapport fra et utvalg som har evaluert loven om Etterretningstjenesten fra 2020. Alle kan sende inn uttalelse innen 21. desember 2026.",
@@ -171,6 +289,36 @@
       ],
       "significance": "normal",
       "significance_reason": "Høring om evaluering av en lov som styrer en sentral del av sikkerhetsapparatet, men teksten inneholder ennå ikke konkrete forslag til regelendringer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3173204",
+    "stage": "horing",
+    "title": "Høring - gulv for risikovekting av boliglån og næringseiendomslån",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-gulv-for-risikovekting-av-boliglan-og-naringseiendomslan/id3173204/",
+    "published": "2026-09-21",
+    "deadline": "2026-11-13",
+    "status": "closed",
+    "section": "",
+    "source_hash": "23224b17c281ba02f92f40c3f4a5825ec799fd498b6708ddb3cae82e3473ee38",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om å videreføre minstekrav til risikovekting av boliglån og næringslån",
+      "what": "Finansdepartementet sender på høring Finanstilsynets forslag om å videreføre dagens gulv for hvor mye kapital store banker må sette av for boliglån (25 prosent) og næringseiendomslån (35 prosent) fra utgangen av 2026. Gulvene er i dag fastsatt for to år av gangen.",
+      "who": "Store banker som bruker egne risikomodeller (IRB-banker), og låntakere og næringseiendomsbransjen indirekte",
+      "topics": [
+        "skatt-okonomi",
+        "bolig-samferdsel"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en videreføring av eksisterende kapitalkrav for bestemte banker, uten endring i nivået, og rammer sektoren mer enn folk flest direkte.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -190,7 +338,7 @@
     "source_hash": "494d5ec280db455370bc788be4eb3bc61608dd9d4fedc55b0bc4e2c7d93cd8d4",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Nye felles rammeplaner for lærerutdanningene sendes på høring",
       "what": "Kunnskapsdepartementet foreslår to nye forskrifter om rammeplaner, én for lærerutdanningene og én for de samiske lærerutdanningene. De skal erstatte dagens elleve rammeplaner. Høringsfristen er 11. januar 2027, og departementet sikter mot å fastsette forskriftene våren 2027.",
@@ -219,7 +367,7 @@
     "source_hash": "015cf66d63a76b693bc28771e96b83d329c208894b32b933f529a497d2d542e9",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om utredning om hvordan fellesskolen skal rustes for framtiden",
       "what": "Kunnskapsdepartementet sender en offentlig utredning om fellesskolen på høring. Utvalget foreslår tiltak for at alle elever skal få likeverdige muligheter, uavhengig av kjønn og bakgrunn. Høringsfristen er 21. desember 2026.",
@@ -248,7 +396,7 @@
     "source_hash": "c03d49dec31c15ca9c995a5e67f5863a68ad321079d82f0816bf393088ba9659",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om å hindre at begge foreldre får full utvidet barnetrygd for felles barn",
       "what": "Barne- og familiedepartementet sender på høring et forslag om at foreldre som deler en søskenflokk mellom seg, og som begge har minst ett felles barn boende fast hos seg, skal dele én utvidet barnetrygd. I dag kan begge i noen tilfeller få full utvidet barnetrygd hver. Høringsfristen er 11. desember 2026.",
@@ -278,7 +426,7 @@
     "source_hash": "a3daa7e3e4de3ca3553d105715a9200c1d343d926a3aad5fc6a590a7a3990ae2",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Små dagligvarekjeder skal få kjøpe fra de store kjedenes grossister",
       "what": "Departementet sender på høring et forslag om at detaljister med under fem prosent markedsandel skal ha rett til å kjøpe fra fullsortimentsgrossistene på rimelige og ikke-diskriminerende vilkår. Forslaget forbyr også at grossistene favoriserer egne merkevarer på en måte som skader konkurransen.",
@@ -289,6 +437,66 @@
       ],
       "significance": "major",
       "significance_reason": "Forskriftsforslaget griper inn i konkurransen i dagligvaremarkedet og kan påvirke et marked som berører alle forbrukere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171388",
+    "stage": "horing",
+    "title": "Høring om forslag til endringer i finanstilsynsforskriften - fordeling av utgifter på folkefinansieringsforetak",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-til-endringer-i-finanstilsynsforskriften-fordeling-av-utgifter-pa-folkefinansieringsforetak/id3171388/",
+    "published": "2026-09-18",
+    "deadline": "2026-10-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "52bb4afad91bc0220cbceffee6370245cbbd907ec74f36b0aa7e08cf89dffcdf",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om hvordan tilsynskostnader fordeles på folkefinansieringsforetak",
+      "what": "Finansdepartementet sender på høring et forslag fra Finanstilsynet om en ny regel i finanstilsynsforskriften. Utgiftene til tilsyn med folkefinansieringsforetak skal fordeles etter størrelsen på inntekten fra den konsesjonspliktige virksomheten, slik det allerede gjøres for blant andre verdipapirforetak.",
+      "who": "Folkefinansieringsforetak (for eksempel plattformer for folkefinansiering) og Finanstilsynet",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teknisk endring i forskrift om hvordan tilsynsutgifter fordeles mellom foretak i en avgrenset bransje, uten direkte effekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3172986",
+    "stage": "horing",
+    "title": "Høring - Forslag til særordning om overgang til annen oppholdstillatelse på grunnlag av arbeid for fordrevne med kollektiv beskyttelse",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-en-sarordning-om-overgang-til-annen-oppholdsstatus-pa-grunnlag-av-arbeid-for-fordrevne-fra-ukraina-med-midlertidig-kollektiv-beskyttelse/id3172986/",
+    "published": "2026-09-17",
+    "deadline": "2026-11-05",
+    "status": "closed",
+    "section": "",
+    "source_hash": "90e58b6a1ba4d5b300f683ac7b3620526118e3145c818e61cc871a7da79aef89",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om permanent opphold for arbeidende fordrevne med kollektiv beskyttelse",
+      "what": "Departementet sender på høring et forslag om at fordrevne med midlertidig kollektiv beskyttelse som er i arbeid og har hatt tilstrekkelig inntekt de siste tolv månedene, kan søke om oppholdstillatelse som gir grunnlag for permanent opphold. Søknaden skal sendes elektronisk med eID, koster 6 300 kroner for voksne og halv pris for barn, og UDI kan få bruke helautomatisk saksbehandling.",
+      "who": "Fordrevne med midlertidig kollektiv beskyttelse som jobber, deres nære familie (ektefelle, samboer og barn under 20 år) og UDI",
+      "topics": [
+        "arbeid-trygd",
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gir en ny vei til permanent opphold for mange fordrevne og innfører nye vilkår, gebyr og automatisert saksbehandling.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -308,7 +516,7 @@
     "source_hash": "0705948f6ccd3b030c4d9bf75c6e13c4c97cb38d64bd67472b1ff0232ee41f5e",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om ny konkurranse om regionale flyruter i Nord-Norge fra 2028",
       "what": "Samferdselsdepartementet sender på høring planene for en ny konkurranse om statlig kjøp av regionale flyruter i Nord-Norge, med kontraktsoppstart 1. november 2028. Innspillene skal brukes i vurderingen av nye krav til rutetilbudet, og høringsfristen er 15. desember 2026.",
@@ -338,7 +546,7 @@
     "source_hash": "2a61d73cd1cbe8bd6852b1dfe5d3e2026bf9bfc2fdaf24514988556dc523c45f",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om endringer i e-helseløsninger, helseopplysninger og smittevern",
       "what": "Helse- og omsorgsdepartementet sender på høring forslag om endringer i regler for nasjonale e-helseløsninger, kjernejournal, behandling av helseopplysninger og smittevern. Blant forslagene er at helsekort for gravide kan tas inn i kjernejournalen, at to smittsomme sykdommer (CPO og C. auris) blir allmennfarlige, og at covid-19-vaksinering for voksne følger anbefalingene fra Folkehelseinstituttet.",
@@ -368,7 +576,7 @@
     "source_hash": "d41ef44e24deb2dc67091504bb7162628592340f8706a96ecefc5a02c8557109",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om varig register for kartlegging av selvmord",
       "what": "Departementet sender på høring forslag om å endre helseregisterloven § 11 og Dødsårsaksregisterforskriften. Kartleggingen av selvmord i helsetjenesten skal da bli et varig kvalitetsregister under Dødsårsaksregisteret, og kan på sikt utvides til å gjelde flere deler av helsetjenesten.",
@@ -379,6 +587,96 @@
       ],
       "significance": "normal",
       "significance_reason": "Reell regelendring som gjør en eksisterende ordning permanent og kan utvides, men er rettet mot en avgrenset sektor og er foreløpig bare på høring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171987",
+    "stage": "horing",
+    "title": "Høring av endringer i forskrift for omsetningskonsesjonærer om tilbakebetaling av anleggsbidrag ved prioriteringsvedtak av hensyn til nasjonale sikkerhetsinteresser",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-endringer-i-forskrift-for-omsetningskonsesjonarer-om-tilbakebetaling-av-anleggsbidrag-ved-prioriteringsvedtak-av-hensyn-til-nasjonale-sikkerhetsinteresser/id3171987/",
+    "published": "2026-09-07",
+    "deadline": "2026-10-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "b3e62dcc6a4c54595f852e49c414e6bccaab8f59d4b47607b57e2f0046af3caf",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Tilbakebetaling av anleggsbidrag når en kunde prioriteres av sikkerhetshensyn",
+      "what": "Energidepartementet sender på høring forslag om at nettselskap må betale tilbake utredningskostnader og anleggsbidrag til aktører som mister plassen i nettkøen når en kunde prioriteres av hensyn til nasjonale sikkerhetsinteresser. Departementet foreslår også å heve grensen for anleggsbidrag i transmisjonsnettet fra 1 til 5 MW, og å la plikten til å kreve anleggsbidrag gjelde i ti år fra anlegget settes i drift.",
+      "who": "Nettselskap, bedrifter og andre som søker om tilknytning til strømnettet",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i forskrift som gjelder nettselskap og aktører som skal knyttes til strømnettet, ikke bredt for alle borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171634",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i eForvaltningsforskriften",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-eforvaltningsforskriften/id3171634/",
+    "published": "2026-09-02",
+    "deadline": "2026-10-10",
+    "status": "closed",
+    "section": "",
+    "source_hash": "a1b5be588c7686abf0e22e6c2041f24cdb9f9f9b10043b2330958ce68526e500",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om nytt rettslig grunnlag for MinID til elever og de digitale fellesløsningene",
+      "what": "Departementet sender på høring forslag om endringer i eForvaltningsforskriften. Forslaget gir Digitaliseringsdirektoratet utvidet grunnlag for å behandle personopplysninger i de digitale fellesløsningene, og gir offentlige skoler rettslig grunnlag for å dele personopplysninger når direktoratet utsteder MinID til elever.",
+      "who": "Elever, offentlige skoler og Digitaliseringsdirektoratet",
+      "topics": [
+        "kultur-digitalt",
+        "skole-barn"
+      ],
+      "significance": "normal",
+      "significance_reason": "Regelendring i forskrift som gjelder bestemte sektorer, særlig skoler og digitale fellesløsninger, med personvernmessig betydning for elever.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3171549",
+    "stage": "horing",
+    "title": "Høring – Konsekvensutredning av Håmmålsfjellet-Sålekinna som vinterbeite for Fosen reinbeitedistrikt",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-konsekvensutredning-av-hammalsfjellet-salekinna-som-vinterbeite-for-fosen-reinbeitedistrikt/id3171549/",
+    "published": "2026-09-01",
+    "deadline": "2026-10-26",
+    "status": "closed",
+    "section": "",
+    "source_hash": "adb32e6bab069552c7c068ba1877178f686c2a00e3aa6233aae6ece65d2554b7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om å bruke Håmmålsfjellet-Sålekinna som vinterbeite for Fosen-reindriften",
+      "what": "Landbruks- og matdepartementet sender på høring en konsekvensutredning om hva det vil bety for andre interesser i området om Håmmålsfjellet-Sålekinna brukes som vinterbeite for Fosen reinbeitedistrikt. Etter høringen skal regjeringen avgjøre om det skal etableres tilleggsareal for vinterbeite der.",
+      "who": "Fosen reinbeitedistrikt, grunneiere, nærliggende reindrift, landbruk, reiseliv og friluftsliv i området",
+      "topics": [
+        "naering-landbruk",
+        "klima-energi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høringen gjelder et konkret område og en bestemt reindriftsgruppe, men kan få betydning for flere lokale interesser og for en sak med stor offentlig oppmerksomhet.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -398,7 +696,7 @@
     "source_hash": "2a8c8e164af8a22a30482dc1e8db942332d7fae6ed6b69c2dc9996024a401d5c",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Nye regler for fordeling av kjøtt og egg når det er mangel på råvare",
       "what": "Landbruks- og matdepartementet sender på høring forslag om endringer i rammeforskriften for markedsreguleringen av jordbruksråvarer. Forslaget innebærer nye prinsipper for hvordan kjøtt og egg fordeles ved underskudd eller forventet underskudd, og at dagens prioriteringsregler for konsumegg oppheves.",

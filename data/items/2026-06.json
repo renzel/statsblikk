@@ -1,0 +1,507 @@
+[
+  {
+    "id": "horing:3168071",
+    "stage": "horing",
+    "title": "Høring om endringer i forskrift om fosterhjem",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horingsnotat-om-endringer-i-forskrift-om-fosterhjem/id3168071/",
+    "published": "2026-06-30",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "529bb2a4d7bf0c3a01b83a6fc356bce30afe45b19eff449368602a9d76daaafc",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag til endringer i reglene om fosterhjem sendt på høring",
+      "what": "Barne- og familiedepartementet sender på høring forslag om å endre forskriften om fosterhjem. Forslagene presiserer blant annet barnevernets oppfølging utenfor kontortid, ansvar for skader barnet påfører fosterhjemmet, og at fosterhjemsavtalen skal gjennomgås ved behov i stedet for hvert år.",
+      "who": "Barn i fosterhjem, fosterforeldre, barnevernstjenesten og kommuner",
+      "topics": [
+        "skole-barn",
+        "helse-omsorg"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer og tydeliggjør regler for en avgrenset gruppe, fosterhjem og barnevern, i stor grad som en forenkling av gjeldende rett.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167338",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i husbankloven om behandling av personopplysninger",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-husbankloven-om-behandling-av-personopplysninger/id3167338/",
+    "published": "2026-06-30",
+    "deadline": "2026-10-12",
+    "status": "closed",
+    "section": "",
+    "source_hash": "064d07c44d9914cfed724a76bc0f0146167475c5ef196094dee66ca3e33fb2c0",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye regler for hvordan Husbanken behandler personopplysninger",
+      "what": "Departementet sender på høring forslag om å endre husbankloven slik at Husbanken får tydeligere hjemmel til å behandle personopplysninger i låne- og tilskuddsordninger. Forslaget gir også adgang til å bruke opplysningene til statistikk, analyse og forskning, og til å hente gjeldsinformasjon uten vederlag.",
+      "who": "Husbanken, kommuner, og personer som søker eller har lån, tilskudd eller kommunal utleiebolig",
+      "topics": [
+        "bolig-samferdsel",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell lovendring som gjelder en bestemt etat og boligpolitiske ordninger, med personvernmessige konsekvenser, men uten bred hverdagseffekt for de fleste borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167374",
+    "stage": "horing",
+    "title": "Høring av arbeidsgrupperapport om åpen gruppe",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-arbeidsgrupperapport-om-apen-gruppe/id3167374/",
+    "published": "2026-06-29",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "fc9f8d6b568fd36becc8171b9d231358d725718d011da677452b1f32fe7d3038",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om åpen gruppe i torskefisket i nord",
+      "what": "Nærings- og fiskeridepartementet sender på høring en rapport fra en arbeidsgruppe om åpen gruppe i torskefisket i nord. Rapporten gjennomgår deltakelse, fangst, formål og muligheter i denne delen av fisket. Alle kan sende innspill innen 15. oktober 2026.",
+      "who": "Fiskere i åpen gruppe, fiskerorganisasjoner og kystsamfunn i Nord-Norge",
+      "topics": [
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Høringen gjelder en bestemt fiskerigruppe og kan gi grunnlag for senere regelendringer i torskefisket i nord, men er foreløpig en rapport og ikke et konkret forslag.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167766",
+    "stage": "horing",
+    "title": "Høring – Endringer i personopplysningsloven for å gjennomføre forordning (EU) 2025/2518",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-personopplysningsloven-for-a-gjennomfore-forordning-eu-20252518/id3167766/",
+    "published": "2026-06-26",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "1f99e100a0d3748c6fe510b3d5f625c2b41735bd59f6c3a190739234ce2c006e",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om nye saksbehandlingsregler for personvernsaker på tvers av land",
+      "what": "Justis- og beredskapsdepartementet sender på høring forslag om endringer i personopplysningsloven for å gjennomføre en EU-forordning. Forordningen gir felles saksbehandlingsregler når datatilsyn i ulike land samarbeider om personvernsaker som gjelder flere land, blant annet om frister, utveksling av dokumenter og innsyn.",
+      "who": "Datatilsynet, virksomheter som behandler personopplysninger på tvers av landegrenser, og personer som klager på brudd på personvernet",
+      "topics": [
+        "justis-beredskap",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en konkret regelendring i personopplysningsloven for å gjennomføre EU-regler om saksbehandling i grensekryssende personvernsaker, først og fremst for tilsynsmyndigheter og virksomheter.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167691",
+    "stage": "horing",
+    "title": "Høring - forslag til forskrift om forenklet forelegg ved befatning med mindre mengder narkotika til egen bruk og til endringer i politiregisterforskriften (sperring av opplysninger i reaksjonsregisteret",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-forskrift-om-forenklet-forelegg-ved-befatning-med-mindre-mengder-narkotika-til-egen-bruk-og-til-endringer-i-politiregisterforskriften-sperring-av/id3167691/",
+    "published": "2026-06-26",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "5124bf8bfacc68b03b1a1fea0e8ff9d3cc25c1e80e5e470e0040fdf0bd16b464",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om forenklet forelegg for små mengder narkotika til eget bruk",
+      "what": "Justis- og beredskapsdepartementet sender på høring forslag til ny forskrift om forenklet forelegg ved befatning med mindre mengder narkotika til egen bruk. Forslaget inkluderer også endringer i politiregisterforskriften om sperring av opplysninger om andre reaksjoner i reaksjonsregisteret. Det følger opp Stortingets lovvedtak fra 2025 og er en del av rusreformen.",
+      "who": "Personer som pågripes med små mengder narkotika til eget bruk, politiet og rusfeltets tjenester",
+      "topics": [
+        "justis-beredskap",
+        "helse-omsorg"
+      ],
+      "significance": "major",
+      "significance_reason": "Forskriften følger opp en stor reform på rusfeltet og gjelder nye regler for hvordan narkotikabruk reageres på, med betydning for mange borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167672",
+    "stage": "horing",
+    "title": "Høring - endring i regler om kontroll med eiere av kvalifiserende eierandeler i finanssektoren mv.",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-endring-i-regler-om-kontroll-med-eiere-av-kvalifiserende-eierandeler-i-finanssektoren-mv/id3167672/",
+    "published": "2026-06-26",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "c27b0d50e70c68313ba888ad13a6ffe6b5ba1f8c4b8012cc54a5eea9c1c6213a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endrede regler for kontroll med store eiere i banker og forsikringsselskaper",
+      "what": "Finansdepartementet sender på høring forslag fra Finanstilsynet om å endre finansforetaksloven og forskrifter for hvordan egnetheten til eiere av store eierandeler vurderes. Endringene skal følge opp en dom fra EFTA-domstolen og kritikk fra EFTAs overvåkingsorgan om at norske regler ikke er i samsvar med EØS-reglene.",
+      "who": "Banker, forsikringsselskaper, betalingsforetak og e-pengeforetak, samt eiere og kjøpere av store eierandeler i dem",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i finansregelverket rettet mot finansnæringen og dens eiere, med begrenset direkte effekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167225",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i statsborgerloven og statsborgerforskriften (forenkling, harmonisering og automatisering)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-statsborgerloven-og-statsborgerforskriften-forenkling-harmonisering-og-automatisering/id3167225/",
+    "published": "2026-06-23",
+    "deadline": "2026-10-19",
+    "status": "closed",
+    "section": "",
+    "source_hash": "c47ebb2eebf218288cc2ae045b2870707eb7f7f68117e02b53a07d655bf99423",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om enklere og mer automatisert statsborgerlov, og strengere botidskrav for noen",
+      "what": "Departementet sender på høring forslag om endringer i statsborgerloven og statsborgerforskriften. Målet er å gjøre reglene enklere å digitalisere og automatisere, bedre samsvaret med andre regelverk og skjerpe botidskravet for enkelte grupper som søker om statsborgerskap.",
+      "who": "Personer som søker norsk statsborgerskap, Utlendingsdirektoratet (UDI) og høringsinstanser",
+      "topics": [
+        "forvaltning",
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder en sentral lov og kan skjerpe botidskravet for noen som søker statsborgerskap, men er foreløpig på høringsstadiet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167211",
+    "stage": "horing",
+    "title": "Høring av NOU 2026: 7 – Forsvarlighet, risiko og tillit",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-NOU-2026-7-forsvarlighet-risiko-og-tillit/id3167211/",
+    "published": "2026-06-22",
+    "deadline": "2026-11-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "f8e4d619d2124d6caddc2c9a1f14b80b4dcbb018cd097d81491f22cfb80759fe",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om gransking av utenlandsadopsjon til Norge",
+      "what": "Barne- og familiedepartementet sender på høring rapporten fra Granskingsutvalget for utenlandsadopsjoner. Utvalget har undersøkt om norske myndigheter hadde god nok kontroll med adopsjoner fra utlandet, og om det har skjedd ulovligheter. Høringsfristen er 1. november 2026.",
+      "who": "Adopterte fra utlandet, adoptivfamilier, biologiske familier, adopsjonsorganisasjoner og offentlige myndigheter",
+      "topics": [
+        "skole-barn",
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Rapporten er en offentlig utredning om en sak med stor betydning for mange adopterte og familier, og den kan få følger for fremtidige regler og tilsyn.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3167137",
+    "stage": "horing",
+    "title": "Kriminalomsorgsdirektoratets forslag til endring i straffegjennomføringslovens regler om kontrolltiltak i kriminalomsorgen",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/kriminalomsorgsdirektoratets-forslag-til-endring-i-straffegjennomforingslovens-regler-om-kontrolltiltak-i-kriminalomsorgen/id3167137/",
+    "published": "2026-06-22",
+    "deadline": "2026-11-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "7c804b296487b6e3b9493112005d08ce4078d78094685f78de5ea3f2318c1bd0",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye og samlede regler om kontroll av innsatte og besøkende i fengsel",
+      "what": "Justis- og beredskapsdepartementet sender på høring Kriminalomsorgsdirektoratets forslag om å skrive om reglene om kontrolltiltak i straffegjennomføringsloven. Forslaget samler reglene om kontroll av lokaler, innsatte, rusmiddelkontroll, andre personer og innsattes kontakt med omverdenen, og innfører en felles hovedregel om at kontroll må ha et lovlig formål og være forholdsmessig.",
+      "who": "Innsatte, ansatte i kriminalomsorgen, besøkende og pårørende, inkludert barn",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Høringen gjelder en omfattende omlegging av lovreglene om kontroll i fengsler, med betydning for rettighetene til innsatte og andre som kommer inn i kriminalomsorgens enheter.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3166867",
+    "stage": "horing",
+    "title": "Høring - Om ev. deltakelse i arbeidsmarkedstiltaket varig tilrettelagt arbeid etter fylte 67 år",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-ev.-deltakelse-i-arbeidsmarkedstiltaket-varig-tilrettelagt-arbeid-etter-fylte-67-ar/id3166867/",
+    "published": "2026-06-22",
+    "deadline": "2026-10-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "797525e5000b46ef39603b844d50133debc14dc208884f5b9988f3b9d5499ed8",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om å la deltakere i varig tilrettelagt arbeid fortsette etter fylte 67 år",
+      "what": "Arbeids- og inkluderingsdepartementet sender på høring spørsmålet om personer i varig tilrettelagt arbeid (VTA) skal kunne fortsette i tiltaket etter fylte 67 år. I dag må de slutte fordi tiltaket krever uføretrygd, og uføretrygd opphører ved 67 år. Departementet har vurdert regelverket mot diskrimineringsregler, anslått hvor mange som kan bli berørt og hva det kan koste, men tar ikke stilling før høringssvarene er mottatt.",
+      "who": "Personer med uføretrygd i varig tilrettelagt arbeid, arbeidsgivere som tilbyr VTA, og det offentlige",
+      "topics": [
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en mulig regelendring for en avgrenset gruppe i et bestemt arbeidsmarkedstiltak, og det er foreløpig bare en høring uten avgjørelse.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3166929",
+    "stage": "horing",
+    "title": "Høring – forslag om endringer i jernbaneloven og yrkestransportloven (bedre bruk av kollektivdata)",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/forslag-om-endringer-i-jernbaneloven-og-yrkestransportloven.-regler-for-bedre-bruk-av-kollektivdata/id3166929/",
+    "published": "2026-06-19",
+    "deadline": "2026-10-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "fa80088b574136d9429d7dc84471d69e7646cf70ddb37c33b90d8cb428887769",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye lovregler for bruk av data i kollektivtransporten og reiseplanleggere",
+      "what": "Samferdselsdepartementet sender på høring forslag om å endre jernbaneloven og yrkestransportloven. Forslaget gir et lovgrunnlag for å behandle personopplysninger og bruke forretningshemmeligheter i nasjonal digital infrastruktur for reiseplanlegging, billetter og kollektivdata, og beskriver statens ansvar for dette.",
+      "who": "Reisende, kollektivselskaper, fylkeskommuner og Entur AS",
+      "topics": [
+        "bolig-samferdsel",
+        "kultur-digitalt"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer regler for en bestemt sektor, kollektivtransport og digital reiseinfrastruktur, og berører personopplysninger, men det er et høringsforslag rettet mot bransjen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3166695",
+    "stage": "horing",
+    "title": "Høring av forskrift om tilfluktssteder",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilfluktssteder/id3166695/",
+    "published": "2026-06-19",
+    "deadline": "2026-10-30",
+    "status": "closed",
+    "section": "",
+    "source_hash": "ff9a0a5378c6c3ac4ca46b52142b2834a9f2fde70b6c9044f8cfb35923b238cb",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag til nye regler om tilfluktssteder for å beskytte befolkningen i krig",
+      "what": "Justis- og beredskapsdepartementet sender på høring et forslag til ny forskrift om tilfluktssteder under sivilbeskyttelsesloven. Forslaget skal gi sivilbefolkningen vern mot skader ved krigshandlinger og gjøre det mulig for kritiske virksomheter å holde nødvendig drift i gang i krig.",
+      "who": "Befolkningen, kritiske virksomheter, kommuner og eiere av bygg som kan bli berørt av reglene",
+      "topics": [
+        "justis-beredskap",
+        "utenriks-forsvar"
+      ],
+      "significance": "major",
+      "significance_reason": "Ny forskrift om tilfluktssteder kan berøre mange borgere og viktige samfunnsfunksjoner, og er en del av en bredere plan for å beskytte sivilbefolkningen i krig.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3166373",
+    "stage": "horing",
+    "title": "Høring - forslag om innføring av spesialistgodkjenning for sykepleiere innenfor åtte fagområder",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-innforing-av-spesialistgodkjenning-for-sykepleiere-innenfor-atte-fagomrader/id3166373/",
+    "published": "2026-06-17",
+    "deadline": "2026-10-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "a862c98fc47e2d0c4e4fbbe8ac8ac2dd549f9192bd5902a13901a048774504d4",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Offentlig spesialistgodkjenning for sykepleiere på åtte fagområder sendes på høring",
+      "what": "Departementet sender på høring et forslag om en offentlig spesialistgodkjenning for sykepleiere innen anestesi, barn, intensiv, operasjon, kreft, helsesykepleie, jordmorfag og psykisk helse og rus. Spesialiseringen foreslås å ta minst to år i en stilling i offentlig helse- og omsorgstjeneste, med to alternative utdanningskrav: master (120 studiepoeng) eller videreutdanning (90 studiepoeng).",
+      "who": "Sykepleiere, jordmødre, arbeidsgivere i kommuner og sykehus, utdanningsinstitusjoner og pasienter",
+      "topics": [
+        "helse-omsorg",
+        "arbeid-trygd"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan gi en ny nasjonal godkjenningsordning for mange sykepleiere og påvirke bemanning og kompetanse i helse- og omsorgstjenesten.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3164414",
+    "stage": "horing",
+    "title": "Høring - NOU 2024: 24 Prøvd på nytt og NOU 2026: 3 Straffeforfølgelsen av Viggo Kristiansen",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-2024-24-provd-pa-nytt-og-nou-2026-3-straffeforfolgelsen-av-viggo-kristiansen/id3164414/",
+    "published": "2026-06-09",
+    "deadline": "2026-11-15",
+    "status": "closed",
+    "section": "",
+    "source_hash": "d87045d8ac13bf6c0cc62c39265cfb4c96cd9e32baac1ea6ae0f78f70b767660",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høring om Baneheia-utvalgets utredninger om uriktig dom og gjenåpning av straffesaker",
+      "what": "Justis- og beredskapsdepartementet sender to offentlige utredninger fra Baneheia-utvalget på høring. De gjelder hvorfor Viggo Kristiansen ble uriktig dømt, hvorfor saken først etter lang tid ble gjenåpnet, og hva som kan gjøres for å hindre uriktige dommer i fremtiden.",
+      "who": "Domstolene, politiet og påtalemyndigheten, Gjenopptakelseskommisjonen, og personer som kan bli uriktig dømt",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningene omfatter lovutkast og læringspunkter som kan påvirke rettssikkerheten i straffesaker og reglene for gjenåpning av dommer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3164465",
+    "stage": "horing",
+    "title": "Høring - Forslag om ny forskrift til vassdragsreguleringsloven og vannressursloven om undersøkelser og avbøtende tiltak i vassdrag",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-ny-forskrift-til-vassdragsreguleringsloven-og-vannressursloven-om-undersokelser-og-avbotende-tiltak-i-vassdrag/id3164465/",
+    "published": "2026-06-05",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "8dbbfe0f7123abe46a94ebacbdc0605911042da3e01529218342eca703ad1230",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny forskrift om undersøkelser og avbøtende tiltak i vassdrag sendes på høring",
+      "what": "Energidepartementet foreslår en ny forskrift som skal gjøre det enklere å pålegge de som gjør inngrep i vassdrag å utføre undersøkelser og avbøtende tiltak når inngrepet skader allmenne interesser. Forskriften skal gjelde alle vassdragstiltak uavhengig av konsesjonsstatus, og vil på sikt erstatte standardvilkårene for natur og miljø i konsesjoner.",
+      "who": "Kraftselskaper og andre som gjør tiltak i vassdrag, grunneiere, kommuner, miljøorganisasjoner og forvaltningen",
+      "topics": [
+        "klima-energi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget endrer reglene for en bestemt sektor (vassdrag og kraftproduksjon) og skal på sikt erstatte standardvilkår i konsesjoner, men berører ikke folk flest direkte.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3164413",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i vassdragsreguleringsloven og vannressursloven for undersøkelser og avbøtende tiltak i vassdrag",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-Forslag-tll-endringer-i-vassdragsreguleringsloven-og-vannressursloven-for-undersokelser-og-avbotende-tiltak-i-vassdrag/id3164413/",
+    "published": "2026-06-05",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "f56de9c6d3cab6954fe3dd9810be2f996e9452e1724cdb77464635428218b422",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Enklere regler for pålegg om undersøkelser og avbøtende tiltak i vassdrag",
+      "what": "Energidepartementet sender på høring forslag om at pålegg om undersøkelser og avbøtende tiltak i vassdrag i framtiden kan fastsettes i forskrift, i stedet for i standardvilkår til konsesjoner. Det foreslås også at NVE skal behandle klager på vedtak fra statsforvalteren etter vannressursloven.",
+      "who": "Utbyggere og eiere av vannkraft og andre vassdragstiltak, statsforvalteren, NVE og miljø- og brukerinteresser langs vassdrag",
+      "topics": [
+        "klima-energi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Endrer regelverket for en bestemt sektor, vassdrags- og kraftbransjen, og gjelder saksbehandling og pålegg, ikke direkte hverdagen til folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3163424",
+    "stage": "horing",
+    "title": "Høring – Forslag om endringer i reglene om interkommunalt samarbeid",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-reglene-om-interkommunalt-samarbeid/id3163424/",
+    "published": "2026-06-01",
+    "deadline": "2026-10-01",
+    "status": "closed",
+    "section": "",
+    "source_hash": "5faff5f59050ece8294c42eaab75ead33512b93ec092a265c41f0dec8b9e6894",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om nye regler for samarbeid mellom kommuner",
+      "what": "Departementet sender på høring forslag om å la kommunale oppgavefellesskap få myndighet til å treffe enkeltvedtak og utøve offentlig myndighet. Det foreslås også at kommuner og fylkeskommuner kan samarbeide administrativt om felles oppgaver, og at felles folkevalgt nemnd i vertskommunesamarbeid avvikles.",
+      "who": "Kommuner, fylkeskommuner, kommunale oppgavefellesskap og interkommunale politiske råd",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer i kommuneloven som gjelder kommunesektoren og hvordan kommuner kan organisere samarbeid, ikke direkte store endringer for de fleste innbyggere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  }
+]

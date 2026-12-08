@@ -1,5 +1,334 @@
 [
   {
+    "id": "statsrad:3186515:utnemningar-m-m-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Utanriksdepartementet): Utnevning av ambassadør i Luanda, Republikken Angola, Jon Otto Brødholt, tillike til ambassadør i Windhoek,...",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "eb195cde8fcf0c3095c8798af06ab34438a2f3e91b4e209abb8dd265fd2a2e7b",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye ambassadører til Angola, Namibia, Sør-Afrika, Madagaskar og Botswana",
+      "what": "I statsråd er Jon Otto Brødholt utnevnt til ambassadør i Luanda i Angola, med samtidig utnevnelse som ambassadør i Windhoek i Namibia. Anne Beathe Kristiansen er utnevnt til ambassadør i Pretoria i Sør-Afrika, og samtidig til ambassadør i Madagaskar og Botswana.",
+      "who": "Utenrikstjenesten og forholdet til Angola, Namibia, Sør-Afrika, Madagaskar og Botswana",
+      "topics": [
+        "utenriks-forsvar"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser av ambassadører i statsråd.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:utnemningar-m-m-kultur-og-likestillingsdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Kultur- og likestillingsdepartementet): Utnevning av fagdirektør Astrid Zachariassen til avdelingsdirektør i Kultur- og...",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "4529f0977e80deaf14901aa5a439ff1f21c17869be7c40dddc1a6bd99425ea53",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny avdelingsdirektør utnevnt i Kultur- og likestillingsdepartementet",
+      "what": "I statsråd er fagdirektør Astrid Zachariassen utnevnt til avdelingsdirektør i Kultur- og likestillingsdepartementet. Hun tiltrer fra det tidspunktet departementet bestemmer.",
+      "who": "Kultur- og likestillingsdepartementet og de ansatte der",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av embetsperson i et departement, uten direkte effekt for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:utnemningar-m-m-kommunal-og-distriktsdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Kommunal- og distriktsdepartementet): Utnevning av utredningsleder Nancy Vibeke Olsen til avdelingsdirektør i Kommunal- og...",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "ee909a683eaa6ed1ba1806b8b4083db54f6fa1ddc24c8e5a8dc48f2ce95f025a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny avdelingsdirektør i Kommunal- og distriktsdepartementet",
+      "what": "I statsråd er utredningsleder Nancy Vibeke Olsen utnevnt til avdelingsdirektør i Kommunal- og distriktsdepartementet. Hun tiltrer når departementet bestemmer det.",
+      "who": "Kommunal- og distriktsdepartementet og de ansatte der",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av embetsperson i et departement, uten direkte betydning for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:utnemningar-m-m-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Klima- og miljødepartementet): Utnevning av fagdirektør Ellen Bruzelius Backer til avdelingsdirektør i Klima- og miljødepartementet. Hun...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "4f3d866d96b5cc1f6be5823e2abd964f81c29d65dfd339db9f4f47c2ba4a3e43",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny avdelingsdirektør utnevnt i Klima- og miljødepartementet",
+      "what": "I statsråd er fagdirektør Ellen Bruzelius Backer utnevnt til avdelingsdirektør i Klima- og miljødepartementet. Hun tiltrer fra det tidspunktet departementet bestemmer.",
+      "who": "Klima- og miljødepartementet og dets ansatte",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av embetsperson i departementet uten direkte effekt for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:utnemningar-m-m-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Justis- og beredskapsdepartementet): Høyesterettsdommer Ragnhild Noer innvilges avskjed i nåde etter søknad med virkning fra 15. januar 2027.",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "4b6f502eee90492ff56f02fc73d5def8aeb5da093e18ad75da83a7065d3c3b42",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Høyesterettsdommer Ragnhild Noer går av med avskjed fra januar 2027",
+      "what": "Regjeringen har i statsråd vedtatt at høyesterettsdommer Ragnhild Noer får avskjed i nåde etter egen søknad. Avskjeden gjelder fra 15. januar 2027.",
+      "who": "Høyesterett og høyesterettsdommer Ragnhild Noer",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig personalsak i statsråd om avskjed for en enkelt dommer, uten direkte endring i regler for borgerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:sanksjonar-og-iverksetjingar-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Finansdepartementet): Ikraftsetting av lov 19. juni 2026 nr. 41 om særavgifter (særavgiftsloven).",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "22db72874f6745c126cb7bca9c6403dc4533ca9cbd24e2ba6fc03a63a9ef4ba7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny særavgiftslov trer i kraft 1. januar 2027",
+      "what": "I statsråd er det fastsatt at loven om særavgifter (særavgiftsloven) av 19. juni 2026 skal tre i kraft 1. januar 2027. Kildeteksten sier ikke noe om hva loven endrer i praksis.",
+      "who": "Virksomheter og andre som betaler særavgifter, og statlige skatte- og avgiftsmyndigheter",
+      "topics": [
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Ikraftsetting av en ny lov om særavgifter, som er et sentralt regelverk i avgiftssystemet og kan berøre mange virksomheter og forbrukere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:sanksjonar-og-iverksetjingar-arbeids-og-inkluderingsdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Arbeids- og inkluderingsdepartementet): Ikraftsetting av lov 12. juni 2026 nr. 23 om endringer i integreringsloven...",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "11817865380c036a7a76c6571de524ffde3c53ec8c5ca66359d4b31dfdce53c9",
+    "related": [
+      {
+        "title": "Ny integreringserklæring trer i kraft 1. januar 2027",
+        "url": "https://www.regjeringen.no/no/aktuelt/ny-integreringserklaring-trer-i-kraft-1.-januar-2027/id3186944/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny integreringserklæring trer i kraft 1. januar 2027",
+      "what": "Regjeringen har vedtatt at lovendringen om integreringserklæring i integreringsloven settes i kraft 1. januar 2027. Kildeteksten sier ikke hva erklæringen innebærer i detalj.",
+      "who": "Innvandrere som omfattes av integreringsloven, og kommuner og andre som følger loven",
+      "topics": [
+        "arbeid-trygd",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Ikraftsetting av en lovendring i integreringsloven som gjelder en bestemt gruppe, men kildeteksten gir få detaljer om omfanget.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3186515:andre-saker-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Utanriksdepartementet): Norge underretter, med forbehold om Stortingets samtykke, EU om godtakelse av europaparlaments- og rådsforordning (EU)...",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-30.-oktober-2026/id3186515/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "898af0259972a47fdb2cf0e9302b73127644062b7512d8771eb84ce283d511d1",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Norge godtar EUs nye returregler og slutter seg til felles CBAM-plattform",
+      "what": "I statsråd er det vedtatt at Norge underretter EU om at Norge godtar en ny EU-forordning om retur av personer uten lovlig opphold, med forbehold om Stortingets samtykke. Det er også undertegnet en avtale der Norge og Island slutter seg til felles anskaffelse av en sentral plattform for CBAM, EUs system for karbonjustering ved import.",
+      "who": "Personer uten lovlig opphold i Schengen-området, utlendingsmyndigheter og politi, samt virksomheter som importerer varer omfattet av CBAM",
+      "topics": [
+        "justis-beredskap",
+        "utenriks-forsvar"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder godtakelse av nytt Schengen-regelverk om retur og en avtale om EUs karbonjusteringssystem. Stortingets samtykke gjenstår, og saken er mest rettet mot myndigheter og bestemte sektorer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3187267",
+    "stage": "proposisjon",
+    "title": "Prop. 5 S (2026–2027) - Samtykke til inngåelse av avtale med Kommisjonen om tilknytning til EUs avtale om felles anskaffelse av den felles sentrale plattformen for CBAM — Videre behandling av saken",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-5-s-20262027/id3187267/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "3ea1fdff65ecc9d6efd31f261bdfdee75e734159b7a721756038c7b8bfc006f4",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Norge foreslås med i felles EU-plattform for CO2-avgift på import (CBAM)",
+      "what": "Regjeringen foreslår at Stortinget samtykker til at Norge inngår en avtale med EU-kommisjonen om å delta i felles anskaffelse av en sentral IT-plattform for CBAM. Plattformen skal brukes til salg og tilbakekjøp av CBAM-sertifikater, som importører må levere for utslipp fra produksjon i land uten karbonprising.",
+      "who": "Norske importører av CBAM-varer, myndigheter som forvalter ordningen, og EØS-landene Norge og Island",
+      "topics": [
+        "klima-energi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder en konkret avtale om en teknisk plattform som følger av EØS-samarbeidet, og berører først og fremst importører og myndigheter, ikke folk flest direkte.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3186535",
+    "stage": "proposisjon",
+    "title": "Prop. 6 LS (2026–2027) - Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 229/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2025/2643 om opprettelse av programmet for europeisk forsvarsindustri og en tiltaksramme for å sikre rettidig tilgjengelighet og forsyning av forsvarsprodukter («EDIP-forordningen») — Videre behandling av saken",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-6-ls-20262027/id3186535/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "2419d3382c7f1b7ad18811597ab14a84ecb2effe5b3df7f684f4c2ef7d0208cd",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny lov om forsyning av forsvarsprodukter og norsk tilknytning til EUs forsvarsindustriprogram",
+      "what": "Regjeringen foreslår en ny lov om at forsvarsprodukter skal være tilgjengelige og leveres i tide. Den ber også Stortinget samtykke til at EUs forordning om et europeisk forsvarsindustriprogram (EDIP) tas inn i EØS-avtalen.",
+      "who": "Forsvarsindustrien, Forsvaret, myndighetene og bedrifter som leverer varer og tjenester til forsvarssektoren",
+      "topics": [
+        "utenriks-forsvar",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder en ny lov om forsyning av forsvarsprodukter og innlemmelse av EU-regelverk i EØS-avtalen, noe som er viktig for nasjonal forsvarsevne og forsvarsindustri.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3184905",
+    "stage": "proposisjon",
+    "title": "Prop. 4 L (2026–2027) - Endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning) — Videre behandling av saken",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-4-l-20262027/id3184905/",
+    "published": "2026-10-30",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "11a60e4ea836ec3ed201970be1bcaba9f8b72884e622cde6475ce4b7d7be81f8",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye saksbehandlingsregler for inndragning av penger og verdier uten straffedom",
+      "what": "Regjeringen foreslår et nytt kapittel i straffeprosessloven med regler for hvordan saker om selvstendig inndragning skal behandles. Det gjelder verdier som mest sannsynlig stammer fra lovbrudd, selv om et bestemt lovbrudd ikke er påvist.",
+      "who": "Politi og påtalemyndighet, domstolene, eiere og andre som har rettigheter i formuesgoder som kreves inndratt",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Proposisjon om en ny, viktig inndragningsordning i norsk rett, med nye prosessregler om eierskap, rettigheter, tvangsmidler og rettens behandling.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
     "id": "horing:3181463",
     "stage": "horing",
     "title": "Høring - EUs KI-omnibus",
@@ -12,7 +341,7 @@
     "source_hash": "36319e283c97da314aaa4f1d311198fb772a2b51d3cab108f78fbd365b2f3cda",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om EUs endringer i KI-forordningen (KI-omnibus)",
       "what": "Departementet sender på høring EUs forslag om målrettede endringer i KI-forordningen. Formålet er å fremme innovasjon og konkurranseevne, mens kravene til sikkerhet og grunnleggende rettigheter skal opprettholdes.",
@@ -42,7 +371,7 @@
     "source_hash": "b8ffce9054b73b0c4171158a07eebafcaea40e1ccf6cb647bffd8af926a947e3",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forlenger ordning som skal dempe nettleia med inntekter fra overføringskabler",
       "what": "Energidepartementet sender på høring et forslag om å forlenge den midlertidige ordningen der flaskehalsinntekter går fra Statnett til regionale og lokale nettselskaper. Ordningen skal etter forslaget gjelde ut 2027, og målet er å redusere sjansen for økt nettleie på grunn av høye kraftpriser.",
@@ -72,7 +401,7 @@
     "source_hash": "60e9d76f1566f4806d701b451ddf807811f6dddb400b733760763dccc851a9a0",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om tekniske krav til lade- og fyllestasjoner for alternativt drivstoff",
       "what": "Samferdselsdepartementet sender på høring forslag til forskrift som gjennomfører fire EU-forordninger om infrastruktur for alternativt drivstoff. Forslaget gjelder blant annet data om lade- og fyllepunkter, tekniske standarder og krav til nye private ladepunkter fra 2027.",
@@ -102,7 +431,7 @@
     "source_hash": "ee8eaea64e55af4894197c13cbb60d41440ebfc2be30acfcb3294e622c289e51",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Ny omregningstabell for International Baccalaureate ved opptak til høyere utdanning",
       "what": "Departementet sender på høring et forslag om en ny tabell for å regne om International Baccalaureate-karakterer til poeng ved opptak til høyere utdanning. Tabellen er laget av HK-dir og skal gjelde fra opptaket til studieåret 2030–2031.",
@@ -131,7 +460,7 @@
     "source_hash": "f46096f04ecd28f873176520fe2bbd82bba0e2dc2f2bf37b4bef8750468faf7a",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om strategi for bedre informasjon om pensjon",
       "what": "Departementet sender på høring et utkast til en helhetlig strategi for informasjon på pensjonsområdet. Målet er å gjøre det lettere å forstå økonomiske følger av valg, for eksempel når pensjonen skal tas ut, og å styrke tilliten til pensjonssystemet.",
@@ -161,7 +490,7 @@
     "source_hash": "cb466c789eabe5d82d6fc2941b77d252048c10630fb93bd238e7db7658ce1eb1",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Strengere regler mot misbruk og raskere saker for arbeidsinnvandring",
       "what": "Departementet sender på høring forslag om å endre utlendingsforskriften kapittel 6 for å motvirke misbruk av arbeidsinnvandringsreglene og gjøre saksbehandlingen raskere. Blant forslagene er at rett til opphold som faglært og selvstendig næringsdrivende blir «kan-regler», krav om digital bekreftelse av jobbtilbud og strengere regler for opphold på grunn av spesielle kvalifikasjoner.",
@@ -172,6 +501,257 @@
       ],
       "significance": "major",
       "significance_reason": "Høring om endringer i viktige regler for arbeidsinnvandring som kan påvirke mange søkere og arbeidsgivere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3180110",
+    "stage": "horing",
+    "title": "Høring – Forslag til endring i forskrift om tilskot til avløysing ved sjukdom og fødsel mv. - Oppfølging av jordbruksoppgjøret 2026 mm.",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.-oppfolging-av-jordbruksoppgjoret-2026-mm/id3180110/",
+    "published": "2026-10-26",
+    "deadline": "2026-11-20",
+    "status": "closed",
+    "section": "",
+    "source_hash": "91a9e3adf75d067ea884dab020530bc0f8e58fd38d47835a4af6ce7a80f1098b",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i tilskudd til avløsning for bønder ved sykdom og fødsel sendes på høring",
+      "what": "Departementet sender på høring forslag om å tillate egenmelding ved tilskudd til avløsning når barn er syke, og å utvide ordningen når bonden får pleiepenger eller opplæringspenger fra Nav. Forslagene følger opp jordbruksoppgjøret 2026 og skal gjelde fra 1. januar 2027. Departementet foreslår også flere egne endringer.",
+      "who": "Bønder med barn, avløsere og landbruksorganisasjoner",
+      "topics": [
+        "naering-landbruk",
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring i en tilskuddsordning rettet mot jordbruksnæringen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:utnevnelser-mv-utenriksdepartementet",
+    "stage": "statsrad",
+    "title": "Utnevnelser mv. (Utenriksdepartementet): Utnevning av ambassadør i Luanda, Republikken Angola, Jon Otto Brødholt, tillike til ambassadør i Sao Tomé, Den...",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnevnelser mv.",
+    "source_hash": "1ae7ba9257defc3fd42cb3ac1b6e77723d79f8c9e5d3e6a39f380dca7cbb475a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Fire nye ambassadører utnevnt til Angola, Østerrike, Vietnam og Senegal",
+      "what": "I statsråd er det utnevnt fire ambassadører. De skal også dekke et naboland hver: Sao Tomé og Principe, Slovakia, Laos og Burkina Faso.",
+      "who": "Utenrikstjenesten og de berørte ambassadørene. Utnevnelsene gjelder Norges representasjon i landene som nevnes.",
+      "topics": [
+        "utenriks-forsvar",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser av ambassadører uten direkte virkning for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:utnevnelser-mv-statsministerens-kontor",
+    "stage": "statsrad",
+    "title": "Utnevnelser mv. (Statsministerens kontor): Statssekretær Marianne Wilhelmsen gis avskjed i nåde som statssekretær for statsråd Torgeir Eikstad Micaelsen i...",
+    "ministry": "Statsministerens kontor",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnevnelser mv.",
+    "source_hash": "90f56b95ca2db0ffa0875a49f1fe6d9ebfe620382dd7122ae12b8250c9f38a0c",
+    "related": [
+      {
+        "title": "Endringar blant statssekretærane",
+        "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane17/id3181412/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer blant statssekretærer i Digitaliserings- og Samferdselsdepartementet",
+      "what": "Regjeringen har vedtatt flere endringer blant statssekretærene. Ola Helmich Borchgrevink Pedersen blir ny statssekretær i Digitaliserings- og forvaltningsdepartementet, mens Marianne Wilhelmsen går til Samferdselsdepartementet og Abel Cecilie Knibe Kroglund går av der.",
+      "who": "Digitaliserings- og forvaltningsdepartementet, Samferdselsdepartementet og de statssekretærene som får nye oppgaver",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser og avskjeder av statssekretærer uten direkte effekt på regler for innbyggerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:utnevnelser-mv-samferdselsdepartementet",
+    "stage": "statsrad",
+    "title": "Utnevnelser mv. (Samferdselsdepartementet): Utnevning av underdirektør Erik Syvertsen til avdelingsdirektør i Samferdselsdepartementet. Han tiltrer fra det...",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnevnelser mv.",
+    "source_hash": "4ff8e77899bf65d6e6315692f58f72ce13a6f57e12162c3df4ca19c0a6b07a80",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Erik Syvertsen utnevnt til avdelingsdirektør i Samferdselsdepartementet",
+      "what": "I statsråd er underdirektør Erik Syvertsen utnevnt til avdelingsdirektør i Samferdselsdepartementet. Han tiltrer fra det tidspunktet departementet bestemmer.",
+      "who": "Samferdselsdepartementet og de ansatte der",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av en embetsperson i departementet, uten direkte betydning for borgernes hverdag.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:utnevnelser-mv-forsvarsdepartementet",
+    "stage": "statsrad",
+    "title": "Utnevnelser mv. (Forsvarsdepartementet): Åremålsutnevning av brigader John Olav Fuglem til generalmajor i Hæren for en periode på seks år og disponering i...",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnevnelser mv.",
+    "source_hash": "c3f9ac2a8eddd26cb1bf798fdfd58c1a33b0261f1eefd4c8e1c70dd1770ac808",
+    "related": [
+      {
+        "title": "John Olav Fuglem blir ny sjef Hæren",
+        "url": "https://www.regjeringen.no/no/aktuelt/john-olav-fuglem-blir-ny-sjef-haren/id3181393/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny sjef for Hæren og ny sjef for Luftforsvarets våpenskole utnevnt",
+      "what": "Regjeringen har i statsråd utnevnt brigader John Olav Fuglem til generalmajor på åremål i seks år, og han skal være sjef for Hæren. Oberst Thomas Orud Harlem er utnevnt til brigader og skal være sjef for Luftforsvarets våpenskole. Begge tiltrer når Forsvarsdepartementet bestemmer det.",
+      "who": "Forsvaret, særlig Hæren og Luftforsvaret",
+      "topics": [
+        "utenriks-forsvar",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser av militære embetsfolk uten direkte effekt for borgernes hverdag.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:forskrifter-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Klima- og miljødepartementet): Det fastsettes forskrifter om vern av to områder i fylkene Innlandet og Trøndelag.",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "31b7dd20e4054b14aae7bb1cb4ccaa6d7422f965552cc0493ca336bfc6dbb8b3",
+    "related": [
+      {
+        "title": "Utvidar to verneområde med viktig våtmark",
+        "url": "https://www.regjeringen.no/no/aktuelt/utvidar-to-verneomrade-med-viktig-vatmark/id3181454/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vern av to områder i Innlandet og Trøndelag",
+      "what": "I statsråd er det fastsatt forskrifter om vern av to områder i fylkene Innlandet og Trøndelag. Ifølge en relatert sak dreier det seg om utvidelse av to eksisterende verneområder med viktig våtmark.",
+      "who": "Grunneiere, lokale innbyggere og friluftsfolk i Innlandet og Trøndelag",
+      "topics": [
+        "klima-energi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Avgrenset vernejustering av to områder, uten store følger for folk flest.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:forskrifter-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Justis- og beredskapsdepartementet): Det fastsettes forskrift om opphevelse av forskrift 8. juli 1954 nr. 3 om oppnevnelse av stedfortredere...",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "dc7eb6904d0f6d9c87529f0a1191c3b5f4e261a256735c94e08d54ea659727c0",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Gammel forskrift om stedfortredere i domstoler og påtalemyndighet oppheves",
+      "what": "I statsråd er det fastsatt en forskrift som opphever en forskrift fra 1954 om oppnevning av stedfortredere for enkelte embets- og tjenestemenn ved domstolene, påtalemyndigheten og statsforvalterne. Kildeteksten viser også til et punkt om delegasjon av myndighet.",
+      "who": "Domstolene, påtalemyndigheten og statsforvalterne som forvaltningsorganer",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig opprydding i gammelt regelverk uten kjent merkbar effekt for vanlige borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3181420:delegasjon-av-myndighet-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Delegasjon av myndighet (Justis- og beredskapsdepartementet): Kongens myndighet etter Grunnloven § 21, for så vidt gjelder konstitusjon av enkelte...",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-23.-oktober-2026/id3181420/",
+    "published": "2026-10-23",
+    "deadline": null,
+    "status": "published",
+    "section": "Delegasjon av myndighet",
+    "source_hash": "26a28e4280d06f61031d0b944d67b482d9515d7b8c9ae73a0ff0f551e32c6113",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Myndighet til å konstituere embetsmenn i inntil ett år delegeres til flere instanser",
+      "what": "I statsråd er det vedtatt at Kongens myndighet til å konstituere enkelte embetsmenn i inntil ett år, delegeres til Digitaliserings- og forvaltningsdepartementet, Justis- og beredskapsdepartementet, Statsministerens kontor og Riksadvokaten. Myndigheten bygger på Grunnloven § 21 og statsansatteloven § 14.",
+      "who": "Statlige virksomheter og embetsmenn, samt departementene, Statsministerens kontor og Riksadvokaten som får myndigheten",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig forvaltningsvedtak om delegasjon av myndighet uten merkbar effekt for vanlige borgere.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -191,7 +771,7 @@
     "source_hash": "d9e9a8836caa69a361315b22c03d5c096be6bdb0ca61babe576999b17f348b34",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag til ny lov om digitale markeder og store nettplattformer",
       "what": "Departementet sender på høring et forslag til lov som gjennomfører EUs forordning om åpne og rettferdige markeder i den digitale sektoren (Digital Markets Act) i norsk rett. Kildeteksten gir ikke detaljer om innholdet i lovforslaget, bare at forordningen følger vedlagt i uoffisiell norsk oversettelse. Høringsfristen er 3. desember 2026.",
@@ -221,7 +801,7 @@
     "source_hash": "7d7f87bef8a2a852a91da57a53822bdbfbb502e81e1543e9ded8a8c7a1ed0398",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Endringer i CO2-kompensasjon for fiskeflåten sendes på høring",
       "what": "Nærings- og fiskeridepartementet sender på høring forslag om endringer i forskriften om tilskudd som kompensasjon for CO2-avgift på drivstoff i fiske og fangst. Endringene skal gjelde fra 1. januar 2027 for kompensasjon som utbetales i 2027, og rammen avhenger av Stortingets budsjettvedtak.",
@@ -251,7 +831,7 @@
     "source_hash": "b1c64d59e63a6150232c04914e78e386b1ca115902934099e20b69f2aeb75616",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om å fjerne klageretten på standpunktkarakterer og endre permisjonsregler i skolen",
       "what": "Departementet sender på høring forslag om å oppheve retten til å klage på hvordan standpunktkarakterer er satt i grunnskolen, videregående og voksenopplæringen. Det foreslås også endringer i reglene om permisjon fra grunnskolen og at inntak til videregående opplæring kan avgjøres med automatiserte vedtak.",
@@ -281,7 +861,7 @@
     "source_hash": "fb057e72f78ad3e916d84e4cc5c84ecc422b4552520fbd67ffeee936b52fd654",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om EUs forslag til nye regler for offentlige anskaffelser",
       "what": "Nærings- og fiskeridepartementet sender Europakommisjonens forslag til ny anskaffelsesforordning på høring. Innspillene brukes til å vurdere hva som bør være Norges posisjon og til et norsk innspill til Europakommisjonen.",
@@ -311,7 +891,7 @@
     "source_hash": "570eba9da0e9bc14330c6eeb489244c256fec376104b56bf64b91443c7488970",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om bedre spesialisthelsetjenester til samer",
       "what": "Departementet sender på høring en rapport fra et ekspertutvalg om spesialisthelsetjenester til samer. Utvalget anbefaler en nasjonal struktur med en nasjonal enhet for samisk helse, samiske helseteam og samiske sykehusprogram.",
@@ -340,7 +920,7 @@
     "source_hash": "3498dd0fdc6354513d7ef93c9cf11535a96e25cdff9aecebe614fde6d5a2854a",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag til tilskuddsordning for å øke produksjonen i norsk forsvarsindustri",
       "what": "Forsvarsdepartementet sender på høring et forslag til ny forskrift som oppretter en tilskuddsordning for å øke produksjonskapasiteten i norsk forsvarsindustri. Ordningen skal forvalte midlene regjeringen har satt av til formålet. Høringsfristen er 1. desember 2026.",
@@ -370,7 +950,7 @@
     "source_hash": "e3ecdf44aef57adfd655a3dc4e78e363b90bacb08426f308e68a8d3f3816bb2b",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Fireårig bachelor i militære ingeniørfag og slutt på statlig rammeplan for ingeniørutdanning",
       "what": "Kunnskapsdepartementet foreslår at Forsvarets høgskole kan gi en fireårig bachelorgrad (240 studiepoeng) i militære ingeniørfag og ledelse. Departementet foreslår også å oppheve forskriften om rammeplan for ingeniørutdanning, slik at skolene selv får bestemme mer av det faglige innholdet.",
@@ -400,7 +980,7 @@
     "source_hash": "5a395af5e270ed06f9401fe8777427ac8a589d2ff3480efa98083f66fca5593f",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Endringer i reglene om flagging: Frigjørings- og veterandagen og kongelige flaggdager",
       "what": "Utenriksdepartementet sender på høring forslag om å endre flaggforskriften. Henvisningen til statskirken tas ut, 8. mai får navnet «Frigjørings- og veterandagen», og Kong Haralds fødselsdag foreslås fjernet som offisiell flaggdag etter tronskiftet.",
@@ -430,7 +1010,7 @@
     "source_hash": "0f5cf83ba3f39ce51942604719db7e69b6c918881588f7c0227026249e917fc0",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Ny forskrift om opprinnelsesgarantier for fornybar energi på høring",
       "what": "Energidepartementet foreslår en ny forskrift som utvider ordningen med opprinnelsesgarantier. I tillegg til strøm skal det kunne utstedes garantier for biogass, fornybar gass av ikke-biologisk opprinnelse og fornybar varme og kjøling. Høringsfristen er 18. januar 2027.",
@@ -460,7 +1040,7 @@
     "source_hash": "20967241ac29854eac10ff49bc82c83e49bf118e47986cb7cf6843a397cb6dfc",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag til ny lov om fylkeskommunal tannhelsetjeneste sendes på høring",
       "what": "Departementet sender på høring forslag til ny lov som skal regulere all offentlig finansiert tannhelsehjelp, med endringer i flere helselover. Forslaget er første steg i en tannhelsereform og kan på sikt gi flere rett til offentlig tannhelsehjelp hvis det bevilges penger.",
@@ -470,6 +1050,219 @@
       ],
       "significance": "major",
       "significance_reason": "Forslaget gjelder en ny lov og første steg i en reform av tannhelsetjenesten som kan berøre hele befolkningen, og flere helselover endres.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:utnemningar-m-m-barne-og-familiedepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Barne- og familiedepartementet): Utnevning av seksjonssjef Tobias Judin til avdelingsdirektør i Barne- og familiedepartementet. Han...",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "2e4ee4cbc48df4e9a51cd7a8a6065dae4140c26c6327d2027e6df59500fe5cac",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny avdelingsdirektør utnevnt i Barne- og familiedepartementet",
+      "what": "Regjeringen har i statsråd utnevnt seksjonssjef Tobias Judin til avdelingsdirektør i Barne- og familiedepartementet. Han tiltrer fra det tidspunktet departementet bestemmer.",
+      "who": "Barne- og familiedepartementet og den utnevnte embetsmannen",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av en embetsperson i departementet uten direkte effekt på borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:styre-og-utval-digitaliserings-og-forvaltningsdepartementet",
+    "stage": "statsrad",
+    "title": "Styre og utval (Digitaliserings- og forvaltningsdepartementet): Det oppnevnes en klagenemnd for elektronisk kommunikasjon som skal behandle klager på vedtak...",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Styre og utval",
+    "source_hash": "e9f6ebbe07abdb5fc8f0ae928299a5f1833fa55f418bce3278c284a5bb3d456b",
+    "related": [
+      {
+        "title": "Klagenemnda for elektronisk kommunikasjon er utnemnt",
+        "url": "https://www.regjeringen.no/no/aktuelt/klagenemnda-for-elektronisk-kommunikasjon-er-utnemnt/id3178124/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny klagenemnd for elektronisk kommunikasjon oppnevnt",
+      "what": "I statsråd er det oppnevnt en klagenemnd som skal behandle klager på vedtak fra Nasjonal kommunikasjonsmyndighet etter lov om elektronisk kommunikasjon. Nemnda har en leder, en nestleder og åtte medlemmer.",
+      "who": "Teleselskaper og andre tilbydere av elektronisk kommunikasjon, og brukere som klager på vedtak fra Nasjonal kommunikasjonsmyndighet",
+      "topics": [
+        "kultur-digitalt",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig oppnevning av medlemmer til et forvaltningsorgan, uten nye regler for borgerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:sanksjonar-og-iverksetjingar-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Sanksjonar og iverksetjingar (Justis- og beredskapsdepartementet): Ikraftsetting av lov 23. juni 2026 nr. 74 om endringer i sikkerhetsloven (organisering av...",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Sanksjonar og iverksetjingar",
+    "source_hash": "ce796b3aca28421255530851bf25565e5ff896e5abdfa2945e09fd75203da7d9",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i sikkerhetsloven om organisering av klareringsmyndigheten trer i kraft",
+      "what": "Regjeringen har i statsråd bestemt at lovendringene i sikkerhetsloven om hvordan klareringsmyndigheten er organisert, trer i kraft straks. Kildeteksten sier ikke noe om hva endringene går ut på i detalj.",
+      "who": "Klareringsmyndigheten og personer som blir sikkerhetsklarert",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Lovendring i sikkerhetsloven settes i kraft, men gjelder organisering av en myndighet og berører få borgere direkte.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:forskrifter-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Klima- og miljødepartementet): Det fastsettes forskrift om endring av forskrift om verneplan for Rondane, vedlegg 1, vern av Rondane...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "e8ec55a0c4523bf085980816d32d2691ee32e4dc24907c62f86f51d54e69868f",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i verneforskriftene for Rondane nasjonalpark og Frydalen landskapsvernområde",
+      "what": "I statsråd er det fastsatt endringer i to verneforskrifter som er en del av verneplanen for Rondane: forskriften for Rondane nasjonalpark og forskriften for Frydalen landskapsvernområde. Kildeteksten sier ikke hva endringene går ut på i detalj.",
+      "who": "Kommunene Dovre, Sel, Nord-Fron, Sør-Fron, Ringebu, Folldal og Stor-Elvdal, grunneiere og brukere av områdene, og besøkende",
+      "topics": [
+        "klima-energi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Avgrenset justering av vernebestemmelser for to eksisterende verneområder, uten opplysninger om store endringer.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:forskrifter-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Forskrifter (Justis- og beredskapsdepartementet): Fastsettelse av forskrift om endringer i klareringsforskriften.",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Forskrifter",
+    "source_hash": "499971f55b7da0012d6fdc089a5d86ee3b0f9654acf22c74722b0bf0329d03c8",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i regelverket for sikkerhetsklarering av personer",
+      "what": "I statsråd er det fastsatt en forskrift som endrer klareringsforskriften, som gjelder sikkerhetsklarering av personer. Kildeteksten oppgir ikke hva endringene konkret går ut på.",
+      "who": "Personer og virksomheter som er omfattet av sikkerhetsklarering",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell forskriftsendring på sikkerhetsområdet, men innholdet er ukjent og berører en avgrenset gruppe.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3178282:andre-saker-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Utanriksdepartementet): Norge deltar, med forbehold om Stortingets samtykke, i EØS-komiteens beslutning om innlemmelse i EØS-avtalen av:",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-16.-oktober-2026/id3178282/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "4195cf6f256102fc3d145b0f4018952ae113e6dc5a6fd70b016a72ac451a1ed1",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Norge deltar i EØS-beslutninger om forsikringstilsyn og kortere oppgjørstid for verdipapirer",
+      "what": "Regjeringen har vedtatt at Norge deltar i EØS-komiteens beslutninger om å ta inn to EU-regelverk i EØS-avtalen, med forbehold om Stortingets samtykke. Det ene gjelder endringer i reglene om tilsyn med forsikringsselskaper (Solvens II), det andre en kortere oppgjørssyklus for verdipapirhandel.",
+      "who": "Forsikringsselskaper, verdipapirforetak og andre aktører i finansmarkedet, Finanstilsynet og kunder i finanssektoren",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Regelendringene er rettet mot finanssektoren og forsikringsbransjen, ikke direkte mot folk flest. Det er mer enn en rent teknisk EØS-innlemmelse.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3178073",
+    "stage": "proposisjon",
+    "title": "Prop. 3 LS (2026–2027) - Petroleumsskattelovgivningen – teknisk revisjon — Videre behandling av saken",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-3-ls-20262027/id3178073/",
+    "published": "2026-10-16",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "5099df0f8d948889b21ec0a1db531a9e89bf080679c452d623dcf88cfed7070f",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Petroleumsskatteloven foreslås flyttet inn i skatteloven og skattebetalingsloven",
+      "what": "Regjeringen foreslår å oppheve petroleumsskatteloven som egen lov og flytte reglene til skatteloven og skattebetalingsloven. Forslaget er en rent teknisk opprydding uten tilsiktede endringer i hvordan olje- og gassvirksomhet skattlegges.",
+      "who": "Olje- og gasselskaper på norsk sokkel, skattemyndighetene og Oljeskattekontoret",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Lovrevisjonen omstrukturerer regelverket for petroleumsskatt, men har ingen tilsiktede materielle endringer og ingen provenyvirkning. Den berører først og fremst en avgrenset sektor og skatteforvaltningen.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -489,7 +1282,7 @@
     "source_hash": "e150e18cdadc84b15204b7d8313e765e8193e3953b28c1d35cc8116dfbca96ed",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om at alle finansselskaper må være med i godkjent klagenemd",
       "what": "Departementet sender på høring et forslag fra Finanstilsynet om at hele finanssektoren skal være tilsluttet en godkjent klagenemd for å løse tvister med forbrukere. Forslaget innebærer endringer i flere lover og forskrifter, også for tjenester der EØS-reglene ikke krever slik tilknytning.",
@@ -519,7 +1312,7 @@
     "source_hash": "e7329095a07b639919c4711e7c050ca0076401144b92a2d520840f1ab4b5d116",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Teknisk opprydding i forskriftene til petroleumsskatteloven sendes på høring",
       "what": "Finansdepartementet sender på høring et utkast der reglene i forskriftene til petroleumsskatteloven i hovedsak flyttes til Finansdepartementets forskrift til skatteloven. Forslaget er rent teknisk, og departementet legger til grunn at det ikke gir endrede skatteinntekter.",
@@ -549,7 +1342,7 @@
     "source_hash": "c9b9bc4f6445a6f904e8c6bbc014df994f7cae92f8a3ff8c90613ab45b85bc3c",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om enklere regler for eiendomsmeglere sendes på høring",
       "what": "Departementet sender på høring Finanstilsynets forslag om å forenkle eiendomsmeglingsloven og -forskriften. Blant annet foreslås det å fjerne plikten til å gi timepristilbud, begrense plikten til å skrive regning, lempe kravene ved utleiemegling og rapportere sjeldnere til Finanstilsynet.",
@@ -579,7 +1372,7 @@
     "source_hash": "70efb2b11be3ce270297f0967ab7e00e0cd09714693d49da09a7f66ba5145795",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om etiske regler for Oljefondet",
       "what": "Finansdepartementet sender på høring en utredning fra et utvalg som har vurdert det etiske rammeverket for Statens pensjonsfond utland (Oljefondet). Utredningen inneholder også forslag om endringer i sentralbankloven om unntak fra innsyn for enkelte saksdokumenter.",
@@ -590,6 +1383,35 @@
       ],
       "significance": "major",
       "significance_reason": "Gjelder de etiske retningslinjene for et av verdens største fond og mulige endringer i sentralbankloven, men er foreløpig bare et forslag på høring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3177598",
+    "stage": "horing",
+    "title": "Høring - forslag til endringer i utlendingsloven § 34 - utvidelse av antall år det kan gis midlertidig kollektiv beskyttelse",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsloven-34-utvidelse-av-antall-ar-det-kan-gis-midlertidig-kollektiv-beskyttelse/id3177598/",
+    "published": "2026-10-14",
+    "deadline": "2026-11-10",
+    "status": "closed",
+    "section": "",
+    "source_hash": "c1c5469b0b40a730afc5f574eb8b0a37c28ef808f876d59bc43d20a353409113",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forslag om lengre midlertidig beskyttelse for fordrevne i massefluktsituasjoner",
+      "what": "Departementet sender på høring et forslag om å utvide midlertidig kollektiv beskyttelse fra fem til totalt syv år, med tillatelse for ett år om gangen. De første fordrevne fra Ukraina kan dermed få fortsatt opphold til mars 2028. Departementet foreslår også at ny tillatelse etter syv år kan gi permanent oppholdstillatelse etter to år i stedet for tre, og at asylsøknaden kan settes i bero i inntil syv år.",
+      "who": "Fordrevne fra Ukraina og andre med kollektiv beskyttelse, utlendingsmyndighetene og kommunene",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget endrer utlendingsloven og påvirker oppholdsrett og veien til permanent opphold for mange tusen fordrevne.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -609,7 +1431,7 @@
     "source_hash": "8d1ff3f411019998643b4e0802678cf2fa45901a6c3023bc1b0bd8056c9f3679",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om å forlenge taket på kraftprisen i nettleien til 2027",
       "what": "Energidepartementet sender på høring et forslag om at nettselskapene også i 2027 kan bruke et tak på kraftprisen når energileddet i nettleien beregnes, med en kraftpris på minimum 45 øre per kWh. Departementet foreslår også at kravet om at energileddet skal dekke marginale tapskostnader i distribusjonsnettet settes til side ut 2027.",
@@ -639,7 +1461,7 @@
     "source_hash": "e3fe1e77455d84538890d30912609b30015c693f065657873407374175c861d9",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om endringer i reglene for stipend og lån i Lånekassen",
       "what": "Kunnskapsdepartementet sender på høring forslag om å unnta visse erstatningsutbetalinger fra behovsprøving av stipend, oppdatere utstyrsstipend til elever som også er lærlinger, og redusere omgjøringen fra lån til stipend etter fullført folkehøgskole. Endringene er foreslått å tre i kraft fra studieåret 2027–2028.",
@@ -664,21 +1486,51 @@
     "url": "https://www.regjeringen.no/no/dokumenter/horing-adgang-til-valutasikring-av-verdipapirfonds-investeringer-pa-andelsklasseniva/id3177055/",
     "published": "2026-10-12",
     "deadline": "2026-12-07",
-    "status": "open",
+    "status": "closed",
     "section": "",
-    "source_hash": "a594873926af9580eafdecbfd8ab1ac7337ff2b3e242ebb6eea33313bb228778",
+    "source_hash": "88a2efe47d2c45e5924732775fb2ee283e1281d2c8e53327eca5dc4d02d98103",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om valutasikring på andelsklassenivå i verdipapirfond",
       "what": "Finansdepartementet sender på høring et forslag fra Finanstilsynet om å endre en forskrift. Et verdipapirfond skal kunne ha andelsklasser med ulike vilkår for valutasikring av investeringene mot fondets basisvaluta, også når andelsklassene ikke har ulik utstedelsesvaluta.",
-      "who": "Forvaltningsselskaper for verdipapirfond, fondsandelseiere og andre høringsinstanser i finansnæringen",
+      "who": "Forvaltere av verdipapirfond, fondsspareres og andre høringsinstanser i finansbransjen",
       "topics": [
         "skatt-okonomi"
       ],
       "significance": "normal",
-      "significance_reason": "Reell forskriftsendring rettet mot fondsbransjen og fondssparere, men med begrenset effekt for folk flest.",
+      "significance_reason": "Forslaget gjelder en forskriftsendring rettet mot fondsbransjen og har begrenset direkte effekt for folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3176758",
+    "stage": "horing",
+    "title": "Høyring Forskrift om tilbakebetaling av utdanningslån og forskrift om godkjenning for utdanningsstøtte i Norge",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/hoyring-forskrift-om-tilbakebetaling-av-utdanningslan-forskrift-om-godkjenning-for-utdanningsstotte-i-norge/id3176758/",
+    "published": "2026-10-12",
+    "deadline": "2026-11-23",
+    "status": "closed",
+    "section": "",
+    "source_hash": "f39b87cc1a118752721ba71f3710d23c8c3f108031147bf0c1d61493c1fe2541",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endringer i regler om utdanningslån og godkjenning av utdanninger for støtte fra Lånekassen",
+      "what": "Kunnskapsdepartementet sender på høring forslag om at låntakere som måtte avbryte trafikkflygerutdanning i Norge på grunn av konkurs ved skolen, får slettet renter i tolv måneder. Departementet foreslår også å oppheve ordningen for godkjenning av nettskoler for utdanningsstøtte og å oppheve eldre forskrifter om tilbakebetaling.",
+      "who": "Låntakere hos Lånekassen, særlig trafikkflygerstudenter, samt nettskoler og andre utdanningsinstitusjoner",
+      "topics": [
+        "skole-barn",
+        "skatt-okonomi"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer for utdanningsstøtte som berører bestemte grupper av låntakere og skoler, med planlagt ikrafttredelse 1. januar 2027.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -698,7 +1550,7 @@
     "source_hash": "62b930a998628bcd1a764b14ac7c1da4aada4df40a2a5abc9ecfd9f2956bb3a7",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om å regulere lootbokser og lignende pengespill-elementer i dataspill",
       "what": "Departementet sender på høring en rapport fra Lotteri- og stiftelsestilsynet. Tilsynet foreslår at flere pengespill-lignende elementer i dataspill, som lootbokser der spilleren betaler uten å vite hva en får, skal omfattes av pengespilloven. Tre alternative modeller er skissert, og høringsfristen er 12. januar 2027.",
@@ -710,6 +1562,125 @@
       "significance": "major",
       "significance_reason": "Forslaget kan gi nye regler for hvordan mange dataspill kan selge og markedsføre tilfeldige gjenstander, og kan påvirke mange spillere og barn.",
       "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176790:styrer-og-utvalg-kommunal-og-distriktsdepartementet",
+    "stage": "statsrad",
+    "title": "Styrer og utvalg (Kommunal- og distriktsdepartementet): Utnevning av utredningsleder Ida Stenbråten Harildstad til avdelingsdirektør i Kommunal- og...",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-9.-oktober-2026/id3176790/",
+    "published": "2026-10-09",
+    "deadline": null,
+    "status": "published",
+    "section": "Styrer og utvalg",
+    "source_hash": "a357c6fddd0c25842fb0e34be72992f6fa3530d6e520d341535d511ab55f6cd0",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Ny avdelingsdirektør utnevnt i Kommunal- og distriktsdepartementet",
+      "what": "Regjeringen har i statsråd utnevnt utredningsleder Ida Stenbråten Harildstad til avdelingsdirektør i Kommunal- og distriktsdepartementet. Hun tiltrer fra det tidspunktet departementet bestemmer.",
+      "who": "Kommunal- og distriktsdepartementet og de ansatte der",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av en embetsperson i departementet, uten direkte følger for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176790:styrer-og-utvalg-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Styrer og utvalg (Justis- og beredskapsdepartementet): Oppnevning av seksjonssjef Ann Christin Rognmo Olsen som nytt medlem i Innstillingsrådet for dommere...",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-9.-oktober-2026/id3176790/",
+    "published": "2026-10-09",
+    "deadline": null,
+    "status": "published",
+    "section": "Styrer og utvalg",
+    "source_hash": "5a8c812724a6e309d39f1d87ab67910a6a7144fb90c806257d4ca8c5d8671361",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nye medlemmer oppnevnt til Innstillingsrådet for dommere",
+      "what": "I statsråd er det oppnevnt et nytt medlem og et nytt varamedlem til Innstillingsrådet for dommere. Perioden varer fra 1. november 2026 til og med 31. oktober 2030.",
+      "who": "Innstillingsrådet for dommere og de to som er oppnevnt, seksjonssjef Ann Christin Rognmo Olsen og assisterende statsforvalter Gunnar Ove Hæreid",
+      "topics": [
+        "justis-beredskap",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig oppnevning av medlemmer til et råd, uten direkte endring i regler for borgerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176790:andre-saker-utenriksdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Utenriksdepartementet): Utenriksdepartementet gis fullmakt til å meddele Stortinget de overenskomster som er inngått med fremmede stater eller...",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-9.-oktober-2026/id3176790/",
+    "published": "2026-10-09",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "3568f87f9db6c72c48206c2b1c97b4da22bb54ed0a8144c72913848b0da3bae7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Fullmakt om avtaler med andre stater og frihandelsavtale med Vietnam",
+      "what": "I statsråd er det gitt fullmakt til at Utenriksdepartementet kan melde fra til Stortinget om avtaler Norge har inngått med andre stater og internasjonale organisasjoner i 2023. Det er også bestemt at frihandelsavtalen mellom EFTA-statene og Vietnam skal undertegnes.",
+      "who": "Stortinget, næringsliv og virksomheter som handler med Vietnam, og myndigheter i EFTA-statene",
+      "topics": [
+        "utenriks-forsvar",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Saken gjelder undertegning av en frihandelsavtale som kan få betydning for handel med Vietnam, ved siden av en rutinemessig meddelelse til Stortinget.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176790:andre-saker-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Klima- og miljødepartementet): Forurensingsloven § 88 og § 74 fjerde ledd jf. § 3 andre ledd nr. 3. gis anvendelse for skip registrert i land...",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-9.-oktober-2026/id3176790/",
+    "published": "2026-10-09",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "be5dfb0d69c94b23643b48e9d8bdf496be2c19d59966d64a373b02aa29bff718",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forurensingsloven skal gjelde for skip fra land som er med i Nairobi-konvensjonen",
+      "what": "I statsråd er det fastsatt at enkelte bestemmelser i forurensingsloven (§ 88 og § 74 fjerde ledd) skal gjelde for skip registrert i land som er bundet av Nairobi-konvensjonen. Det gjelder med de begrensningene som følger av folkeretten eller avtaler med andre stater.",
+      "who": "Rederier og eiere av skip registrert i land som er med i Nairobi-konvensjonen, samt norske miljømyndigheter",
+      "topics": [
+        "klima-energi",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Smal teknisk avgjørelse som utvider anvendelsen av to lovbestemmelser til bestemte utenlandske skip, uten stor hverdagseffekt for folk flest.",
+      "uncertain": true,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
       "manual": false
@@ -728,7 +1699,7 @@
     "source_hash": "d2de44e2ed42a8863185a239a18fb805003779338dd35960c8ca797eb080b76f",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om nye regler for prisregulering av fjernvarme og sikring ved konkurs",
       "what": "Departementet sender på høring forslag om å videreføre dagens maksimalpris for fjernvarme, men med tydeligere regler om hvem som omfattes og hvordan prisen beregnes. Det foreslås også at tidsbegrensede avtaler som fastprisavtaler kan avvike fra reguleringen, en hjemmel for å prisregulere nærvarme og en ny regel om å sikre fjernvarmeleveransen hvis en konsesjonær går konkurs.",
@@ -739,6 +1710,1234 @@
       ],
       "significance": "major",
       "significance_reason": "Høringen gjelder endringer i energiloven og forskriften om prisregulering som kan påvirke prisene og leveransesikkerheten for mange fjernvarmekunder.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3175238",
+    "stage": "horing",
+    "title": "Høring - revidert forslag til forskrift om oppdragsgivers plikt til å sørge for lønnsvilkår på skip i tråd med landsomfattende tariffavtaler",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing2/id3175238/",
+    "published": "2026-10-08",
+    "deadline": "2026-11-19",
+    "status": "closed",
+    "section": "",
+    "source_hash": "d34e83e429ea0bac81fc064a525df2fd08e16af1557226c4a80be4b847b38c51",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Revidert forslag om lønnsvilkår for ansatte på skip som leverer tjenester til olje, havbruk og havenergi",
+      "what": "Departementet sender på høring et revidert forslag til forskrift om hvordan virksomheter innen petroleum, havbruk, havenergi og havbunnsmineraler skal sørge for at ansatte på skip får lønn i tråd med landsomfattende tariffavtaler. Endringene gjelder først og fremst §§ 1 og 2 og følger opp en tidligere høring fra 28. november 2025.",
+      "who": "Rettighetshavere og konsesjonærer i petroleum, havbruk, havenergi og havbunnsmineraler, rederier og sjøfolk på skip som leverer tjenester til dem",
+      "topics": [
+        "arbeid-trygd",
+        "naering-landbruk"
+      ],
+      "significance": "normal",
+      "significance_reason": "Gjelder konkrete regler for lønnsvilkår i bestemte næringer og for sjøfolk på skip, ikke bred påvirkning på hele befolkningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-utenriksdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Utenriksdepartementet): Utgiftskap.: 100-179",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "720343dcfbb96319723d0be053fb8a6ceeb4d58b5a110c80eaf90c14a0f459ea",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Budsjettvedtak for Utenriksdepartementets utgifts- og inntektskapitler",
+      "what": "I statsråd 25. september 2026 er det fastsatt et vedtak som gjelder Utenriksdepartementets budsjettkapitler: utgiftskapitlene 100–179 og inntektskapitlene 3100–3141. Kildeteksten oppgir ikke hva vedtaket gjør med kapitlene.",
+      "who": "Utenriksdepartementet og statlige virksomheter under utenriksområdet",
+      "topics": [
+        "utenriks-forsvar",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Kildeteksten nevner bare budsjettkapitler uten opplysninger om innhold, og saken framstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-statsministerens-kontor",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Statsministerens kontor): Meld. St. 4 (2026-2027)",
+    "ministry": "Statsministerens kontor",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "86c38afdf1c5a7e1deb1cee78cfdfaef091948cec31265ce36a5d8c1166a1094",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Melding til Stortinget om oppfølging av Stortingets anmodnings- og utredningsvedtak",
+      "what": "Regjeringen har i statsråd vedtatt å legge fram en melding til Stortinget om hvordan den har fulgt opp anmodnings- og utredningsvedtak fra stortingssesjonen 2025–2026. Meldingen hører til den årlige oversikten over rikets tilstand og styring.",
+      "who": "Stortinget og regjeringen, indirekte alle som følger med på statens styring",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Meldingen er en årlig, rutinepreget oversikt over oppfølging av Stortingets vedtak, uten nye regler for borgerne, men den er en stortingsmelding.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-samferdselsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Samferdselsdepartementet): Utgiftskap.: 1300-1370",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "d9a3661bd0455886b2457bf5b944a6e84e714e314a732c1900c89a016488f42b",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsrådsvedtak om budsjettkapitler for samferdsel offentliggjort",
+      "what": "Regjeringen har vedtatt og offentliggjort en sak fra Samferdselsdepartementet som gjelder utgiftskapitlene 1300–1370 og inntektskapitlene 4300–4358, 5641 og 5672 i statsbudsjettet. Kildeteksten sier ikke hva vedtaket konkret innebærer.",
+      "who": "Samferdselsdepartementet og virksomheter under samferdselsbudsjettet",
+      "topics": [
+        "bolig-samferdsel",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare til budsjettkapitler uten å beskrive konkrete endringer, så saken fremstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-naerings-og-fiskeridepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Nærings- og fiskeridepartementet): Utgiftskap.: 900–956, 2421, 2426, 2429, 2440, 2460, 2540",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "3522eb41d2bfa348a64371c0468e5a20254ae11a7b350a2545869e8ca0da62da",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for Nærings- og fiskeridepartementet",
+      "what": "I statsråd er det fastsatt vedtak som gjelder budsjettkapitler for Nærings- og fiskeridepartementet, både utgifter og inntekter. Kildeteksten lister bare opp kapittelnumre og sier ikke hva vedtaket går ut på.",
+      "who": "Statlige virksomheter og næringer under Nærings- og fiskeridepartementets ansvarsområde",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare til budsjettkapitler uten opplysninger om innhold eller konkrete endringer. Det ser ut som en rutinemessig budsjettmessig forvaltningssak.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-landbruks-og-matdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Landbruks- og matdepartementet): Utgiftskap.: 1100-1161",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "f71e451e6eba6ff4a857e848ceb226d80deebbca1e8beb8b2718ccd00abf2ebe",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for landbruk og mat fra statsråd 25. september 2026",
+      "what": "Regjeringen har offentliggjort et vedtak i statsråd som gjelder budsjettkapitler under Landbruks- og matdepartementet. Kildeteksten nevner bare kapittelnumre for utgifter (1100-1161) og inntekter (4100-4150, 5576, 5652), uten å si hva vedtaket innebærer.",
+      "who": "Landbruks- og matdepartementet og virksomheter under departementet; landbruks- og matnæringen indirekte",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser kun budsjettkapitler uten opplysninger om konkrete endringer, så det ser ut som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-kunnskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Kunnskapsdepartementet): Utgiftskap.: 200-289 og 2410",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "d6129c48df8cd3ca11fac59d02aa968409ef39b08c410fa5ff9b1337bdc5cb02",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsrådsvedtak om budsjettkapitler for utdanning og forskning",
+      "what": "Fra statsråd 25. september 2026 er det offentliggjort et vedtak fra Kunnskapsdepartementet. Kildeteksten nevner bare hvilke budsjettkapitler vedtaket gjelder: utgiftskapitlene 200–289 og 2410, og inntektskapitlene 3200–3288, 5310 og 5617.",
+      "who": "Kunnskapsdepartementet og virksomheter under departementets budsjett",
+      "topics": [
+        "skatt-okonomi",
+        "skole-barn"
+      ],
+      "significance": "minor",
+      "significance_reason": "Kildeteksten oppgir bare budsjettkapitler uten å si hva vedtaket går ut på, så det fremstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-kultur-og-likestillingsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Kultur- og likestillingsdepartementet): Utgiftskap.: 300-353",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "f8e18c35ca7b3c591b78bd0a990747145afc26f4335bc67b9d50826d4f1aa356",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for kultur og likestilling publisert fra statsråd",
+      "what": "Fra statsråd 25. september 2026 er det offentliggjort et vedtak for Kultur- og likestillingsdepartementet. Kildeteksten nevner bare budsjettkapitlene det gjelder: utgiftskapitlene 300–353 og inntektskapitlene 3320–3350 og 5568.",
+      "who": "Kultur- og likestillingsdepartementet og virksomheter under statsbudsjettets kultur- og likestillingskapitler",
+      "topics": [
+        "skatt-okonomi",
+        "kultur-digitalt"
+      ],
+      "significance": "minor",
+      "significance_reason": "Kildeteksten oppgir bare budsjettkapitler uten opplysninger om innholdet, så saken fremstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-kommunal-og-distriktsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Kommunal- og distriktsdepartementet): Utgiftskap.: 500-595 og 2412",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "28053c77558dd8272c391cea3f474b1bed7b993ab2ff0931f879c9616db07186",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsrådsvedtak om budsjettkapitler under Kommunal- og distriktsdepartementet",
+      "what": "I statsråd 25. september 2026 er det fattet et vedtak som gjelder utgifts- og inntektskapitler i statsbudsjettet under Kommunal- og distriktsdepartementet. Kildeteksten oppgir bare kapittelnumrene og ikke hva som konkret er vedtatt.",
+      "who": "Statlige budsjettmyndigheter og kommunesektoren",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten gir bare en oversikt over budsjettkapitler uten opplysninger om konkrete endringer, så saken fremstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-klima-og-miljodepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Klima- og miljødepartementet): Utgiftskap.: 1400-1482",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "297efc868cacf11b43e1f7f90f4d6b65c96dd75e82b4106b7e3ef2fb10d1b5e7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Budsjettkapitler for Klima- og miljødepartementet i statsråd",
+      "what": "I statsråd 25. september 2026 er det offentliggjort et vedtak som gjelder Klima- og miljødepartementets budsjettkapitler: utgiftskapitlene 1400–1482 og inntektskapitlene 4400–4481 og 5578. Kildeteksten sier ikke noe om hva vedtaket innebærer.",
+      "who": "Klima- og miljødepartementet og statlige virksomheter som får penger over disse budsjettkapitlene",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Kildeteksten nevner bare kapittelnumre uten innhold. Saken ser ut som rutinemessig budsjettforvaltning, og det går ikke an å si noe om konkrete virkninger.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-justis-og-beredskapsdepartementet-2",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Justis- og beredskapsdepartementet): Svalbardbudsjettet",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "4cb988575bfd584b51eda30635acbf5994ca34ab56110a4c750d62b3d2fbc572",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Svalbardbudsjettet er behandlet i statsråd",
+      "what": "Regjeringen har i statsråd 25. september 2026 behandlet Svalbardbudsjettet. Kildeteksten gir ingen opplysninger om innholdet, beløp eller endringer i budsjettet.",
+      "who": "Svalbard og statlige virksomheter som får midler over budsjettet",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Svalbardbudsjettet er en årlig budsjettsak for Svalbard, men kildeteksten gir ikke grunnlag for å vurdere konkrete endringer.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-justis-og-beredskapsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Justis- og beredskapsdepartementet): Utgiftskap.: 61, 400-491",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "d46bae1b106a326d5f4e376103859bad7fe0493945c91786fd8dd94aae95bd5a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak i statsråd om budsjettkapitler under Justis- og beredskapsdepartementet",
+      "what": "Det er offentliggjort et statsrådsvedtak fra 25. september 2026 fra Justis- og beredskapsdepartementet. Kildeteksten nevner bare utgiftskapitlene 61 og 400–491 og inntektskapitlene 3400–3490 i statsbudsjettet, uten å si hva vedtaket går ut på.",
+      "who": "Justis- og beredskapsdepartementet og virksomheter under det, som politi, domstoler og kriminalomsorg. Kildeteksten sier ikke hvem som berøres konkret.",
+      "topics": [
+        "justis-beredskap",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare budsjettkapittelnumre, og innholdet i vedtaket er ukjent. Det ser ut som en rutinemessig budsjettmessig forvaltningssak.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-helse-og-omsorgsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Helse- og omsorgsdepartementet): Utgiftskap.: 700-783 og 2711-2790",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "a979d280dfc7d02c2b245ec2a499ae8d4cab90a60f5360414248ba3b93b7a3b2",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for helse- og omsorgsområdet",
+      "what": "I statsråd 25. september 2026 er det fattet et vedtak som gjelder Helse- og omsorgsdepartementets utgiftskapitler 700–783 og 2711–2790, og inntektskapitlene 3700–3748, 5572 og 5631. Kildeteksten sier ikke hva vedtaket innebærer.",
+      "who": "Helse- og omsorgssektoren og statsbudsjettet. Teksten sier ikke hvem som direkte berøres.",
+      "topics": [
+        "helse-omsorg",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare til budsjettkapitler uten opplysninger om innhold eller endringer, så det ser ut som en rutinemessig budsjettmessig kunngjøring.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-forsvarsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Forsvarsdepartementet): Utgiftskap.: 1700-1791",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "62b2e7fde0d09e51daf47b0a24127437a595f3af8e22f8d12b5cc8de135c0148",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for Forsvarsdepartementet offentliggjort",
+      "what": "Regjeringen har vedtatt i statsråd en sak som gjelder Forsvarsdepartementets budsjettkapitler for utgifter (1700–1791) og inntekter (4700–4799 og 5645). Kildeteksten sier ikke hva som konkret er vedtatt eller endret.",
+      "who": "Forsvarsdepartementet og forsvarssektoren",
+      "topics": [
+        "utenriks-forsvar",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten oppgir bare budsjettkapitler uten opplysninger om innhold, og ser ut som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Finansdepartementet): Utgiftskap.: 20-55, 1600-1651",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "8cefb4b1b313d41bfad4040bba6822c993bdf650acc7b7ea0ec01852391d41fc",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringen har vedtatt budsjettkapitler for Finansdepartementets område",
+      "what": "I statsråd 25. september 2026 er det fastsatt vedtak om utgifts- og inntektskapitler i statsbudsjettet for Finansdepartementet. Kildeteksten oppgir bare kapittelnumre og ikke innholdet i vedtaket eller beløp.",
+      "who": "Staten og statlige virksomheter under Finansdepartementet",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Vedtaket gjelder statsbudsjettets kapitler, men teksten sier ikke hva som er endret, så virkningen for borgere kan ikke vurderes.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-energidepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Energidepartementet): Utgiftskap.: 1800, 1810, 1820, 1825, 1850 og1860",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "117b1498eb0b4a5f946000896d7f64398b1458a187fed33c94199a3a3e7d9cfd",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsrådsvedtak om budsjettkapitler for energi- og vassdragsforvaltning",
+      "what": "I statsråd er det fastsatt vedtak fra Energidepartementet som gjelder flere kapitler i statsbudsjettet, både utgifts- og inntektskapitler. Kildeteksten oppgir bare kapittelnumrene og sier ikke hva vedtaket går ut på i detalj.",
+      "who": "Energidepartementet og statlige etater under departementet",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare til budsjettkapitler uten opplysninger om endringer som påvirker borgere direkte; fremstår som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-digitaliserings-og-forvaltningsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Digitaliserings- og forvaltningsdepartementet): Utgiftskap.: 1, 1500-1567, 2445",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "f2af3d06f1c0aae64c5ab9973a69cd606edf719c7d9a88cf6f69749953e937a6",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for Digitaliserings- og forvaltningsdepartementet",
+      "what": "I statsråd 25. september 2026 er det fattet et vedtak som gjelder budsjettkapitler under Digitaliserings- og forvaltningsdepartementet. Kildeteksten nevner bare utgiftskapitlene 1, 1500–1567 og 2445 og inntektskapitlene 4500–4567, 5579 og 5607, uten å si hva vedtaket går ut på.",
+      "who": "Departementet og statlige virksomheter under det; ingen direkte effekt som kan beskrives for borgere",
+      "topics": [
+        "forvaltning",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare til budsjettkapitler og ser ut som rutinemessig budsjettforvaltning uten beskrevne endringer for borgerne.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-barne-og-familiedepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Barne- og familiedepartementet): Utgiftskap.: 800-883, 2530, 2531",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "7ef2c0e3f2d3aa9878c5602becf574926c85451a060e558b6e7a7d4cf12a2f8e",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettrammer for barne- og familiesaker i statsråd",
+      "what": "I statsråd 25. september 2026 er det gjort et vedtak som gjelder Barne- og familiedepartementets budsjettkapitler for utgifter og inntekter. Kildeteksten oppgir bare kapittelnumrene og sier ikke hva vedtaket innebærer i praksis.",
+      "who": "Barne- og familiedepartementet og virksomheter under det. Hvem som berøres i praksis, går ikke fram av teksten.",
+      "topics": [
+        "skatt-okonomi",
+        "skole-barn"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten oppgir bare budsjettkapitler uten noen beskrivelse av endringer, og ser ut som rutinemessig budsjettforvaltning.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-25-september-2026-offentliggjores-na-folgende-vedtak-arbeids-og-inkluderingsdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak: (Arbeids- og inkluderingsdepartementet): Utgiftskap.: 600-672, 2470, 2541-2542, 2620-2686",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 25. september 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "d58d1e2ae9c1315f60ffbbc6b170b7ff79c96edf039c81cfbf026574c61bd4ad",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Vedtak om budsjettkapitler for arbeid, trygd og inkludering",
+      "what": "Regjeringen har offentliggjort et statsrådsvedtak fra 25. september 2026 fra Arbeids- og inkluderingsdepartementet. Kildeteksten lister bare opp budsjettkapitler for utgifter og inntekter, uten å si hva vedtaket går ut på.",
+      "who": "Ikke oppgitt i kildeteksten. Gjelder budsjettområder under Arbeids- og inkluderingsdepartementet.",
+      "topics": [
+        "arbeid-trygd",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Teksten viser bare en liste med budsjettkapitler og ser ut som rutinemessig budsjettforvaltning uten beskrevne endringer.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3176452:fra-statsrad-2-oktober-2026-offentliggjores-na-folgende-vedtak-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Fra statsråd 2. oktober 2026 offentliggjøres nå følgende vedtak: (Finansdepartementet): Prop. 1 S (2026–2027)",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-7.-oktober-2026-budsjettforslag-2027/id3176452/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "Fra statsråd 2. oktober 2026 offentliggjøres nå følgende vedtak:",
+    "source_hash": "88c9bdffc17152478c1d6f1e8450819f8c87a208d3bcd7b07ff628ceea857140",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringens forslag til statsbudsjett for 2027 er lagt frem",
+      "what": "Regjeringen har lagt frem forslaget til statsbudsjett for 2027 (Prop. 1 S), sammen med forslag til skatter og avgifter (Prop. 1 LS) og nasjonalbudsjettet for 2027 (Meld. St. 1). Dokumentene viser hvordan regjeringen foreslår å bruke og samle inn penger neste år.",
+      "who": "Alle innbyggere, kommuner, næringsliv og offentlige virksomheter",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Statsbudsjettet og forslag om skatter og avgifter påvirker økonomien og offentlige tjenester for hele befolkningen, og er en av de viktigste sakene på Stortinget hvert år.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3176120",
+    "stage": "proposisjon",
+    "title": "Prop. 1 LS (2026–2027) - Skatter og avgifter 2027 — Opprinnelig utgave og rettebrev",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-ls-20262027/id3176120/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "b450ed198dc4b045fa373f6b4377d56c28829161314093104efb3be09bcbbce3",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringens forslag til skatter og avgifter for 2027",
+      "what": "Regjeringen legger fram forslag til skatte- og avgiftsopplegg for 2027 i en proposisjon til Stortinget. Forslagene omfatter blant annet skattesatser, trinnskatt, formuesskatt, særavgifter, tiltak mot misbruk av Skattefunn, utvidelse av aksjesparekonto og nye regler for privat bruk av firmabil.",
+      "who": "Alle skattebetalere, lønnstakere, bilister, selskaper og næringsdrivende, blant annet i havbruk og fiskeri",
+      "topics": [
+        "skatt-okonomi",
+        "naering-landbruk"
+      ],
+      "significance": "major",
+      "significance_reason": "Den årlige skatte- og avgiftsproposisjonen setter satser og regler som påvirker nesten alle borgere og store deler av næringslivet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3176084",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Kultur- og likestillingsdepartementet — Utgiftskapitler: 300–353 Inntektskapitler: 3320–3350 og 5568",
+    "ministry": "Kultur- og likestillingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3176084/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "f63e6ff3dd3f29d1363036478c5b075dc8347cd1e561959b44252a21f87f55b3",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: 28,1 milliarder kroner til kultur, frivillighet, medier og likestilling",
+      "what": "Regjeringen foreslår et budsjett på 28,1 milliarder kroner for 2027 under Kultur- og likestillingsdepartementet, en økning på om lag 946 millioner kroner (3,5 prosent). Forslaget styrker blant annet mediestøtten, filmfeltet, dans, Norsk kulturfond og momskompensasjon til frivillige organisasjoner, og NRK får videreført 8 milliarder kroner.",
+      "who": "Kulturinstitusjoner, kunstnere, frivillige organisasjoner, idretten, medier, NRK, filmbransjen og personer som berøres av likestillingsarbeid",
+      "topics": [
+        "kultur-digitalt",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Dette er det årlige budsjettforslaget for hele kultur-, frivillighets-, medie- og likestillingsfeltet, med store bevilgninger og prioriteringer som berører mange.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175738",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - Statsbudsjettet (Gul bok) — Videre behandling av saken",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "9a4ce9cb6f7c99f3769639a1ec34664364b75c28503733f869cbac4d07f03963",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringen legger frem statsbudsjettet for 2027",
+      "what": "Regjeringen foreslår statsbudsjettet for 2027 med en bruk av oljefondsmidler på 608,4 mrd. kroner. Forslaget inneholder blant annet mer til forsvar og beredskap, 6,4 mrd. kroner lavere inntektsskatt, videreføring av Norgespris og strømstønad, og mer til sykehus og kommuner.",
+      "who": "Alle innbyggere, kommuner, sykehus, familier med barn, strømkunder og forsvarssektoren",
+      "topics": [
+        "skatt-okonomi",
+        "utenriks-forsvar"
+      ],
+      "significance": "major",
+      "significance_reason": "Statsbudsjettet er den viktigste årlige økonomiske proposisjonen og påvirker skatt, velferd, forsvar og kommuneøkonomi for alle borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175722",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Forsvarsdepartementet — Utgiftskapitler: 1700–1791 Inntektskapitler: 4700–4799 og 5645",
+    "ministry": "Forsvarsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175722/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "77921388ccf6ba7184d50f676c08dc39728d7f45b8c4ee8511085ef0a512f8cb",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Forsvarsbudsjettet for 2027: Regjeringen foreslår 6,5 milliarder kroner mer til Forsvaret",
+      "what": "Regjeringen foreslår budsjettet for Forsvarsdepartementet for 2027. Det inkluderer 6,5 milliarder kroner ekstra til langtidsplanen for forsvarssektoren, videre opptrapping av personell, materiell, eiendom og beredskap, og fortsatt militær støtte til Ukraina.",
+      "who": "Forsvaret, ansatte, vernepliktige og reservister, forsvarsindustrien, Ukraina og hele befolkningen gjennom statsbudsjettet",
+      "topics": [
+        "utenriks-forsvar",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årlig budsjettproposisjon for hele forsvarssektoren med store bevilgninger og en betydelig opptrapping i en alvorlig sikkerhetspolitisk situasjon.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175670",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Arbeids- og inkluderingsdepartementet — Utgiftskapittel: 600–672, 2470, 2541–2542, 2620–2686 Inntektskapittel: 3605–3672, 5470, 5701–5705",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175670/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "428e3e5d7387b94593dccb02da917d5f4aedd5c58c5754f0d0cf24c7ae513a3e",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Forslag til budsjett for arbeid, inkludering og velferd",
+      "what": "Regjeringen foreslår budsjettet for 2027 for Arbeids- og inkluderingsdepartementet. Det omfatter blant annet Nav, arbeidsmarkedstiltak, dagpenger, sykepenger, uføretrygd, pensjon, integrering og arbeidsmiljø.",
+      "who": "Alle som mottar trygd, pensjon eller dagpenger, arbeidssøkere, lønnstakere, arbeidsgivere, innvandrere og kommuner",
+      "topics": [
+        "arbeid-trygd",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Budsjettproposisjonen fastsetter store utgiftsposter til trygd, pensjon, Nav og integrering som berører svært mange borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175636",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Utenriksdepartementet — Utgiftskapitler: 100–179 Inntektskapitler: 3100–3141",
+    "ministry": "Utenriksdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175636/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "171bc1d97f7c90bd68bb3b750cb468eb73176de605154df09314e0e4446dc963",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringens forslag til penger til utenrikstjenesten og bistand",
+      "what": "Regjeringen foreslår budsjettet for 2027 for Utenriksdepartementet, som dekker utenrikstjenesten, bistand og humanitær hjelp. Blant forslagene er et nytt mål om 30 milliarder kroner i året til klimafinansiering innen 2035, mer penger til eksportkontroll og sanksjoner og en styrking av Norfund.",
+      "who": "Utenrikstjenesten, mottakere av norsk bistand, humanitære organisasjoner, næringslivet og norske borgere i utlandet",
+      "topics": [
+        "utenriks-forsvar",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Dette er det årlige budsjettforslaget for hele utenriks- og bistandsområdet. Det legger store beløp og viktige prioriteringer for Norges rolle internasjonalt.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175616",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Klima- og miljødepartementet — Utgiftskapitler: 1400–1482 Inntektskapitler: 4400–4481 og 5578",
+    "ministry": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175616/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "bf7d238b16fe7538720302ad555c8491bfcce93302cbd7de7ac9c9f5d74ac1bb",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringens budsjettforslag for klima og miljø i 2027",
+      "what": "Regjeringen foreslår for Stortinget hvordan pengene under Klima- og miljødepartementet skal brukes i 2027, blant annet til klimatiltak, naturmangfold, forurensning, kulturmiljø, polarområdene og internasjonalt klimaarbeid. Forslaget har også et vedlegg, «Grønn bok», som viser status og plan for å nå klimamålene for 2030, 2035 og 2050.",
+      "who": "Hele befolkningen, kommuner, næringsliv, miljøforvaltningen og frivillige organisasjoner",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Statsbudsjettet for et helt departementsområde som styrer nasjonal klima- og miljøpolitikk og berører mange borgere og sektorer.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175417",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - Svalbardbudsjettet — Vidare behandling av saka",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop2.-1-s-20262027/id3175417/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "de2bfefc01d1e8deaeb41b450fd0503781288c38dc02496f34df10406f2fe2e7",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringa foreslår budsjett for Svalbard i 2027",
+      "what": "Regjeringa foreslår eit eige svalbardbudsjett for 2027 med pengar til administrasjon, Longyearbyen lokalstyre og energistøtte. Mellom anna vil ho auke løyvinga til lokalstyret med 16,7 mill. kroner og til Svalbard Energi AS med 33,7 mill. kroner for å halde fram med lågare straumpris.",
+      "who": "Innbyggjarane i Longyearbyen og andre samfunn på Svalbard, Longyearbyen lokalstyre, Sysselmeisteren og næringsliv og organisasjonar på øygruppa",
+      "topics": [
+        "skatt-okonomi",
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Årleg budsjettproposisjon som gjeld ein avgrensa region, men som set ramma for offentleg drift og satsingar på Svalbard, blant anna energipris, bustadar og beredskap.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175360",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Justis- og beredskapsdepartementet — Utgiftskapittel: 61, 400-491 Inntektskapittel: 3400-3490",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175360/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "8463543ac051cdbe7c2ed80df2af46bf57b699cd8b6efe22dc88f8905987041b",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Budsjettforslag 2027 for justis og beredskap: barnekriminalitet, kriminelle nettverk og beredskap",
+      "what": "Regjeringen foreslår budsjettet for justis- og beredskapssektoren i 2027. Fire hovedsatsinger er innsats mot barne- og ungdomskriminalitet, kamp mot kriminelle nettverk, styrket beredskap og kontrollert innvandring. Blant forslagene er 119,8 millioner kroner mot barne- og ungdomskriminalitet, 500 millioner til digitalisering av politiet og 246,1 millioner i oppstartsmidler til nytt Oslo fengsel.",
+      "who": "Politiet, domstolene, kriminalomsorgen, konfliktrådet, utlendingsforvaltningen, barn og unge i risiko og befolkningen generelt",
+      "topics": [
+        "justis-beredskap",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Statsbudsjettet for hele justis- og beredskapssektoren, med store bevilgninger til politi, fengsler, beredskap og innvandringsforvaltning som berører mange borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175333",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Samferdselsdepartementet — Utgiftskapitler: 1300 – 1370 Inntektskapitler: 4300 – 4358, 5641 og 5672",
+    "ministry": "Samferdselsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175333/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "6f85d7c6b5c7ba68b914c7b00a23d9dae2061a90e6663f2b377d7ade17f3282a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringen foreslår 105 mrd. kroner til samferdsel",
+      "what": "Regjeringen foreslår å bruke om lag 105 mrd. kroner på samferdsel i 2027, mest til riksveg og jernbane. Forslaget viderefører reduserte priser på kollektivtransport, styrker digital sikkerhet på vegnettet og legger om kjøpet av posttjenester med mindre hyppig postlevering.",
+      "who": "Reisende, bilister og togpassasjerer, fylkeskommuner, byområder, Posten og mottakere av post",
+      "topics": [
+        "bolig-samferdsel",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årlig budsjettproposisjon for hele samferdselssektoren med store bevilgninger og merkbare endringer for mange, blant annet postlevering og kollektivpriser.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175316",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Helse- og omsorgsdepartementet — Utgiftskapitler: 700–783 og 2711–2790 Inntektskapitler: 3700–3748, 5572 og 5631",
+    "ministry": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175316/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "ab13e4f982612a5d095c4cecf2a6eb72e0d68a858cdb87270da0d48c9186a374",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringen foreslår penger til helse og omsorg",
+      "what": "Regjeringen foreslår budsjettet for 2027 for helse- og omsorgstjenestene. Blant forslagene er 2,6 milliarder kroner mer til sykehusene, flere heldøgns omsorgsplasser i Eldreløftet, mer til psykisk helse og gratis RS-virus-beskyttelse for spedbarn.",
+      "who": "Pasienter, eldre, spedbarnsfamilier, kommuner, sykehus og helsepersonell",
+      "topics": [
+        "helse-omsorg",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årsbudsjettet for hele helse- og omsorgssektoren, som berører sykehus, eldreomsorg, psykisk helse og folkehelse for mange innbyggere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175298",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Digitaliserings- og forvaltningsdepartementet — Utgiftskapittel: 1, 1500–1567, 2445 Inntektskapittel: 4500–4567, 5579, 5607",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175298/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "2d98e86aeca3a82ce6b9616a8e5b1ef2f3fef22426c248f0211137d8675c2741",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Digitalisering og forvaltning",
+      "what": "Regjeringen foreslår budsjett for 2027 for Digitaliserings- og forvaltningsdepartementet. Det omfatter digitalisering, fornying av offentlig sektor, statsforvaltarane, statlige bygg, personvern, elektronisk kommunikasjon og Kongehuset.",
+      "who": "Innbyggere, kommuner, statlige virksomheter og statsansatte",
+      "topics": [
+        "forvaltning",
+        "kultur-digitalt"
+      ],
+      "significance": "major",
+      "significance_reason": "Årlig budsjettproposisjon til Stortinget som gjelder store deler av offentlig sektor og digitale tjenester for befolkningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175272",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Landbruks- og matdepartementet — Utgiftskapittel: 1100–1161 Inntektskapittel: 4100–4150, 5576, 5652",
+    "ministry": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175272/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "292bb7d736abda5aa5dbfe9cd1bc7735d30f9a344da4e4f17391071e19f3dbcd",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringen foreslår budsjett for landbruk og mat",
+      "what": "Regjeringen foreslår budsjettet for Landbruks- og matdepartementet for 2027. Forslaget omfatter blant annet jordbruksavtalen (anslått 33,4 mrd. kroner i 2027), 20 mill. kroner mer til Mattilsynet for oppfølging av EØS-avtalen og 15 mill. kroner til tiltak mot konflikt mellom reindrift og jordbruk.",
+      "who": "Bønder, reindriftsutøvere, skogeiere, matprodusenter, Mattilsynet og forbrukere",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Dette er det årlige budsjettforslaget for hele landbruks- og matsektoren, med store bevilgninger til jordbruket, matberedskap og matsikkerhet.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175217",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Finansdepartementet — Utgiftskapittel: 20–55 og 1600–1651 Inntektskapittel: 3024–3051, 4600–4620, 5341, 5351, 5580, 5600, 5605, 5692–5693",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175217/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "c018eef6ac8abc296bb9786e197e988bc7c68def81d3718944eaeaa828385039",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringen foreslår budsjett for Finansdepartementets område",
+      "what": "Regjeringen foreslår utgifter og inntekter for 2027 under Finansdepartementet, blant annet Stortinget, skatte- og tolletaten, Statistisk sentralbyrå og renter på statsgjeld. Samlede utgifter foreslås til om lag 150,9 mrd. kroner, en økning på 1,9 prosent fra 2026.",
+      "who": "Stortinget og regjeringen, skatte-, toll- og statistikketater, Finanstilsynet og i praksis alle skattebetalere",
+      "topics": [
+        "skatt-okonomi",
+        "forvaltning"
+      ],
+      "significance": "major",
+      "significance_reason": "Budsjettproposisjonen fastsetter statens utgifter og inntekter for 2027 for et bredt område, inkludert skatteetaten, statsgjeld og Stortinget.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175192",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Kommunal- og distriktsdepartementet — Utgiftskapittel: 500–595 og 2412 Inntektskapittel: 3500–3595, 5312, 5615, 5616 og 5635",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175192/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "85aba11724003968a66c563aab6b11f35594ab54e274b2466450935b6663f99a",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringen foreslår penger til kommuner, bolig og distrikter",
+      "what": "Regjeringen foreslår budsjettet for 2027 for Kommunal- og distriktsdepartementet. Forslaget omfatter 3,2 mrd. kroner mer i frie inntekter til kommunesektoren, en låneramme på 34 mrd. kroner til Husbanken og et nytt bolig- og bygningsdirektorat fra 1. januar 2027.",
+      "who": "Kommuner og fylkeskommuner, boligsøkere og leietakere, byggenæringen og innbyggere i distriktene og Nord-Norge",
+      "topics": [
+        "skatt-okonomi",
+        "bolig-samferdsel"
+      ],
+      "significance": "major",
+      "significance_reason": "Hovedbudsjettet for kommunesektoren, bolig og distriktspolitikk påvirker kommuneøkonomi og tjenester over hele landet, og foreslår en omorganisering av boligforvaltningen.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175167",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Nærings- og fiskeridepartementet — Utgiftskapitler: 900 – 956, 2421, 2426, 2429, 2440, 2460, 2540 Inntektskapitler: 3900 – 3951, 5325, 5326, 5329, 5440, 5460, 5574, 5612, 5613, 5625, 5626, 5629, 5656 og 5685",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175167/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "cb56d853fe27fdeaebda770e1dbd37d6ef182be24a3471879fa83620fa5daaac",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringens forslag for nærings- og fiskeripolitikken",
+      "what": "Regjeringen foreslår budsjettet for 2027 for Nærings- og fiskeridepartementet. Det omfatter blant annet 2,5 mrd. kroner til Innovasjon Norge, 395 mill. kroner til eksportfremme under navnet Business Norway, avvikling av Miljøteknologiordningen og ett års pause i nye tildelinger fra Grønn plattform.",
+      "who": "Næringslivet, fiskeri- og havbruksnæringen, maritim sektor, kystsamfunn og statlige virkemiddelaktører",
+      "topics": [
+        "naering-landbruk",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årlig budsjettproposisjon (Prop. 1 S) med store bevilgninger og endringer i virkemidler som angår mange næringer og kystsamfunn.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175106",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Kunnskapsdepartementet — Utgiftskapittel: 200–289 og 2410 Inntektskapittel: 3200–3288, 5310 og 5617",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175106/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "813f3a780bf4d41216f49677f5c2e85245aad6e1cdd06b36794e08ffcbafe5b4",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringens budsjettforslag for 2027 for utdanning og forskning",
+      "what": "Regjeringen foreslår statsbudsjettet for 2027 for Kunnskapsdepartementets område: grunnopplæring, barnehager, fagskoler, universiteter og høgskoler, forskning og utdanningsstøtte gjennom Lånekassen. Forslaget er en proposisjon som Stortinget skal behandle og vedta.",
+      "who": "Barn og elever, barnehager, skoler, studenter, lærere, universiteter og høgskoler, forskningsmiljøer og kommuner",
+      "topics": [
+        "skole-barn",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Det årlige budsjettforslaget for hele utdanningssektoren og forskning angår svært mange borgere og store summer. Stortinget skal vedta det.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175070",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Energidepartementet — Utgiftskapittel: 1800, 1810, 1820, 1825, 1850 og 1860 Inntektskapittel: 4800, 4810, 4820, 4860 og 5582",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175070/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "c3a03899464ae986dafd476a3f352c1c855ea0d53b249651ea34e56513f8d4f1",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027: Regjeringens forslag til budsjett for Energidepartementet",
+      "what": "Regjeringen foreslår hvordan pengene skal brukes i 2027 på energiområdet: olje og gass, kraft og strømnett, CO2-håndtering, havvind, flom- og skredsikring og sikkerhet til havs. Forslaget legger også fram status og mål for energipolitikken.",
+      "who": "Befolkningen og strømkunder, petroleums- og kraftnæringen, kommuner, forskningsmiljøer og statlige etater som NVE og Sokkeldirektoratet",
+      "topics": [
+        "klima-energi",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årlig budsjettproposisjon som gjelder store deler av energipolitikken, strømstøtte, Noregspris, kraftnett og petroleumsvirksomhet og skal vedtas av Stortinget.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3175032",
+    "stage": "proposisjon",
+    "title": "Prop. 1 S (2026–2027) - For budsjettåret 2027 under Barne- og familiedepartementet — Utgiftskapittel: 800–883, 2530, 2531 Inntektskapittel: 3841–3883, 5706",
+    "ministry": "Barne- og familiedepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175032/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "77be184a29c74b7f1522c3ca3932bfe3b490993106399cd3bcf43282f315a073",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Statsbudsjettet 2027 for barn, familie, barnevern, forbrukarar og trussamfunn",
+      "what": "Regjeringa foreslår budsjettet for 2027 for Barne- og familiedepartementet. Det omfattar familieordningar som barnetrygd og kontantstøtte, barnevern, innsats mot barne- og ungdomskriminalitet, forbrukarpolitikk og støtte til Den norske kyrkja og andre trussamfunn.",
+      "who": "Barnefamiliar, barn og unge, barnevernet, kommunar, forbrukarar og trus- og livssynssamfunn",
+      "topics": [
+        "skole-barn",
+        "skatt-okonomi"
+      ],
+      "significance": "major",
+      "significance_reason": "Årleg budsjettproposisjon til Stortinget som styrer store løyvingar til familieordningar, barnevern og forbrukarpolitikk og påverkar mange innbyggjarar.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "meldst:3176102",
+    "stage": "melding",
+    "title": "Meld. St. 4 (2026–2027) - Anmodnings- og utredningsvedtak  i stortingssesjonen 2025–2026 — Videre behandling av saken",
+    "ministry": "Statsministerens kontor",
+    "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-4-20262027/id3176102/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "513c0cfdae160d85c2ea281c5df5f5cf0bfa05210f54b6b0c9d3332e645b9014",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Regjeringen rapporterer til Stortinget om oppfølging av stortingsvedtak",
+      "what": "Regjeringen har lagt frem den årlige meldingen om hvordan den har fulgt opp stortingsvedtak som ber den gjøre noe (anmodningsvedtak) fra sesjonen 2025–2026. Meldingen gjengir departementenes omtale fra statsbudsjettet for 2027 og viser at 534 vedtak fortsatt krever rapportering. Det ble ikke fattet noen utredningsvedtak i sesjonen.",
+      "who": "Stortinget, departementene og alle som følger med på hvordan regjeringen gjennomfører Stortingets vedtak",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "normal",
+      "significance_reason": "Meldingen er en årlig, rutinepreget oppfølgingsrapport uten nye regler, men den gir oversikt over oppfølgingen av mange vedtak på tvers av departementene.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "meldst:3175768",
+    "stage": "melding",
+    "title": "Meld. St. 1 (2026–2027) - Nasjonalbudsjettet 2027 — Opprinnelig utgave og rettebrev",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20262027/id3175768/",
+    "published": "2026-10-07",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "2fa202c433bc0077449ea70c30528915ab883914426b84e123cd1d892a2e840b",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Nasjonalbudsjettet 2027: økonomiske utsikter og hovedlinjene i statsbudsjettet",
+      "what": "Regjeringen legger frem nasjonalbudsjettet for 2027 og foreslår å bruke 608,4 mrd. kroner av oljefondet. Den foreslår blant annet lavere inntektsskatt, mer til forsvar og beredskap, videreføring av Norgespris og økt satsing på helse, skole og klimaavgifter.",
+      "who": "Alle innbyggere, kommuner, næringsliv, bønder, lønnstakere og husholdninger",
+      "topics": [
+        "skatt-okonomi",
+        "utenriks-forsvar"
+      ],
+      "significance": "major",
+      "significance_reason": "Stortingsmelding om hele statsbudsjettet og den økonomiske politikken, som påvirker skatt, velferd, forsvar og strømpriser for mange borgere.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -758,7 +2957,7 @@
     "source_hash": "1194f57a42161711d2826ea43d9196fb3d7238b701e81c431132f174fdb9ca72",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Endringer i regelverket for tilskuddsordningen Arktis 2030 sendes på høring",
       "what": "Kommunal- og distriktsdepartementet foreslår endringer i forskriften for tilskuddsordningen Arktis 2030. Endringene bygger på dagens forskrift og følger opp budsjettvedtaket om at Arktis 2030 fra 2026 er én samlet ordning. Forskriften er planlagt å gjelde fra 15. januar 2027.",
@@ -788,7 +2987,7 @@
     "source_hash": "67fed1f2e9b142e1a8fde1ba4107089f9326459a8914b4b02d4ba89c6b36b4cb",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Forslag om smågruppeundervisning på 1.–2. trinn og slutt på krav om leksehjelp",
       "what": "Departementet sender på høring et forslag om at skolene skal ha plikt til å organisere deler av opplæringen i lesing, skriving og regning på 1.–2. trinn som smågruppeundervisning. Samtidig foreslås det å fjerne kravet om at skolene skal tilby leksehjelp.",
@@ -817,7 +3016,7 @@
     "source_hash": "1e75b56d732f029fe047445947a8224920911c5d880f435476b3dc06489a8fb0",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om tidlig tilgang til legemidler for alvorlig syke med kort levetid",
       "what": "Departementet sender på høring en rapport fra en ekspertgruppe om hvordan alvorlig syke pasienter uten behandlingsalternativer kan få tidlig tilgang til legemidler utenfor kliniske studier. Gruppen foreslår blant annet en ny bestemmelse i legemiddelforskriften om godkjenningsfritak og endringer i dagens regler og saksbehandling.",
@@ -846,7 +3045,7 @@
     "source_hash": "cc39c7abd5bcee6ea1111ca3c0dfdbb4f3d5a1c5a69199e583effe3a51919e5d",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Høring om lengre frist for å holde barn tilbake av politiet og skikkethetskrav ved Politihøgskolen",
       "what": "Justis- og beredskapsdepartementet sender på høring to forslag til endringer i politiloven. Fristen for innbringelse av barn under 18 år foreslås utvidet fra fire til seks timer, og Politihøgskolen foreslås få adgang til å stille krav om skikkethet ved opptak til videreutdanning og høyere grads studier.",
@@ -857,6 +3056,228 @@
       ],
       "significance": "major",
       "significance_reason": "Forslaget gjelder endringer i politiloven, blant annet om hvor lenge politiet kan holde barn under 18 år tilbake, og er åpent for høringsuttalelser fra alle.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:utnemningar-m-m-utanriksdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Utanriksdepartementet): Utnevning av ambassadør i Bern, Det sveitsiske edsforbund, Jon Erik Strømø, tillike til ambassadør i Vatikanstaten.",
+    "ministry": "Utanriksdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "15f3eb0977d6055ae2d88fb7656cb7876f39ecf95908d56b353f2bf0cff7faba",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Jon Erik Strømø utnevnt til ambassadør i Sveits, Vatikanstaten og Liechtenstein",
+      "what": "I statsråd er Jon Erik Strømø utnevnt til ambassadør i Bern i Sveits. Han er samtidig utnevnt til ambassadør i Vatikanstaten og i Vaduz i Liechtenstein.",
+      "who": "Utenrikstjenesten og de berørte landene; ingen direkte virkning for folk flest",
+      "topics": [
+        "utenriks-forsvar",
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av ambassadør i statsråd, uten direkte betydning for hverdagen til borgerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:utnemningar-m-m-statsministerens-kontor",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Statsministerens kontor): Utnevning av etatsdirektør Tarje Iversen Wanvik til statssekretær for statsråd Bjørnar Selnes Skjæran i...",
+    "ministry": "Statsministerens kontor",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "700127e91eb8f46fd783297388a22a401b6531e94335c85e16f905aafb9614c6",
+    "related": [
+      {
+        "title": "Endringar blant statssekretærane",
+        "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane16/id3174965/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Tarje Iversen Wanvik blir ny statssekretær i Kommunal- og distriktsdepartementet",
+      "what": "I statsråd er etatsdirektør Tarje Iversen Wanvik utnevnt til statssekretær for statsråd Bjørnar Selnes Skjæran i Kommunal- og distriktsdepartementet. Han tiltrer 2. oktober 2026 klokka 12.00.",
+      "who": "Kommunal- og distriktsdepartementet og statsråd Bjørnar Selnes Skjæran",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevning av en statssekretær uten direkte regelendringer for innbyggerne.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:utnemningar-m-m-naerings-og-fiskeridepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Nærings- og fiskeridepartementet): Åremålsbeskikkelse av administrerende direktør Thor Bjarne Mosaker som direktør for Patentstyret for en...",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "7cfa77a3a1ce62c6dd39acaff61f14b4a0fbdfae80102112f774f6abecc0dec0",
+    "related": [
+      {
+        "title": "Thor Mosaker blir ny direktør i Patentstyret",
+        "url": "https://www.regjeringen.no/no/aktuelt/thor-mosaker-blir-ny-direktor-i-patentstyret/id3174019/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Thor Bjarne Mosaker ansatt som ny direktør i Patentstyret",
+      "what": "Regjeringen har i statsråd vedtatt å beskikke Thor Bjarne Mosaker som direktør for Patentstyret i en periode på seks år. Han tiltrer fra tidspunktet departementet bestemmer.",
+      "who": "Patentstyret og dets ansatte",
+      "topics": [
+        "forvaltning",
+        "naering-landbruk"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig utnevnelse av en direktør på åremål i en statlig virksomhet, uten direkte endringer i regler for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:utnemningar-m-m-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Utnemningar m.m. (Finansdepartementet): Utnevning av underdirektør Nathalie Berner Sørhaug til avdelingsdirektør i Finansdepartementet. Hun tiltrer fra det...",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Utnemningar m.m.",
+    "source_hash": "82b51af82a2546379ce29e824f5bae9665feeb40cbefb447d2d8b94e88d50c52",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "To avdelingsdirektører i Finansdepartementet utnevnt og konstituert",
+      "what": "I statsråd er underdirektør Nathalie Berner Sørhaug utnevnt til avdelingsdirektør i Finansdepartementet. Fagdirektør Tord Sigurd Holmsen Krogh er konstituert som avdelingsdirektør til og med 30. juni 2027, med mulighet for forlengelse i inntil seks måneder.",
+      "who": "Finansdepartementet og de to ansatte som får nye stillinger",
+      "topics": [
+        "forvaltning"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessige utnevnelser og konstitusjon av embetsfolk uten direkte effekt for borgere.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:andre-saker-kommunal-og-distriktsdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Kommunal- og distriktsdepartementet): Fastsettelse av Álttá suohkan som nordsamisk navn og Alattion kunta som kvensk navn på Alta kommune.",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "9f89b09b193019e54caf40897086c3d63bf21f269f9839205430ca1b986141ac",
+    "related": [
+      {
+        "title": "Nordsamisk og kvensk navn på Alta og Karlsøy kommuner",
+        "url": "https://www.regjeringen.no/no/aktuelt/nordsamisk-og-kvensk-navn-pa-alta-og-karlsoy-kommuner/id3174967/"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Alta og Karlsøy får offisielle samiske og kvenske kommunenavn",
+      "what": "I statsråd er det fastsatt at Alta kommune får Álttá suohkan som nordsamisk navn og Alattion kunta som kvensk navn. Karlsøy kommune får Gálssá suohkan som nordsamisk navn.",
+      "who": "Innbyggerne i Alta og Karlsøy, samiske og kvenske språkbrukere og kommunene",
+      "topics": [
+        "forvaltning",
+        "kultur-digitalt"
+      ],
+      "significance": "minor",
+      "significance_reason": "Avgrenset navnevedtak for to kommuner uten store praktiske følger for andre.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "statsrad:3174962:andre-saker-finansdepartementet",
+    "stage": "statsrad",
+    "title": "Andre saker (Finansdepartementet): Det fastsettes kongelig resolusjon om endring i kongelig resolusjon 10. juni 2025 nr. 968 om delegering av Kongens...",
+    "ministry": "Finansdepartementet",
+    "url": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-2.-oktober-2026/id3174962/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "Andre saker",
+    "source_hash": "ec1d3dc3018ef8eb1b45e085ac98834e76dd3019d1776869cddf802216ab4fa5",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Endring i delegering av myndighet etter innkrevingsloven til Finansdepartementet",
+      "what": "I statsråd er det fastsatt en kongelig resolusjon som endrer en tidligere resolusjon fra juni 2025. Den gjelder delegering av Kongens myndighet etter innkrevingsloven § 40 andre og tredje ledd til Finansdepartementet.",
+      "who": "Finansdepartementet og statlige innkrevingsmyndigheter",
+      "topics": [
+        "forvaltning",
+        "skatt-okonomi"
+      ],
+      "significance": "minor",
+      "significance_reason": "Rutinemessig forvaltningsendring om delegering av myndighet, uten kjent direkte effekt for borgere.",
+      "uncertain": true,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "prop:3173945",
+    "stage": "proposisjon",
+    "title": "Prop. 2 L (2026–2027) - Endringer i utlendingsloven  (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.) — Videre behandling av saken",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/prop.-2-l-20262027/id3173945/",
+    "published": "2026-10-02",
+    "deadline": null,
+    "status": "published",
+    "section": "",
+    "source_hash": "b25b52bd85e3cb6a411ddf554ef120dbe278759db81da1096fb16ef12051c916",
+    "related": [],
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08T21:37:11",
+    "summary": {
+      "plain_title": "Kriminalomsorgen foreslås som ny driver av utlendingsinternatet",
+      "what": "Regjeringen foreslår endringer i utlendingsloven slik at driften av utlendingsinternatet på Trandum og Haraldvangen kan overføres fra politiet til kriminalomsorgen. Forslaget gir hjemmel til begrensninger i bevegelsesfrihet, midlertidig fratakelse av gjenstander, bruk av makt og andre kontrolltiltak, og regulerer samarbeidet mellom kriminalomsorgen og politiet.",
+      "who": "Utlendinger som holdes på utlendingsinternat, ansatte i politiet og kriminalomsorgen",
+      "topics": [
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring og organisatorisk overføring som gjelder en avgrenset gruppe, men med nye hjemler for tvangs- og kontrolltiltak.",
       "uncertain": false,
       "model": "claude-sonnet-5-5",
       "prompt_version": "ef96c20ba07f",
@@ -876,7 +3297,7 @@
     "source_hash": "ba9dc2307c5dbf866166b27d4c2c6cc09be5fb48fc292e5e72bcf4c32dab8941",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07T17:58:37",
+    "updated_at": "2026-12-08T21:37:11",
     "summary": {
       "plain_title": "Enklere regler for salg av andeler i petroleumslisenser",
       "what": "Finansdepartementet sender på høring forslag om å utvide forskriften om samtykke til overdragelse av utvinningstillatelser og eierandeler i petroleumsvirksomhet. Flere typer transaksjoner skal kunne følge faste regler i stedet for individuell saksbehandling, og reglene om vilkårsbundet betaling, effektiv dato og samtykkeår justeres.",
