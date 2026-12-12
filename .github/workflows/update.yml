@@ -1,9 +1,6 @@
 name: Update Statsblikk Data
 
 on:
-  schedule:
-    # Mon-Fri at 13:00 UTC (14:00 CET / 15:00 CEST), right after Friday's Statsråd.
-    - cron: "0 13 * * 1-5"
   workflow_dispatch:
     inputs:
       since:
@@ -25,6 +22,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,15 +37,17 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           STATSBLIKK_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          SINCE: ${{ inputs.since }}
+          NO_AI: ${{ inputs.no_ai }}
         run: |
           args=(update)
-          if [ -n "${{ inputs.since }}" ]; then
-            args+=(--since "${{ inputs.since }}")
+          if [ -n "$SINCE" ]; then
+            args+=(--since "$SINCE")
           fi
-          if [ "${{ inputs.no_ai }}" = "true" ]; then
+          if [ "$NO_AI" = "true" ]; then
             args+=(--no-ai)
           fi
-          uv run statsblikk "${args[@]}"
+          uv run --frozen statsblikk "${args[@]}"
 
       - name: Commit updated data/ snapshots (triggers Cloudflare auto-deploy)
         run: |

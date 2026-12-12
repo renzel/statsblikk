@@ -33,17 +33,40 @@ uv run statsblikk build
 uv run statsblikk preview --open
 ```
 
-## Automatisk drift og Cloudflare
+## Automatisk drift på macOS
 
-Workflowen [`.github/workflows/update.yml`](.github/workflows/update.yml) kjører automatisk **man–fre kl. 13:00 UTC** (rett etter fredagens statsråd), lagrer metadata og oppsummeringer i `data/items/YYYY-MM.json`, og pusher til `main`. Cloudflare Workers (koblet direkte til repoet via [`wrangler.jsonc`](wrangler.jsonc)) bygger og publiserer `dist/` automatisk ved hver push.
+En lokal [LaunchAgent](scripts/macos_update.py) kjører **mandag–fredag kl. 14.00 lokal tid** mens brukeren er innlogget. Hvis Macen sover, kjører jobben når den våkner. Flere tapte kjøringer under søvn slås sammen til én. Jobben kjører ikke når Macen er avslått eller brukeren er logget ut.
 
-Legg inn denne hemmeligheten i GitHub-repoet (*Settings → Secrets and variables → Actions*):
+Hver kjøring kloner `main` fra `origin` i en midlertidig mappe, henter saker, oppsummerer med Claude og bygger nettstedet. Bare endringer i `data/` blir committet og pushet. Hvis en kilde feiler, avbrytes publiseringen. Lokale endringer i utviklingsmappen blir liggende urørt. Cloudflare Workers bygger og publiserer ved push til `main` via [`wrangler.jsonc`](wrangler.jsonc).
 
-| Secret | Brukes til |
-|---|---|
-| `ANTHROPIC_API_KEY` | Klarspråk-oppsummeringer med Claude (stoppes automatisk ved `max_run_usd` i `config/topics.toml`) |
+### Oppsett og kontroll
 
-For manuell backfill, kjør workflowen under *Actions → Update Statsblikk Data → Run workflow* med `since` satt til ønsket startdato.
+Bruk en Mac med Git, uv og Xcode Command Line Tools. Git må kunne klone og pushe uten spørsmål i terminalen, også ved eventuell signering. Claude bruker Anthropic SDK-ens lokale innlogging og kostnadsgrensen i `config/topics.toml`. Jobben leser ikke `~/.zshrc` eller GitHub-hemmeligheter. Uten gyldig tilgang til Claude kan nye saker bli publisert uten oppsummering.
+
+Kjør fra roten av repoet. Installer på nytt hvis skriptet, adressen til `origin` eller plasseringen av uv endres.
+
+```bash
+# Test hele innhentingen uten KI eller publisering
+/usr/bin/python3 scripts/macos_update.py check
+
+# Installer og aktiver jobben for innlogget bruker
+/usr/bin/python3 scripts/macos_update.py install
+
+# Vis status og les loggen
+launchctl print "gui/$(id -u)/no.statsblikk.update"
+tail -n 50 ~/Library/Logs/Statsblikk/update.log
+
+# Start en ordinær kjøring med KI og publisering nå
+launchctl kickstart "gui/$(id -u)/no.statsblikk.update"
+```
+
+For å avinstallere jobben, kjør `launchctl bootout "gui/$(id -u)/no.statsblikk.update"` og fjern `~/Library/LaunchAgents/no.statsblikk.update.plist` og `~/Library/Application Support/Statsblikk/macos_update.py`.
+
+### Manuell reserve på GitHub
+
+[Update Statsblikk Data](.github/workflows/update.yml) kan startes manuelt fra `main` under *Actions → Update Statsblikk Data → Run workflow*. Bruk `since` for å hente fra en bestemt dato. GitHub bruker hemmeligheten `ANTHROPIC_API_KEY` for Claude. Valget `no_ai` hopper over KI, men publiserer fortsatt endringer.
+
+GitHub-hostede kjøringer har fått HTTP 403 fra alle fire kildene på `regjeringen.no`. Ved HTTP 403 viser loggen `Server`, `CF-Ray` og `CF-Mitigated` når disse svarhodene har gjenkjennelige verdier. Svarinnhold og informasjonskapsler logges ikke.
 
 ## Utvikling og tester
 

@@ -8,6 +8,7 @@ import html
 import http.client
 import io
 import json
+import logging
 import os
 import re
 import tempfile
@@ -25,6 +26,8 @@ from typing import Any
 from xml.etree import ElementTree
 
 import pypdf
+
+log = logging.getLogger(__name__)
 
 USER_AGENT = "Statsblikk/0.1 (offentlig ukesoversikt over regjeringen.no)"
 PAUSE = 1.2
@@ -175,6 +178,8 @@ class Http:
             finally:
                 host.last = time.monotonic()
             status, body, headers = response if len(response) == 3 else (response[0], response[1], {})
+            if status == 403:
+                _log_forbidden(url, headers)
             if status < 500 and status != TOO_MANY_REQUESTS:
                 return status, body, headers
             retry_after = _retry_after(headers)
@@ -223,6 +228,17 @@ def _header(headers: Mapping[str, str], name: str) -> str:
         if key.lower() == target:
             return value
     return ""
+
+
+def _log_forbidden(url: str, headers: Mapping[str, str]) -> None:
+    # Keep diagnostics out of persisted source errors and never dump cookies or response bodies.
+    details = []
+    for name in ("Server", "CF-Ray", "CF-Mitigated"):
+        value = _header(headers, name)
+        if re.fullmatch(r"[A-Za-z0-9._/-]{1,80}", value):
+            details.append(f"{name}={value}")
+    target = urllib.parse.urlsplit(url)
+    log.warning("HTTP 403 %s%s (%s)", target.hostname, target.path, ", ".join(details) or "no diagnostic headers")
 
 
 def _retry_after(headers: Mapping[str, str]) -> float:
