@@ -1,24 +1,24 @@
 {
-  "headline": "Regjeringen sender utlendings- og trafikkforslag på høring og vedtar nye forskrifter",
+  "headline": "Regjeringen foreslår skjerpet sikkerhet og raskere byggesaker",
   "bullets": [
     {
-      "text": "Forslag på høring: EUs returforordning skal delvis inn i utlendingsloven, blant annet med adgang til aldersundersøkelse.",
-      "item_id": "horing:3196194"
+      "text": "Regjeringen foreslår at PST skal få utvidet adgang til skjulte tvangsmidler for å forebygge sabotasje og ulovlig etterretning.",
+      "item_id": "prop:3196210"
     },
     {
-      "text": "Forslag på høring: høyere bøtesatser i trafikken i takt med prisveksten, men halverte satser for mindreårige.",
-      "item_id": "horing:3195829"
+      "text": "Regjeringen foreslår nye regler for når saksbehandlingsfristen i byggesaker begynner å løpe og når den forlenges.",
+      "item_id": "prop:3196494"
     },
     {
-      "text": "Vedtatt i statsråd: forskrift om kommunal cruiseavgift er fastsatt og gir regler for avgiften kommuner kan innføre.",
+      "text": "Regjeringen foreslår en ny lov som skal beskytte norsk forsvarsteknologi.",
+      "item_id": "prop:3195440"
+    },
+    {
+      "text": "Vedtatt i statsråd: forskrift om kommunal cruiseavgift er fastsatt.",
       "item_id": "statsrad:3195786:forskrifter-naerings-og-fiskeridepartementet"
-    },
-    {
-      "text": "Vedtatt i statsråd: strømmetjenester får plikt til å investere i norsk innhold fra nyttår.",
-      "item_id": "statsrad:3195074:forskrifter-kultur-og-likestillingsdepartementet"
     }
   ],
-  "fingerprint": "b99a3e801c7061d2",
-  "generated_at": "2026-12-08T21:37:11",
+  "fingerprint": "49f1e50d168cff0b",
+  "generated_at": "2026-12-14T14:00:18",
   "model": "claude-sonnet-5-5"
 }
