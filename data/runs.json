@@ -1,5 +1,37 @@
 [
   {
+    "ran_at": "2026-12-17T14:00:09",
+    "sources": {
+      "horinger": {
+        "ok": true,
+        "items": 78,
+        "error": ""
+      },
+      "meldinger": {
+        "ok": true,
+        "items": 0,
+        "error": ""
+      },
+      "proposisjoner": {
+        "ok": true,
+        "items": 8,
+        "error": ""
+      },
+      "statsrad": {
+        "ok": true,
+        "items": 18,
+        "error": ""
+      }
+    },
+    "summarized": 14,
+    "cached": 90,
+    "failed": 0,
+    "budget_stopped": false,
+    "input_tokens": 34158,
+    "output_tokens": 4896,
+    "estimated_usd": 0.117276
+  },
+  {
     "ran_at": "2026-12-14T14:00:18",
     "sources": {
       "horinger": {

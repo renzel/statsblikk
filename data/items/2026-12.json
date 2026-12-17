@@ -1,5 +1,244 @@
 [
   {
+    "id": "horing:3195313",
+    "stage": "horing",
+    "title": "Høring - Forslag til endringer i karanteneloven",
+    "ministry": "Digitaliserings- og forvaltningsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/",
+    "published": "2026-12-17",
+    "deadline": "2027-01-29",
+    "status": "open",
+    "section": "",
+    "source_hash": "89765fdcefff38bb01579211344de69e75498a148ff720062aa4124e0fec1d0e",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Forslag om endringer i reglene om godtgjørelse ved karantene for politikere og statsansatte",
+      "what": "Departementet sender på høring forslag om at godtgjørelsen under karantene unntaksvis kan avkortes eller falle bort når den nye stillingen, vervet eller næringsvirksomheten er av begrenset omfang. Fristen for å vurdere et karantenevedtak på nytt etter anmodning foreslås utvidet fra fem til åtte dager.",
+      "who": "Politikere og statsansatte som går til jobber eller verv utenfor staten, Karantenenemnda og statlige virksomheter",
+      "topics": [
+        "forvaltning",
+        "arbeid-trygd"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring i karanteneloven som gjelder en avgrenset gruppe, nemlig politikere og statsansatte som skifter jobb.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3197485",
+    "stage": "horing",
+    "title": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+    "ministry": "Justis- og beredskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
+    "published": "2026-12-16",
+    "deadline": "2027-03-20",
+    "status": "open",
+    "section": "",
+    "source_hash": "c9427bbdc52103712c7c9426fc8467cd54b8ebcdef42f7358d687e4168312bb9",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Flere lovbrudd foreslås på barneomsorgsattest og politiattest for helsepersonell",
+      "what": "Justis- og beredskapsdepartementet sender på høring et forslag om at flere lovbrudd skal anmerkes på barneomsorgsattesten og på politiattester for kommunale helse- og omsorgstjenester. Departementet foreslår også krav om barneomsorgsattest i spesialisthelsetjenesten og tannhelsetjenesten for de som arbeider med personer med funksjonsnedsettelser, og flere lovbrudd som gir utelukkelse fra arbeid i barnevernet og fra arbeid med utviklingshemmede.",
+      "who": "Ansatte og frivillige som jobber med barn, helse- og omsorgspersonell, tannhelsepersonell, barnevernet, arbeidsgivere og organisasjoner, og brukere av tjenestene",
+      "topics": [
+        "justis-beredskap",
+        "helse-omsorg"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan endre attestkravene for mange arbeidstakere og frivillige og gjelder vern av barn og sårbare grupper.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3197313",
+    "stage": "horing",
+    "title": "Høring av lov om kontroll med utenlandske investeringer",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
+    "published": "2026-12-16",
+    "deadline": "2027-03-16",
+    "status": "open",
+    "section": "",
+    "source_hash": "7a51fc5d8b5f721b1a6a4317c60070e1af209568906bb4cc8531e4020176ace3",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Forslag til ny lov om kontroll med utenlandske investeringer i norske foretak",
+      "what": "Nærings- og fiskeridepartementet sender på høring et forslag til ny lov som gir myndighetene mulighet til å kontrollere utenlandske investeringer i norske foretak. Myndighetene skal kunne gripe inn når en investering kan true sikkerhet eller offentlig orden, og forslaget inneholder en meldeordning for investeringer som oppfyller bestemte vilkår.",
+      "who": "Utenlandske og norske investorer, norske foretak, næringsliv og kontrollmyndigheter",
+      "topics": [
+        "naering-landbruk",
+        "utenriks-forsvar"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget gjelder en ny lov med meldeplikt og mulighet for inngrep i utenlandske investeringer, og det berører mange foretak og investorer samt viktige nasjonale sikkerhetshensyn.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3197264",
+    "stage": "horing",
+    "title": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
+    "ministry": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
+    "published": "2026-12-16",
+    "deadline": "2027-03-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "a9c0350bfcf40beb1d11cec2cbaa6bd5bc1708c9cc7e517502cc9a8d86e707ab",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Høring om forslag til en mer treffsikker bostøtte",
+      "what": "Departementet sender på høring en offentlig utredning fra Bostøtteutvalget om hvilken rolle og hvilket formål bostøtten bør ha. Utvalget har vurdert samspillet med andre støtteordninger og virkemidler på leiemarkedet, og hvordan støtten påvirker incentivene til å jobbe.",
+      "who": "Husholdninger med lav inntekt og høye boutgifter, kommuner, leietakere og organisasjoner som kan gi høringsuttalelse",
+      "topics": [
+        "bolig-samferdsel",
+        "arbeid-trygd"
+      ],
+      "significance": "major",
+      "significance_reason": "Utredningen kan gi endringer i bostøtten, en viktig velferdsordning for mange husholdninger med lav inntekt og høye boutgifter.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3196565",
+    "stage": "horing",
+    "title": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
+    "ministry": "Nærings- og fiskeridepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
+    "published": "2026-12-16",
+    "deadline": "2027-04-01",
+    "status": "open",
+    "section": "",
+    "source_hash": "881a044d54e80245c83f71528b8a638475bf9d0cb983311311cfd4423d8a8d41",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Krav om utvidet politiattest for ansatte som sikrer havner og havneanlegg",
+      "what": "Nærings- og fiskeridepartementet sender på høring forslag om at personer som utfører oppgaver av betydning for sikringen av havner og havneanlegg, må legge fram uttømmende og utvidet politiattest. Forslaget innebærer endringer i to forskrifter om sikring av havner og havneanlegg.",
+      "who": "Havneeiere, havneanlegg og personer som arbeider med sikring av havner og havneanlegg",
+      "topics": [
+        "justis-beredskap",
+        "bolig-samferdsel"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reelle regelendringer rettet mot havnesektoren og dem som jobber med sikring, ikke mot folk flest.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3197111",
+    "stage": "horing",
+    "title": "Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap",
+    "ministry": "Energidepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/",
+    "published": "2026-12-15",
+    "deadline": "2027-02-01",
+    "status": "open",
+    "section": "",
+    "source_hash": "2d19a7b3e1a2bb67b2a444e187fb1e15758eb478a24651441726624f3519174a",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Nye regler om kraftforsyningssikkerhet og beredskap for havenergi til havs",
+      "what": "Energidepartementet sender på høring forslag om å utvide havenergilova med regler om kraftforsyningssikkerhet og beredskap, inkludert krav om kraftrasjonering til havs. Forslaget omfatter også endringer i reglene om direkte gjennomføring, overtredelsesgebyr og straff.",
+      "who": "Utbyggere og eiere av energianlegg til havs, nettselskaper, NVE og andre høringsinstanser",
+      "topics": [
+        "klima-energi",
+        "justis-beredskap"
+      ],
+      "significance": "normal",
+      "significance_reason": "Reell regelendring rettet mot havenergisektoren, som gir hjemmel til forskrifter om forsyningssikkerhet og beredskap før de første store anleggene konsesjonsbehandles.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3196018",
+    "stage": "horing",
+    "title": "Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring",
+    "ministry": "Kunnskapsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/",
+    "published": "2026-12-15",
+    "deadline": "2027-02-12",
+    "status": "open",
+    "section": "",
+    "source_hash": "88577d563d5bac79108fab26492063a5b1b1cad2b1894177c80cecc475492ba7",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Høring om nye beskrivelser av læringsutbytte på nivå 5–8 i kvalifikasjonsrammeverket",
+      "what": "Departementet sender på høring en rapport med forslag til nye og reviderte nivåbeskrivelser for nivå 5 til 8 i Nasjonalt kvalifikasjonsrammeverk for livslang læring. Høringsinstansene bes blant annet si hva de mener om progresjon mellom nivåene, overgangsperiode på for eksempel 3 år og økonomiske og administrative konsekvenser.",
+      "who": "Universiteter, høyskoler, fagskoler, studenter, arbeidsliv og andre høringsinstanser",
+      "topics": [
+        "skole-barn"
+      ],
+      "significance": "normal",
+      "significance_reason": "Forslaget gjelder hvordan utdanninger på nivå 5–8 beskrives og vil kreve oppdaterte studieplaner i sektoren, men er foreløpig en høring av en rapport og ikke en endelig regelendring.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
+    "id": "horing:3196485",
+    "stage": "horing",
+    "title": "Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)",
+    "ministry": "Arbeids- og inkluderingsdepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/",
+    "published": "2026-12-14",
+    "deadline": "2027-03-15",
+    "status": "open",
+    "section": "",
+    "source_hash": "22c06c8217c7286640998b30de381315fe1e05cfd6afaab03cc4cf9fb9193d4d",
+    "related": [],
+    "first_seen": "2026-12-17",
+    "updated_at": "2026-12-17T14:00:09",
+    "summary": {
+      "plain_title": "Høring om å begrense flytting mellom kommuner for flyktninger som ikke er selvforsørget",
+      "what": "Departementet sender på høring forslag til endringer i integreringsloven som skal regulere flytting mellom kommuner (sekundærflytting) for personer med flyktningbakgrunn. Det foreslås to alternative løsninger, og begge begrenser adgangen til å flytte så lenge personen ikke er selvforsørget.",
+      "who": "Flyktninger som ikke er selvforsørget, kommuner og organisasjoner som jobber med bosetting og integrering",
+      "topics": [
+        "arbeid-trygd",
+        "bolig-samferdsel"
+      ],
+      "significance": "major",
+      "significance_reason": "Forslaget kan gi nye regler i integreringsloven som begrenser flyktningers frihet til å flytte, og berører kommuner og mange flyktninger.",
+      "uncertain": false,
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "ef96c20ba07f",
+      "manual": false
+    }
+  },
+  {
     "id": "horing:3196181",
     "stage": "horing",
     "title": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
@@ -12,7 +251,7 @@
     "source_hash": "e10c697baac23b1558e0a8cb8a38886ba6d5cefc5cc9b750350369c81c56c2b6",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endringer i opptakskrav til høyere utdanning etter to nye matematikkfag",
       "what": "Departementet sender på høring forslag om endringer i de spesielle opptakskravene i opptaksforskriften. Bakgrunnen er to nye matematikkfag i videregående opplæring fra høsten 2027, og forslagene bygger på innspill fra universiteter og høgskoler.",
@@ -41,7 +280,7 @@
     "source_hash": "220d4d364c4a963109f38122190348758b047655f9058edc50361db0a5f20a0c",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye dommere utnevnt ved Borgarting lagmannsrett og flere tingretter",
       "what": "Regjeringen har i statsråd utnevnt to nye lagdommere ved Borgarting lagmannsrett. Den har også utnevnt tre tingrettsdommere, to ved Vestfold tingrett og én ved Midtre Hålogaland tingrett, og en nestleder ved Vestfold tingrett.",
@@ -71,7 +310,7 @@
     "source_hash": "19d985b49214ff81837cb0f562baddd378aa4232a0e421a3f26a36469d0b1258",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "To nye avdelingsdirektører utnevnt i Forsvarsdepartementet",
       "what": "Regjeringen har i statsråd utnevnt underdirektør Christian Wessel og partner Lars Haatveit Jenssen til avdelingsdirektører i Forsvarsdepartementet. De tiltrer når departementet bestemmer det.",
@@ -101,7 +340,7 @@
     "source_hash": "d90e9266eeb0a69de4904125fc887ec04ce4c8379ca7e824a5ac966f8236b809",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endringer i bilansvarsloven trer i kraft 1. januar 2027",
       "what": "I statsråd er det fastsatt at lov om endringer i bilansvarslova trer i kraft 1. januar 2027. Endringene gjennomfører et EU-direktiv om bilforsikring (motorvognforsikringsdirektivet) i norsk rett.",
@@ -131,7 +370,7 @@
     "source_hash": "f5158072b7058763f0b8bd09014332a7b27eaa3facad1e80e7e4d07b28faca53",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endringer i tobakksskadeloven: nytt gebyrsystem og strengere straffer",
       "what": "Kongen i statsråd har sanksjonert Stortingets vedtak om endringer i tobakksskadeloven. Endringene gjelder gebyr- og avgiftssystemet og gir høyere strafferammer. Loven trer delvis i kraft 1. januar 2027, men ikke endringene i §§ 15 og 32.",
@@ -161,7 +400,7 @@
     "source_hash": "1eb68402d8849e7e36d1791163adddbddb40c8b85915c9f8f89db9f62bfdd62b",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endring i reglene om bruk av statsflagget og handelsflagget",
       "what": "I statsråd er det fastsatt en forskrift som endrer den gamle forskriften fra 1927 om bruk av statsflagget og handelsflagget. Kildeteksten sier ikke hva endringen konkret går ut på.",
@@ -190,7 +429,7 @@
     "source_hash": "8136f1c975110edaeae341dcc72f6c83d6ea4572d14d2a829835a80ff86a8f38",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endring i internkontrollforskriften for helse, miljø og sikkerhet på arbeidsplasser",
       "what": "I statsråd er det fastsatt en endring i forskriften om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter, også kalt internkontrollforskriften. Kildeteksten opplyser ikke hva endringen går ut på.",
@@ -224,7 +463,7 @@
       }
     ],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Energiministeren overtar ansvar for vinterbeite til Fosen-reinen",
       "what": "I statsråd er det fastsatt at ansvaret for å følge opp arbeidet med ekstra vinterbeite utenfor Fosen reinbeitedistrikt flyttes. Det overføres fra landbruks- og matminister Sandtrøen og kommunal- og distriktsminister Skjæran til energiminister Aasland.",
@@ -254,7 +493,7 @@
     "source_hash": "6df146496b44acadeef1dc18566547cbfac0e85426dc23dc37042b4f5cd6d00a",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Petoro deltar i studie om CO2 i gass på Kårstø",
       "what": "I statsråd er det vedtatt at Petoro AS, som forvalter statens direkte eierandeler i petroleumsvirksomheten (SDØE), skal delta i et samarbeid. Samarbeidet skal føre videre en mulighetsstudie om utfordringene med økt CO2-innhold i gass på Kårstø.",
@@ -289,7 +528,7 @@
       }
     ],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Overskudd fra Norsk Tipping fordelt til idrett, helse og kultur i 2027",
       "what": "I statsråd er det fastsatt hvordan det forventede overskuddet i Norsk Tipping for 2026 skal fordeles i 2027. Norges idrettsforbund får 1 milliard kroner, Antidoping Norge 59 millioner og Tverga 12 millioner. Stiftelsen Dam får 151,2 millioner kroner til helse- og rehabiliteringsformål, og kulturformål får til sammen 58,27 millioner kroner i forskudd.",
@@ -319,7 +558,7 @@
     "source_hash": "5e0e7b201327e6e53ee681b52ec10e89b0a820ac76089746115d842cca4421c6",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Tvungen lønnsnemnd i streik om brukerstyrt personlig assistanse (BPA)",
       "what": "Regjeringen foreslår at Rikslønnsnemnda skal avgjøre tvisten om tariffavtalen for BPA-virksomheter, og at streik og andre stansinger forbys. Bakgrunnen er at Helsetilsynet har vurdert at streiken gir fare for liv og helse for en bruker.",
@@ -349,7 +588,7 @@
     "source_hash": "383531939e62f31213fc247c7cc215addc5f16dc2e877963013c00d2fcf7d400",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye regler om skog til beite og gebyr ved brudd på jord- og skogbrukslovene",
       "what": "Regjeringen foreslår endringer i jordlova og skogbrukslova. Forslaget innfører en søknadsordning for å gjøre skog om til innmarksbeite og gir hjemmel til å ilegge overtredelsesgebyr ved brudd på lovene. Det foreslås også en forskriftshjemmel som gjør det mulig å innføre EØS-regler om handel med varer knyttet til avskoging.",
@@ -379,7 +618,7 @@
     "source_hash": "4336e07ef89940ca76b08a79db4a8f6a408a24882b377bf7aa6dea8ff0639094",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Forenklinger og like kontantgrenser i regler mot hvitvasking",
       "what": "Regjeringen foreslår endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven. Forslaget fjerner regler om disponenter, tar skadeforsikring ut av hvitvaskingsloven og samordner beløpsgrensene for kontantbetaling. Det åpner også for mer informasjonsdeling og presiserer reglene for skatterådgivning.",
@@ -409,7 +648,7 @@
     "source_hash": "9a90bc8121d1d00589edf68f182f4b4b15b34d27869794ff198c435bffbf3e98",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye regler for hvordan tidsfrister i byggesaker regnes ut",
       "what": "Regjeringen foreslår endringer i plan- og bygningsloven slik at kommunens saksbehandlingsfrist i byggesaker løper fra dagen søknaden kommer fram til kommunen. Fristen forlenges med tiden det tar å rette feil eller hente inn opplysninger, og det foreslås regler om når en søknad kan avvises og når avvisning kan påklages.",
@@ -439,7 +678,7 @@
     "source_hash": "12794337d1b2d428e166bc1984e0d7976908a2cf396c0b52a3814a3ac7b21d13",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Kinoer får lov til å vise film på søndager og helligdager før kl. 13",
       "what": "Regjeringen foreslår å endre helligdagsloven slik at kinoer kan ha forestillinger mellom kl. 06 og kl. 13 på søndager og helligdager uten å søke politiet om dispensasjon. Forslaget legger kinoforestillinger til i listen over unntak fra forbudet mot offentlige forestillinger i kirketiden.",
@@ -469,7 +708,7 @@
     "source_hash": "27c11d26b03d0181b510a75641f140133dcf01c96111add5e8e97df9c1fc3a59",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Utvidet adgang for PST til å bruke skjulte tvangsmidler for å forebygge sabotasje og ulovlig etterretning",
       "what": "Regjeringen foreslår å endre politiloven slik at PST kan bruke skjulte tvangsmidler forebyggende ved forsettlige brudd på eksportkontrollregelverket og ved visse lovbrudd begått med sabotasjehensikt. Forslaget utvider også adgangen til å gå inn i private hjem for å installere dataavlesingsutstyr, og gir sjef PST utvidet hastekompetanse i saker om ulovlig etterretningsvirksomhet og sabotasje.",
@@ -498,7 +737,7 @@
     "source_hash": "5567063fa787819ae760258d6c36a42e9ca8d453dddde5cb74136473a851ec4a",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Forslag om egen advokat for barn som har dødd i mulige straffesaker",
       "what": "Justis- og beredskapsdepartementet sender på høring et forslag om at det offentlige skal oppnevne advokat for avdøde barn når en forelder eller andre nærstående er eller har vært mistenkt for å ha forårsaket dødsfallet. Departementet drøfter også om flere tilfeller skal dekkes, og om straffeloven bør presisere at krenkelse av privatlivets fred kan gjelde avdøde personer.",
@@ -528,7 +767,7 @@
     "source_hash": "0aae47f6787cb063928cfaf0461e3767d90ed9025ef3dc005ab275a1c53d9916",
     "related": [],
     "first_seen": "2026-12-14",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Ny forskrift om familievern og mekling ved samlivsbrudd sendes på høring",
       "what": "Barne- og familiedepartementet sender på høring forslag til ny familievernforskrift og endringer i familievernkontorloven og den nye barneloven. Forslaget gjelder blant annet innholdet i mekling, unntak fra mekling, mekling på fjernmøte, lengre oppbevaring av dokumenter og tilbud om barnesamtale. Departementet legger opp til at ny barnelov trer i kraft i løpet av 2027.",
@@ -558,7 +797,7 @@
     "source_hash": "904c7e7d25b2d394e3c2d8715dcd7268826c182e2e1f6e56426db51045489a74",
     "related": [],
     "first_seen": "2026-12-08",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Forslag om å innføre EUs returforordning i utlendingsloven (første del)",
       "what": "Departementet sender på høring forslag om å ta de første artiklene i EUs returforordning inn i utlendingsloven. Forslaget oppheves § 90 annet og tredje ledd om hvilke land en person kan pålegges å reise til, og åpner for aldersundersøkelse når en utlending pålegges utreiseplikt.",
@@ -588,7 +827,7 @@
     "source_hash": "c43209ab258f7d93ab1194e6f99cc5e1818363ad3a4c2f182f5e2ec5de90c19f",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Høring om EUs forslag til nye regler for grense- og kystvakten Frontex",
       "what": "Justis- og beredskapsdepartementet sender på høring EU-Kommisjonens forslag til revidert Frontex-forordning. Forslaget gir Frontex flere mannskaper, et større ansvar for retur av personer uten lovlig opphold og nye oppgaver som overvåking av digitale trusler og støtte i visumsaker.",
@@ -618,7 +857,7 @@
     "source_hash": "23f2de9997f57a454aac33bc10c0f0b572eacae5f5ac09a7158cc122185e5a61",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye ambassadører til FN i New York og Genève og to utvidede ambassadørverv",
       "what": "I statsråd er det utnevnt nye ambassadører ved Norges FN-delegasjoner i New York og Genève. To ambassadører i Bogota og Alger har i tillegg fått ansvar for henholdsvis Panama og Tunisia.",
@@ -653,7 +892,7 @@
       }
     ],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endringer blant statssekretærer i Forsvarsdepartementet og Utenriksdepartementet",
       "what": "I statsråd er det vedtatt flere skifter blant statssekretærer. Andreas Flåm går av i Forsvarsdepartementet, Eivind Vad Petersson flytter fra Utenriksdepartementet til Forsvarsdepartementet, og Milla Skaug Ødegaard blir ny statssekretær i Utenriksdepartementet. Endringene gjelder fra 4. desember 2026 kl. 12.00.",
@@ -682,7 +921,7 @@
     "source_hash": "eb4bd8ecdaa7f50163c76e02ff60f1a1b434c72c41efc5d3ab7042b7ae32fc29",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Ny avdelingsdirektør utnevnt i Justis- og beredskapsdepartementet",
       "what": "I statsråd er fagdirektør Mona Ransedokken utnevnt til avdelingsdirektør i Justis- og beredskapsdepartementet. Hun tiltrer når departementet bestemmer.",
@@ -716,7 +955,7 @@
       }
     ],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Ny forskrift om kommunal cruiseavgift fastsatt",
       "what": "I statsråd er det fastsatt en forskrift om kommunal cruiseavgift (cruiseavgiftsforskriften). Forskriften gir nærmere regler for avgiften, som kommuner kan innføre for cruiseskip.",
@@ -751,7 +990,7 @@
       }
     ],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Seksten skogområder i Trøndelag og Nordland vernes som naturreservater",
       "what": "I statsråd er det fastsatt forskrifter om vern av tolv skogområder i Trøndelag og fire i Nordland. Det er også fastsatt en endring i forskriften om vern av Drættvika naturreservat i Indre Fosen kommune.",
@@ -780,7 +1019,7 @@
     "source_hash": "41fc4ea99f0d0c9f901c4b7956d8848d13a8acd47041268e0299417ffc3e0442",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Endringer i reglene for elektronisk kommunikasjon med og i forvaltningen",
       "what": "I statsråd er det fastsatt endringer i eForvaltningsforskriften, som regulerer elektronisk kommunikasjon mellom innbyggere, virksomheter og forvaltningen. Kildeteksten sier ikke hva endringene konkret går ut på.",
@@ -810,7 +1049,7 @@
     "source_hash": "5ac8039a3bb5c72324e5327126297eaf28302118fab63ff7b9b1ea623b63d62f",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Medlemspremie i pensjonstrygden for fiskere for 2027 er fastsatt",
       "what": "I statsråd er det fastsatt en forskrift om hvor mye fiskere skal betale i medlemspremie til pensjonstrygden for 2027. Kildeteksten oppgir ikke hvor stor premien er.",
@@ -840,7 +1079,7 @@
     "source_hash": "65879112925a5fbbdd77eecfb0ec7b65064d0b0cd11f5d40a8c1722782684b38",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Norge deltar i EØS-beslutninger om cybersikkerhet, finansmarkeder og forbrukerkreditt",
       "what": "Regjeringen har i statsråd besluttet at Norge deltar i EØS-komiteens beslutninger om å ta inn seks EU-regelverk i EØS-avtalen, med forbehold om Stortingets samtykke. Regelverkene gjelder blant annet sikkerhetstjenester, krisehåndtering av sentrale motparter, verdipapiroppgjør, forbrukerkreditt og ESG-vurderinger.",
@@ -870,7 +1109,7 @@
     "source_hash": "f327a9bd6f3594ebc4d0ba82b45280898bd045b5fda59fe5e5014fd32026e458",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Konsesjon til lager og deponi for radioaktivt avfall i Himdalen",
       "what": "I statsråd er det vedtatt at Norsk nukleær dekommisjonering får konsesjon til å drive et kombinert lager og deponi for radioaktivt avfall i Himdalen.",
@@ -900,7 +1139,7 @@
     "source_hash": "40092f5d2fbe38cc0579c0bc812451083d7c689f81b0847a51e0e392c0349197",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Felles pris på konsesjonskraft for alle vannkraftkonsesjoner",
       "what": "Regjeringen foreslår å fjerne skillet i prisen på konsesjonskraft mellom konsesjoner gitt før og etter 1959. Alle skal i stedet få den samme prisen, beregnet som gjennomsnittlig selvkost for alle aktuelle kraftverk som betaler grunnrenteskatt.",
@@ -930,7 +1169,7 @@
     "source_hash": "46de45a5137d02dd87341cb160fe9ea7f300ffb99a69961780a984a431785bbf",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Ny lov skal beskytte norsk forsvarsteknologi",
       "what": "Regjeringen foreslår en ny lov om beskyttelse av norsk forsvarsteknologi. Den bygger på og moderniserer dagens lov om forsvarsviktige oppfinnelser, og skal sikre tilgang til og kontroll med teknologi som er viktig for Forsvarets operative evne.",
@@ -960,7 +1199,7 @@
     "source_hash": "490418f731bce9e0bfdb64287a96872cef211ae565bdd396f2f466727958d7af",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Høring om høyere bøtesatser i trafikken og lavere satser for mindreårige",
       "what": "Departementet sender på høring forslag om å justere bøtesatsene for forenklet forelegg i vegtrafikksaker opp i takt med prisveksten fra 2026 til 2027. Det foreslås også halverte satser for mindreårige, at mindreårige ikke lenger kan få fengselsstraff hvis de ikke betaler boten, og at «politimann» erstattes med «polititjenesteperson».",
@@ -990,7 +1229,7 @@
     "source_hash": "4994f94ce5126f04bb03fce9a3fd98db0fe5095a9241153d1624fa2cd13ff865",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Strengere forbud mot markedsføring med gjeldsopplysninger",
       "what": "Departementet sender på høring forslag om å stramme inn og tydeliggjøre forbudet mot å bruke opplysninger fra gjeldsinformasjonsforetakene til markedsføring, og å lovfeste hva som regnes som markedsføring. Det foreslås også en justering av lovens formål og en vurdering av om låneagenter og økonomiske rådgivere bør få tilgang til gjeldsinformasjon.",
@@ -1020,7 +1259,7 @@
     "source_hash": "1faccceefaf2dbde958745965505642233a51e2e76ab67b97e9dc66c7b113502",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye regler om visitasjon og undersøking av mobiler ved registrering av asylsøknad",
       "what": "Justis- og beredskapsdepartementet sender på høring forslag til endringar i utlendingsforskrifta. Forslaget gir nærmare reglar om korleis visitasjon skal gjennomførast, og om framgangsmåten når elektroniske einingar skal undersøkast ved registrering av asylsøknad.",
@@ -1050,7 +1289,7 @@
     "source_hash": "47ffd0ac7d618930e7e9abae7973f0e7d9a4e385c894bf109cf435f543a193df",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Forslag til endringer i jernbaneloven om kapasitet på sporet og klagenemnd",
       "what": "Samferdselsdepartementet sender på høring forslag om endringer i jernbaneloven. Endringene skal gjøre det mulig å innføre en ny forordning om fordeling av kapasitet på jernbanen og å opprette en jernbaneklagenemnd.",
@@ -1079,7 +1318,7 @@
     "source_hash": "82687dd5733ed205e787b0c03a114497e0bd432f9e99a4c76929dbd1a0745cb0",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Nye regler for fosforbalanse i gjødsling på gårdsbruk sendes på høring",
       "what": "Departementene foreslår å endre hvordan fosforbalanse måles i gjødselbrukforskriften. I stedet for balanse for hele gårdsdriften skal det være balanse mellom fosfor som tilføres arealene gjennom gjødselvarer og fosfor som fjernes med avlingen. Det foreslås også egne regler om dokumentasjon.",
@@ -1109,7 +1348,7 @@
     "source_hash": "844d153d11d966e3a0f2e0b6d9461462ee69ba4f89d6e9148ed6621daf1aa73c",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Forslag om strengere sikkerhetsregler på jernbanen sendes på høring",
       "what": "Samferdselsdepartementet foreslår endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven for å styrke det forebyggende sikkerhetsarbeidet. Forslaget omfatter blant annet nye regler om sikkerhetsansvar, nedlegging av planoverganger, vegetasjonsrydding, tilsyn og overtredelsesgebyr, og tydeligere uavhengighet for Statens havarikommisjon.",
@@ -1139,7 +1378,7 @@
     "source_hash": "6c2bad68b0c95141c2dbb5d257f55357bf2e837cc6119c93eaf3b30802038844",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Høring om hva slags offisiell statistikk Norge skal lage i 2028–2031",
       "what": "Finansdepartementet sender Statistisk sentralbyrås forslag til nasjonalt statistikkprogram for 2028–2031 på høring. Programmet fastsetter hvilke områder det skal lages offisiell statistikk om, og hvilke myndigheter som har ansvaret. Høringsfristen er 26. februar 2027.",
@@ -1169,7 +1408,7 @@
     "source_hash": "897b35b30605b4c27f02e58b980759ecb10bcfbcd9853e844bde905b37332f5d",
     "related": [],
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-14T14:00:18",
+    "updated_at": "2026-12-17T14:00:09",
     "summary": {
       "plain_title": "Ny forskrift om nødlagre av olje og drivstoff sendes på høring",
       "what": "Nærings- og fiskeridepartementet sender et utkast til ny forskrift om beredskapslagring av petroleumsprodukter på høring. Alle kan sende inn innspill innen 1. mars 2027.",

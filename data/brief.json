@@ -1,24 +1,24 @@
 {
-  "headline": "Regjeringen foreslår skjerpet sikkerhet og raskere byggesaker",
+  "headline": "Regjeringen sender flere forslag på høring og fremmer lovendringer for PST",
   "bullets": [
     {
-      "text": "Regjeringen foreslår at PST skal få utvidet adgang til skjulte tvangsmidler for å forebygge sabotasje og ulovlig etterretning.",
+      "text": "Regjeringen foreslår å gi PST utvidet adgang til skjulte tvangsmidler for å forebygge sabotasje og ulovlig etterretning; forslaget er ikke vedtatt.",
       "item_id": "prop:3196210"
     },
     {
-      "text": "Regjeringen foreslår nye regler for når saksbehandlingsfristen i byggesaker begynner å løpe og når den forlenges.",
+      "text": "Regjeringen foreslår at kommunens frist i byggesaker løper fra søknaden kommer fram, og at den forlenges ved retting av feil; forslaget er ikke vedtatt.",
       "item_id": "prop:3196494"
     },
     {
-      "text": "Regjeringen foreslår en ny lov som skal beskytte norsk forsvarsteknologi.",
-      "item_id": "prop:3195440"
+      "text": "Nærings- og fiskeridepartementet sender på høring et forslag til ny lov om kontroll med utenlandske investeringer i norske foretak.",
+      "item_id": "horing:3197313"
     },
     {
-      "text": "Vedtatt i statsråd: forskrift om kommunal cruiseavgift er fastsatt.",
-      "item_id": "statsrad:3195786:forskrifter-naerings-og-fiskeridepartementet"
+      "text": "Departementet sender på høring forslag om å begrense flytting mellom kommuner for flyktninger som ikke er selvforsørget.",
+      "item_id": "horing:3196485"
     }
   ],
-  "fingerprint": "49f1e50d168cff0b",
-  "generated_at": "2026-12-14T14:00:18",
+  "fingerprint": "ae4051a91b91017a",
+  "generated_at": "2026-12-17T14:00:09",
   "model": "claude-sonnet-5-5"
 }
